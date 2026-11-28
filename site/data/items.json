@@ -1,6 +1,52 @@
 {
- "updated": "2026-11-27T18:41:42-07:00",
+ "updated": "2026-11-28T14:50:39-07:00",
  "items": [
+  {
+   "id": "2026-11-28-47088c2ab551a2a8",
+   "date": "2026-11-28",
+   "title": "OpenAI首席科学家提出以共同测量标准约束前沿模型能力发展",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1oSzhPdWpIMzhGSmdJMm1ZRGxtM2dOMmthSktiRlJnWUhxTDZacUtuTFpoRXc1SE9nWm5VVHZBRFZ6ZnZUcFFfSGxaajlvQjZFc0Rnbg?oc=5",
+   "source": "虎嗅网",
+   "tier": "b",
+   "also": [],
+   "coverage": 1,
+   "category": "政策与标准",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-11-28T14:50:36-07:00",
+   "keys": [
+    "47088c2ab551a2a8",
+    "84ad707b8160856b"
+   ]
+  },
+  {
+   "id": "2026-11-28-2e5be4842bbc119f",
+   "date": "2026-11-28",
+   "title": "Homo Universalis — ROS 2 Humanoid, EU AI Act Art. 10/14/27/50, CRA SBOM & Compliance Audit",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOX1FhQmk1c0MyMWpNSV9HMjNHYmRpTncyUmNVZ3NwUjczLWg5Q3ZUNktpMzU1Vm5nODdwb3BNQ3otSXVxcmNrMWFaUVoyeEhzdzBteEtfWTVWLUU5N0xkbmJXYjl1NDRiUmNFcjVvWHh2a3JTZUFiXzRrZ2ZNVGRaajJucDdFeGhWeHJBZHlhYU5PMWZ2bnhfRW5sXzhMcDhQUmZqN1ZBNlhEdkxqWjRpTVpIQ2JvQU1tMUVDQmd0QjRGSFhtV1VHZUtMRUx0N3RxYlFWV0J4MXl1R0p0LUN1aFpoaHJBblN1RFQ4c0xMRlNFaHNLYVVDbXZJOHhheTVNc2VzeFNldmZodXlfQm5CNTNXdERCSGRiTjNUS0dEekZocGdCVkkw?oc=5",
+   "source": "OX Security",
+   "tier": "",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "欧洲"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-11-28T14:50:36-07:00",
+   "keys": [
+    "2e5be4842bbc119f",
+    "46ee21343576532f"
+   ]
+  },
   {
    "id": "2026-11-27-3b11c255bd1c85c8",
    "date": "2026-11-27",
@@ -22,6 +68,75 @@
    "keys": [
     "3b11c255bd1c85c8",
     "b1d5eb38bd70bc2e"
+   ]
+  },
+  {
+   "id": "2026-11-27-6455648b44f18ec2",
+   "date": "2026-11-27",
+   "title": "处置AI魔改内容等，网络视听节目不良传播行为治理典型案例公布",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5kY1E5WVlCT0EzcEQ4WDlaSGRBb3ZYYmw3eGdQNnhUQjYxT2R1a1Q1ZHZQcXdia21FUUxFa2h6OFFIVExZNzNTTEZYQjNvVTh1QnFWbmVGdGZYTGw0ZThlTA?oc=5",
+   "source": "ThePaper.cn",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-11-28T14:50:36-07:00",
+   "keys": [
+    "6455648b44f18ec2",
+    "dccbcf45887b9588"
+   ]
+  },
+  {
+   "id": "2026-11-27-3b5e12891319ac1c",
+   "date": "2026-11-27",
+   "title": "AI use risks eroding police skills, report warns",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1PMzEwbHI1X3ptV0dBbHg1RVA3M3EtMGwyQ29hWkhGc1dBLW5JLTktbFg4S3JhMjN5QWpHUlMwdmZJVFF4QnBnWnRnQm9RUGx0dmFRbE9jcERwcjA?oc=5",
+   "source": "BBC",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "政策与标准",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-11-28T14:50:36-07:00",
+   "keys": [
+    "3b5e12891319ac1c",
+    "8ef53885cc4ae3ad"
+   ]
+  },
+  {
+   "id": "2026-11-27-9f5d1f066f530a03",
+   "date": "2026-11-27",
+   "title": "Namibia: Outlines AI Governance Framework in Digital Strategy",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONUFvWDR1UWs3dVhyaTBiREVScTVxQnBaMWpPYS1XU2Q3YmRYX3c0dVplemhZVzBHYUxkbG1hOGZ0M1Rnb18zMTlWdXg1aWZjdHRONVBtUmxjZkxTWVdlRFphWVlScnQtNVZzdWotTkJFOHhoSWY3SXA0SWtHelIya2FHWU85cWNuX1U4dktlQTRmdUZEZkY1S24zZ3FLVDdFOEVjc3ctRlVLWEU4UThBU3FfTmZjN2hJMWkwQQ?oc=5",
+   "source": "Wansom AI",
+   "tier": "",
+   "also": [],
+   "coverage": 1,
+   "category": "政策与标准",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-11-28T14:50:36-07:00",
+   "keys": [
+    "5e687f9f2dd4c3ad",
+    "9f5d1f066f530a03"
    ]
   },
   {
