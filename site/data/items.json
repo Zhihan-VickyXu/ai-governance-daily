@@ -1,6 +1,121 @@
 {
- "updated": "2026-11-28T17:01:23-07:00",
+ "updated": "2026-11-29T14:52:22-07:00",
  "items": [
+  {
+   "id": "2026-11-29-2adeb25725c93d14",
+   "date": "2026-11-29",
+   "title": "贝莱德CEO：若加强AI监管，美国经济或陷衰退",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZW53eHpJMzd0UDE3V3dLaGd2dDFHUGtwUnRlck9wbkFjd2luUW5TZ1VaX3NIRllodVNjb1A3eXpQUXVUZXNRWjJ2Y3RoMXZ5R0ppWGtpSVI0V040NXlBRmU2Qm1yaE53UE02YUhMVklIcjU0N0Z1bXlyZW80ODI1UXBxdWg?oc=5",
+   "source": "日经中文网",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "美国"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-11-29T14:52:20-07:00",
+   "keys": [
+    "2adeb25725c93d14",
+    "b40df7779de99acb"
+   ]
+  },
+  {
+   "id": "2026-11-29-b44342c447ef950a",
+   "date": "2026-11-29",
+   "title": "Biology Is Outsmarting Investors Betting Billions on AI Drugs",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMXNBY0I5cDJoTFV5dFZjMmw5cUswRUtuOElKS1JOTEQzR3hKcThFZ2Z5VTc3UHhDTm1ta0xidE9fNVFROENUTVJoQmM5WmxFdkUxd0d5SE9IaEZ6cmlRelNyTmtocVkzS3BWYWdLdFpEZ0Y1bDZiMlNvYVlWNFhaUlQ0WHFzRU9WbktZRGw0MU12NU9ua0FqVklraGlCSzUtVzgtemdn?oc=5",
+   "source": "WSJ",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-11-29T14:52:20-07:00",
+   "keys": [
+    "b44342c447ef950a",
+    "b9f28de0ef6aa82c"
+   ]
+  },
+  {
+   "id": "2026-11-28-c1035712b613480e",
+   "date": "2026-11-28",
+   "title": "广西开展婴幼儿食品抽查 从源头使用AI监管质量",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9aUTZxaTM4VTBPZ1NyZDhIZ3NwQ0huTWZMdVlwa0dKYXh6Qms0NXU4cjNVdEt3ZXVKem1fS09scDlfcjBNejBqSEhlSHRtc1NZWWFxaFo1WjlDTnBhQ2lsNlJrLUYwYm1L?oc=5",
+   "source": "中国新闻网",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-11-29T14:52:20-07:00",
+   "keys": [
+    "114b2dd366f3077c",
+    "c1035712b613480e"
+   ]
+  },
+  {
+   "id": "2026-11-28-a34bdbec62e60796",
+   "date": "2026-11-28",
+   "title": "AI disruption prompts US law firms to delay private equity deals",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPOUdfZWpEWkJxcG9WTm92cWY5MmdTX0ptbU5GWHBYcUZZYWtLNzJWZTFTSnU2RjQwN3QxM2o5aFZpZGZzRGhfV2RfTmNSYzA0Wk9GRGttLWItZ2hFZG5DR0d0SlBGNGdfX1NSLUJrUnhZaUd4eUZHT242dTk5bEoyOHRkTlA?oc=5",
+   "source": "Financial Times",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "美国"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-11-29T14:52:20-07:00",
+   "keys": [
+    "a34bdbec62e60796",
+    "add1ad63e17f5bb4"
+   ]
+  },
+  {
+   "id": "2026-11-28-75042e696cadfff0",
+   "date": "2026-11-28",
+   "title": "PODCAST: AI-savvy shoppers, migrant deaths cloud Spain's vote and Alaska beer row hits Supreme Court",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNEU2RDNjV3B0QmlySF9BaGFYTWZhSV9KWW1LVlVZZUdVdjNVd05rQTNJaXdJT3F3LXFZR0JEQks4RGFkNVNKLUZVS2JqMHJSX3UwSWw5U3QzMFo0d0RmaVJVazVCdDdxZHM2Q1hvVzhXcGU4MlQ3VDVqanZNSU1INkdmalhtdDhMUHMtRmRPSDFCVzBFU1phalk0UFpDcXk0c1o2cENrYmJFNWgtdE5Ec3ZpRjhMOW5Ldk1Jelc5V1U5UQ?oc=5",
+   "source": "Reuters",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-11-29T14:52:20-07:00",
+   "keys": [
+    "75042e696cadfff0",
+    "d6250aaa99e21c09"
+   ]
+  },
   {
    "id": "2026-11-28-47088c2ab551a2a8",
    "date": "2026-11-28",
