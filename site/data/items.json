@@ -1,6 +1,857 @@
 {
- "updated": "2026-11-29T17:46:16-07:00",
+ "updated": "2026-11-30T21:49:54-07:00",
  "items": [
+  {
+   "id": "2026-11-30-54f0d9974d831c8b",
+   "date": "2026-11-30",
+   "title": "加快构建安全可控的人工智能发展体系",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9nRWVidnJYaFFpTHpyNlBYRkhtMzd4REhQNUd5Tld1RmpsbWp2bnZoYkljOS12WWZlbEFxSHlTTjBDSlBqWmtfSTE2bWx6SjZHRy03RnMwX2FqOWZyUWtILUpGNDZLMlo5RGJSOGtwb0g2QQ?oc=5",
+   "source": "西藏自治区科学技术厅",
+   "tier": "official",
+   "also": [
+    {
+     "source": "人民网观点",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBLSHlrX3hOd3ZuQlpMVU9NNXItYTFETWpRaVpuRVd1ZDRSY0czQTBYaFR5QlliS3Y4b1JOMFQxUWpPZ18wSGc4WWRlZ1NRZHFCWDVGektGbXpWVVVaRWJtaXgxY0J4ckMwdWJVWDlaY3o?oc=5"
+    }
+   ],
+   "coverage": 2,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 3,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-11-30T21:49:50-07:00",
+   "keys": [
+    "0e52431fc5abef80",
+    "54f0d9974d831c8b",
+    "8dc263b7959cb3f2",
+    "e0cefd0dbcff1ef8"
+   ]
+  },
+  {
+   "id": "2026-11-30-d6af36d0659a3adb",
+   "date": "2026-11-30",
+   "title": "Anthropic delays the training of its latest AI model over safety concerns",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVWszUVRSZWo0cFpKQ3J2a2JsQ2VydmRhSmoxd2J0WnRjcHpyRHR4TWJoYktWd01uNHNlOE4weGYxaEdwQjEzVlBndHNnd0ZyM2NhTnR3RjRkOWJpQ0JlelgwVGlZVmxxWWYyLVQtdXdUbDhIa1VZZ3haSGRYQlRoQmNZN1VkYWphVjNGdUR5VTZZUQ?oc=5",
+   "source": "AP News",
+   "tier": "a",
+   "also": [
+    {
+     "source": "Financial Times",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbm1NaVZNeG1yTUxlb1hFUEF3RTZuNHFCd1c5XzFqTlNNZTk4TkRjeHU3b3piclpDWEdSc29jc1I4M252LV9jUnh6anNUX1FURTlGeVNQMmE3YmlFSWdNSGNla3U5WEE1VEk5eFkzdUFhdEtwZHFzZExhQVVPV1Y3UTJUa2E?oc=5"
+    },
+    {
+     "source": "Ars Technica",
+     "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/"
+    }
+   ],
+   "coverage": 3,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 3,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-11-30T21:49:50-07:00",
+   "keys": [
+    "033119e274a3d0bf",
+    "18f544071f41860a",
+    "1a0636698e3dbdc4",
+    "33eebda2ef891f53",
+    "4af3d64fc474b6ff",
+    "d6af36d0659a3adb"
+   ]
+  },
+  {
+   "id": "2026-11-30-c04254263cbd544b",
+   "date": "2026-11-30",
+   "title": "解读｜从“黎曼猜想被证明”到密码安全的现实风险，AI距离“终极解密”还有多远",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9wNnpOX0h4RTlIRWxlemZ5Z01VanBEUElIZEJLdGxFbmhaZDB3OHZzZVJwUXd6bENiWjAzOWhUTF8zWHZYTEk2VnR3QzhmVmhqUWM3YjVuTTdBUVRXZTZGSw?oc=5",
+   "source": "ThePaper.cn",
+   "tier": "a",
+   "also": [
+    {
+     "source": "央视网",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBzTDRXa0NIN3R0YlRISnlOYzFLMHhYQnFnZ0tpYzdEQTRrendsdV93RFc1UW1JclZ5Q0s0UU12eVc5dk5kb2ZvWE43YldZTm9fa2JDbEZMZHRnZVVMeUVETkZMaGl4Sk00WERuZ1RHbmNON2Z2Njl2Sg?oc=5"
+    }
+   ],
+   "coverage": 2,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 2,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-11-30T21:49:50-07:00",
+   "keys": [
+    "07b15255313d012d",
+    "2bb91f941e89b6a0",
+    "9859e8e03321d201",
+    "c04254263cbd544b"
+   ]
+  },
+  {
+   "id": "2026-11-30-e7ef8fcf61630ad2",
+   "date": "2026-11-30",
+   "title": "江河大模型通过全省首批生成式人工智能服务备案",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE80bVpjR3dPclNoUmlSNUotRG1CMTFxWjFaQk1KblF3WElPUmNmbzFxR1dwVHFtUG5lTlVfVTZoQy1rcjlnbXRfZjVMYWNWbVU3WEtTeXFvUmtaVGdjYnlWR0FuTGxNUzcxeGc?oc=5",
+   "source": "人民网－江西频道",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 2,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-11-30T21:49:50-07:00",
+   "keys": [
+    "ddcec06b48b6d505",
+    "e7ef8fcf61630ad2"
+   ]
+  },
+  {
+   "id": "2026-11-30-d6fd19209e4e194d",
+   "date": "2026-11-30",
+   "title": "Now Jensen Huang says Nvidia will get tough on AI export controls",
+   "summary": "Nvidia CEO Jensen Huang has announced plans for the company to \"enhance\" the compliance, training, and operations processes that are supposed to stop banned countries from getting access to its most advanced AI chips.",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
+   "source": "The Verge",
+   "tier": "b",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "全球/多边"
+   ],
+   "importance": 2,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-11-30T21:49:50-07:00",
+   "keys": [
+    "cc57b7db35479e5f",
+    "d6fd19209e4e194d"
+   ]
+  },
+  {
+   "id": "2026-11-30-b6df80861120e030",
+   "date": "2026-11-30",
+   "title": "The College Board says SAT test taker data was breached with help from AI",
+   "summary": "The College Board says it suffered a data breach that exposed the names and email addresses belonging to students and professionals connected to its SAT and Advanced Placement tests, as reported earlier by NPR.",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
+   "source": "The Verge",
+   "tier": "b",
+   "also": [],
+   "coverage": 1,
+   "category": "安全事件",
+   "regions": [
+    "其他"
+   ],
+   "importance": 2,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-11-30T21:49:50-07:00",
+   "keys": [
+    "3264cbd0f21f8e9d",
+    "b6df80861120e030"
+   ]
+  },
+  {
+   "id": "2026-11-30-002b5ce4a430c799",
+   "date": "2026-11-30",
+   "title": "Anthropic CEO outlines 5 principles for AI legislation",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZjMxSGtNRFNsRE1DblBuUkp3Uzl1MjVSYVc3YTdlc2o1ejJnV3Q0ZHpDSXR6ZWtIMXVvSFFsemJHcUkyZFhaOVlHNUlYd05QWnFOQXpGWTA2MFVEbEcwYXZBbUF0TkxqdXdBTE9TYUdiaV9mbzV3X3Y0Vkw0aHYzZmswR0zSAYoBQVVfeXFMTWJXMWRqM3Q4VGxiU0VkZG5PODkwbEFERm1wcVVsX3ZEdVZzYTJwRDVLRG54VlFJeGVMZHpJcV84MDJ0Z3Y3bGlvaGI4b0l1R1lRdmJnYjFDSnR5cmNXZE43Smt1VzRLeWJDUFNHeGlhbGx5MVE0QnJRYjMtb0VKb3NRX28ycFZqQkdn?oc=5",
+   "source": "The Hill",
+   "tier": "a",
+   "also": [
+    {
+     "source": "MLex",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNNUlnTU9aSWszVkVJbzlRQUdjWEdZQWJlTm1Ia09jd1RaS295WUZ1bW5PSWFSR2Vtb2lrYkwtUUpKNnV0Nk9RM1o4QXZoY2cxN25EbXczd3NOM2ZwQlFZNldXWjJpeDdDcFY3R0hYM1JNYU9Ob2xYTUtiVWxxN0NDRUpOOC1FODZhaEhja1ZaVTgtNkZJMjRMaG8yU0NxOEdkdUYxZlhFVUEzbDE5UEdwbFBmNzBpN3VhVUNwcGlpbnI0eUlCTEVQeEk3c9IBWkFVX3lxTE5YNjl2OHJxYXBMcHYwZjBTcEFiUlM1alFMUjlrYVl1aU82aHJ6TkN5T2pybzJwcHhRby1sNDZKVjVSblVlZVlPQWVOSVBkVmd3SlVVaUJvOF9MZw?oc=5"
+    }
+   ],
+   "coverage": 2,
+   "category": "立法与监管",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-11-30T21:49:50-07:00",
+   "keys": [
+    "002b5ce4a430c799",
+    "0708ec05ce25785f",
+    "1322920c9b943554",
+    "2625673bb8b68486",
+    "a386faefcd409d04",
+    "b1848b27de9eb6da"
+   ]
+  },
+  {
+   "id": "2026-11-30-f367c34ec036fa0c",
+   "date": "2026-11-30",
+   "title": "Anthropic推迟AI模型发布 OpenAI警告超级智能失控风险",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9JQ19YdjVIUFVZQ3dfWXdZMGNXOE9Zd0RFalR5UDNBbFY2cVZscG1WanM4WmVqYnJUS2hySFVWdnFjdVhVamlsaW9pVENHSndVRHJ1aV83VTRsQlZ3LURWbUxZelgzZVk?oc=5",
+   "source": "联合早报",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "安全事件",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-11-30T21:49:50-07:00",
+   "keys": [
+    "38327767fc160741",
+    "f367c34ec036fa0c"
+   ]
+  },
+  {
+   "id": "2026-11-30-d46448b3d587e5da",
+   "date": "2026-11-30",
+   "title": "英首相拟推动全球AI监管机制 Anthropic表示支持",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9PLUREOUgxaUY3dU1RVm9GOVRjYlRwSW1JX3dqWHRSUlFrZFBxU0NqU2NOSHJranB4TVRSUmd5Q0ljT2ZKbmtYSnhBeGFTckgzaTVDSTdlcWtJZ3F3LUpIdHJLd0RKMXc?oc=5",
+   "source": "联合早报",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "全球/多边"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-11-30T21:49:50-07:00",
+   "keys": [
+    "57fe85766df1c2ed",
+    "d46448b3d587e5da"
+   ]
+  },
+  {
+   "id": "2026-11-30-b4573a902a3cf321",
+   "date": "2026-11-30",
+   "title": "杭州要为AI产业立法，辨识度最高的是这一条",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBXc2VvQVRMVTV1eURmTkVXbHJLZWJNM3NMZUhabldQaUhmNWZrWGllaWJpQXJMYU5XX1N1LXpGX3ByTUl4ZmxWOVNXZTlJSDZkZ0N2MkExZnI?oc=5",
+   "source": "Jiemian.com",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-11-30T21:49:50-07:00",
+   "keys": [
+    "9772d1273a7372df",
+    "b4573a902a3cf321"
+   ]
+  },
+  {
+   "id": "2026-11-30-5edc4ccd44487b6e",
+   "date": "2026-11-30",
+   "title": "Anthropic CEO提出AI立法五项原则，称已推迟下一代模型训练至少六周",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9uRjNjaGs1UU9tVlJCNWU3SVM2OUlRaWlyZVlJU1JrQTQ4WVVYZVFKVW1ocjBfNWlNOWxpMWFsVUVBc1dwMkttU010MEF4VjVDckU2SnBidU8?oc=5",
+   "source": "Jiemian.com",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-11-30T21:49:50-07:00",
+   "keys": [
+    "0b3f78cef92650d8",
+    "5edc4ccd44487b6e"
+   ]
+  },
+  {
+   "id": "2026-11-30-79b4b35daabb1988",
+   "date": "2026-11-30",
+   "title": "江苏拟立法加强反不正当竞争 回应人工智能等新技术带来的新挑战",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1RSkVZNVZWUDBrcXVCQVp0LU56cUF0Q2REUkJaXzcwWFJaZXotMFdad0pETk5sY1Z5ejU4WmRvbmkzWFR2bks5NWNiZ0lMaTNCdWhsSGNMLVIwd1dTVDI3QmVvUDBzbm5fdUE?oc=5",
+   "source": "人民网－江苏频道",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-11-30T21:49:50-07:00",
+   "keys": [
+    "79b4b35daabb1988",
+    "f6812a1c8a1a9b06"
+   ]
+  },
+  {
+   "id": "2026-11-30-7dd52de3afcd1420",
+   "date": "2026-11-30",
+   "title": "从人工排查到AI自动识别，河湖监管有了新解法",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWm4zeTlPaXBvbHB3STZ6Z2VMUERpeTRoalYwV2x4WngtbEpyZFgzMHNkUWtMenFLcDFFR0hfdFpuRlpfaDhCbHlJbzVBQncxS25kODFxUlFpQmlnUHlQblEzeGoyeVNQNFNKS0phODVraFE1czF6LWZqQzMxa0I4allRRVRNeWtHUkhEWXY2cw?oc=5",
+   "source": "21财经",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-11-30T21:49:50-07:00",
+   "keys": [
+    "16307b0701efb770",
+    "7dd52de3afcd1420"
+   ]
+  },
+  {
+   "id": "2026-11-30-58e44366ad5dd0b7",
+   "date": "2026-11-30",
+   "title": "OpenAI asks Indian court to rule copyright law cannot cover overseas AI training",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcURBSmxfZE5BUjhYRWprYlBHUW1RQ3lCdVlsRjdDd2IwR2lkdUptVDdaRGtRYTZnNkdsNjMzd25nX1Brc2NLYkg2SmRZbWoydWwwUGZyVmNHMG1lQk1BZllaa0NrTUhPVWFhMzZkLS1DNDQwTnNMdC1SYmxWY3dPS3JXaWtEQW1XclBOQWl4X0c4TkdDTGV6Y0wwdnJYVEJuVmlyS3RFYVhQZTUwRW40QTgwR2pqaWNtQWRJ?oc=5",
+   "source": "Reuters",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-11-30T21:49:50-07:00",
+   "keys": [
+    "58e44366ad5dd0b7",
+    "c6c5b2f639de6bad"
+   ]
+  },
+  {
+   "id": "2026-11-30-5edf8d37c9202fb1",
+   "date": "2026-11-30",
+   "title": "AI破解加密潜力与安全风险受关注，OpenAI、Anthropic同日发声",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5qUVJldHNwVnpsZ3VJYkVJOVdLbkppelA4T0l5b0NSQTFhZ0xCREp1V2ZUeUtOWEkwOEFXTjNaXzNodnk0Ri1SLUkwOWVyUVRfOG9ORmF0c3BWa1J6djB4WA?oc=5",
+   "source": "ThePaper.cn",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-11-30T21:49:50-07:00",
+   "keys": [
+    "2832b381bea560e8",
+    "5edf8d37c9202fb1"
+   ]
+  },
+  {
+   "id": "2026-11-30-58c42158fcb216b7",
+   "date": "2026-11-30",
+   "title": "The AI Arms Race Has a New Front: Safety",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZkY5bXg4bzhMLXdNQkxPVGttb2tEQ2ZkT1I1aGJLbXdWWXFzV2R1anBrV2ltR3ZjOU5oM1RxWGpRazJfUExlYS11b0tRV0gwWW5tQ2FOeGZ3U0hxQUkyVmd0ZU9fazh5TWU0bjlldV8zTjgzc24xTWpzM2tRTG54VGc5MUQwWUtjajFoSERIM0NJOW5mSzdWYQ?oc=5",
+   "source": "Bloomberg.com",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-11-30T21:49:50-07:00",
+   "keys": [
+    "18d3d49435168e85",
+    "58c42158fcb216b7"
+   ]
+  },
+  {
+   "id": "2026-11-30-97e8139f87e5001c",
+   "date": "2026-11-30",
+   "title": "How Congress May Soon Reshape the AI Landscape",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNajNKVTJ6bXFXc0FfQlpEYkhWTm1iUDFTcnZWRkpfUU8zcmE0allSU0lKUHdLSnFZcm81NDh1LXd5TDYycEFXZWJNcTlEZnFabXFaWkF5d2liY3ZqNTlZZkpDcHlMY0VpS242UGhKODdISzdkUjJvU2VrbC02aDU2RThTaUFENjBCbXNqcWZTbGY?oc=5",
+   "source": "WSJ",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "美国"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-11-30T21:49:50-07:00",
+   "keys": [
+    "97e8139f87e5001c",
+    "beb368390d655206"
+   ]
+  },
+  {
+   "id": "2026-11-30-955babf1ec84e1b0",
+   "date": "2026-11-30",
+   "title": "US judge balks at lawyer using AI to answer questions in court",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMXF1ZWtzSm4ydkdXcmk3WG1jVkVJZmgzTl9nWDdLQ1A0T2pQenVkdlEwS19NZklVNVE0U1NpYWlZazJYejE5MDhDQTJXaWFZa0tXUFBpa0stbjNQb1pFMnJsRWx1d09kU25OTVJSaE5aQ0FnSWtNeDhUYThZRDJONDFYQV9xeEE1S04wTm84LTlkLTVuSU42SUVqdktmVVEydnh4OWVXWmpHQQ?oc=5",
+   "source": "Reuters",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "美国"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-11-30T21:49:50-07:00",
+   "keys": [
+    "955babf1ec84e1b0",
+    "c8348a1ec6c2e3b0"
+   ]
+  },
+  {
+   "id": "2026-11-30-f28b6ed47acd1d97",
+   "date": "2026-11-30",
+   "title": "Anthropic CEO says Congress should act to slow down self-improving AI",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQWp5TU03TEluUmxrYmlWOW4ySmNrZ3VhejZQVjlpWkFQSlliSENqV1N2blZfOWhpcTFZS0lxcEhyUE9XQzF1NDNKQzE1VjZtTUgwUkNGSWN1RWZ3NENBbEYwMmVQTHJCMjFCOUllallwVmw1MVpFeWhHYzZNNEhwT2xKeDBwNkJGb0ZaS2ZjeDRhUnZGR0I4MldMVWlDczNsbXNMdUI2cG9SUnoycTlVNDE3a3JYdy1vUGVFQw?oc=5",
+   "source": "The Washington Post",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "美国"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-11-30T21:49:50-07:00",
+   "keys": [
+    "802ec486be6e0620",
+    "f28b6ed47acd1d97"
+   ]
+  },
+  {
+   "id": "2026-11-30-0b9b3bbe6e6860a3",
+   "date": "2026-11-30",
+   "title": "AI safety group urges lawmakers to press Huang on Nvidia chip diversions",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaDVPMVZzUm00c1JfV3M2OFNYOVhCWk1hbFZyQUlIYTRDWEVfQXFNeHY2ODZMWi1laFhYOGVKZENEc0pMdm9RS3g5RXVzOEtkX2hyWU1EbGR4SHRoTWZzbXd2LURYZW1iWmZKeGtjYUEwQktZT3NsQ1g3aEQ1Rk1aMi1DYjZocknSAYwBQVVfeXFMT2xiMnFQMktFQ2c0VG9NRllZUnhCeWlNNkZfQ0hZV1dXX2w1SnYzb1lfZzhlMnp5OHNEdlJrNm5iZGVrdHNnTVdCQnllMlY2WmExV3RpbzU3T2hDZDNHZmc1c2lRNzRfUnd3Qk9Vck95emNjRlZpQmNTOC1IcGtOYmU5VDJuYkVPRlNmR2E?oc=5",
+   "source": "The Hill",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-11-30T21:49:50-07:00",
+   "keys": [
+    "0b9b3bbe6e6860a3",
+    "f90dff08bed42465"
+   ]
+  },
+  {
+   "id": "2026-11-30-5ac07c087c9e0ce0",
+   "date": "2026-11-30",
+   "title": "EU must lead on robotics, Commission AI envoy says",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQS2hGUUJRNHRsZmVrYk5XOXJDRzQ5Q3dtS0c5ZGh6ejZTSnBVNUxvRlB6WS1oeE9zSVZiS1Y2ek5NcGxzbnlhUzYyRnV1S2Q3Mk8tTzM3VFZFdnVfWGNjZ2pmRHgtdjRwZjdCenM1c2JfTmc0WkRrWjVhM2ZTUmRLTHdkd0NqNG02dEE?oc=5",
+   "source": "POLITICO.eu",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "欧洲"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-11-30T21:49:50-07:00",
+   "keys": [
+    "35f0dc9f481312c1",
+    "5ac07c087c9e0ce0"
+   ]
+  },
+  {
+   "id": "2026-11-30-55d642a23c8a9caa",
+   "date": "2026-11-30",
+   "title": "思科携手AWS推出AI智能体安全运营解决方案",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4yUmIyWExRR2F4dlNWTnAxX3NNUzVXRmIzSUp3amVMVWwxT0lTQk95NVN6QVFVaXYzSlZ0Z2ZxNWNYcHRpRi0wMHQwYzhxNDBqN0w1cUhBVHc?oc=5",
+   "source": "Jiemian.com",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-11-30T21:49:50-07:00",
+   "keys": [
+    "55d642a23c8a9caa",
+    "ea33a4882a611787"
+   ]
+  },
+  {
+   "id": "2026-11-30-9db3d0dc3a0dfcd8",
+   "date": "2026-11-30",
+   "title": "直通部委｜中小学生人工智能素养框架发布 医保钱包代缴医保费统筹地区全覆盖",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBwZVlic2h3Y2c1ejZnRmtRYWhIdC0yRVJud1FfZkRqQVc3bkxmN2R2V0Fnb3F6bVZfaF9NWlZ3QWRtU20tRTM2SEpCUkVuV1EzZGFaUlVoRXc?oc=5",
+   "source": "Jiemian.com",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "政策与标准",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-11-30T21:49:50-07:00",
+   "keys": [
+    "909497d29f184fc0",
+    "9db3d0dc3a0dfcd8"
+   ]
+  },
+  {
+   "id": "2026-11-30-bee8f5f53854a28f",
+   "date": "2026-11-30",
+   "title": "T早报｜英伟达要求海外AI云服务商使用芯片位置验证工具；Anthropic因AI安全推迟下一代模型训练；中国台湾最大电信公司遭AI黑客攻击4.6万笔个人资料泄露",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5MSldFS0RGc2xlZC1nX2dURFVUNWpNTkhKMDBtZWVkVjR2RHJXLXFLdWljdExGSmlaa3RTZmZIYWswdDY0QjVuanE4UkRGNzNqRksxdTc2dEpBYW5wV05XLWpqaDRzdHc?oc=5",
+   "source": "财新",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "安全事件",
+   "regions": [
+    "中国"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-11-30T21:49:50-07:00",
+   "keys": [
+    "68dc05030d8db588",
+    "bee8f5f53854a28f"
+   ]
+  },
+  {
+   "id": "2026-11-30-0e3e911dcf3070f0",
+   "date": "2026-11-30",
+   "title": "AI攻破密码学核心难题？已发生过多起挑战安全边界事件",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBvUVVPcGdXUndmZEdZRURaRjZvczNDNnp5RXFxRVJwcThRVGNZTXJXSUsxdEk2a0JYZW52NzhfTWVjUHp3bzBqdkZxakREaDg1dmYtbk5jN1E?oc=5",
+   "source": "Jiemian.com",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-11-30T21:49:50-07:00",
+   "keys": [
+    "0e3e911dcf3070f0",
+    "0f03080990cad4cc"
+   ]
+  },
+  {
+   "id": "2026-11-30-6db7cceef8e7ca86",
+   "date": "2026-11-30",
+   "title": "《生物制造产业发展“十五五”规划》：编制人工智能赋能生物制造实施指南",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBEVnNlWWQ3TkE5Uy0xLW9nR2sxVXFQME96a3Q0cGp6cTVnU1d6UF9jdVpYT1J6YnlFV2xaLUNmTEtzel9vLS0yYmdRbEtWSEhiZFBYd05ZSHE?oc=5",
+   "source": "Jiemian.com",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "政策与标准",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-11-30T21:49:50-07:00",
+   "keys": [
+    "6db7cceef8e7ca86",
+    "b5b99fa8c51abe3d"
+   ]
+  },
+  {
+   "id": "2026-11-30-c1c67f5f2a3eaef8",
+   "date": "2026-11-30",
+   "title": "中国牵头的AI标准，海外用起来了吗？ --国际",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9GNWloeDhuLU5BMGNyVzcyZkszVEZZT1BYellwQjRydU5PSWRRQ2hpV0owcEljOW1iZmp0aUZaa2pGZXlMZ3VqWmVaQ09LSTdwMFVpV21YYmFWcTIycFpGb2FGQmhxQlJuenM5dg?oc=5",
+   "source": "人民网",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "国际治理",
+   "regions": [
+    "中国",
+    "全球/多边"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-11-30T21:49:50-07:00",
+   "keys": [
+    "c1c67f5f2a3eaef8",
+    "ec887b8e77363f62"
+   ]
+  },
+  {
+   "id": "2026-11-30-3458eb0aa87e2385",
+   "date": "2026-11-30",
+   "title": "让人工智能标准成为国际合作“通用语言”（开放谈） --国际",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBoQzN5eVlGZ1V3Vmw3aW44TjRGa1VpOExfZmdReUhhNzhzTE9zVlAxNUgyWXZmQVR5T2ZLbXRITk8xRnhTNVdETUlPYmhxc0xwcF9VRmYtRjRYV1F1eGVBSVQ0MndBd1lIdXE4Sg?oc=5",
+   "source": "人民网",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "国际治理",
+   "regions": [
+    "全球/多边"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-11-30T21:49:50-07:00",
+   "keys": [
+    "3458eb0aa87e2385",
+    "d653495a3d014986"
+   ]
+  },
+  {
+   "id": "2026-11-30-1886e13574459858",
+   "date": "2026-11-30",
+   "title": "[新闻1+1]培养中小学生AI素养，标准是什么？",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5HY3RXRUMxM2xKSnEyd3FyUk95cFAyeG1QTW9NTlg3UDZuSndMenNDdWVfd0pWcFpoTkxRUlRISVdVTV9TM0pBa0l1ZWd4Y3o2Y1pCakdoM0ZlREc2bUFma19veVlhVVRQeEU3bUZBZnpyRTlCaVE?oc=5",
+   "source": "央视网",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "政策与标准",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-11-30T21:49:50-07:00",
+   "keys": [
+    "1886e13574459858",
+    "4ba4a4c3eda990c5",
+    "6cfc79e3bcc309be",
+    "b1520e35ab36db65"
+   ]
+  },
+  {
+   "id": "2026-11-29-155fb8c863f8f82d",
+   "date": "2026-11-29",
+   "title": "教育部基础教育司负责人就《中小学生人工智能素养框架（2026年版）》答记者问",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAxRklOaUxIdXVrZnFWX3BQdTNlNVNiWFRIT2ZhTk9DQ3BWd1VKR0FpaTYtbExCQkQwTTU1MlJhTDFORlJZSkZONmg5LXMxMzkwQ19UM0FCWk1FS1hOQXVnZGhwbVczSVE0bGJrelFTSTJYNW8?oc=5",
+   "source": "中华人民共和国教育部政府门户网站",
+   "tier": "official",
+   "also": [
+    {
+     "source": "人民网",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1HUXI3VUxVMEZRWWVyQzZIY1pURWU3dDdtMnNhVlY3SGFnX2NfYUdqQl85dk5LNUt1NlA1cS1VYWgweWZ2WlZITHRzTzBHNGNOdGlzbXN2RTZyZDNFUXo4TnVPT2NscElEMFE?oc=5"
+    }
+   ],
+   "coverage": 2,
+   "category": "政策与标准",
+   "regions": [
+    "其他"
+   ],
+   "importance": 3,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-11-30T21:49:50-07:00",
+   "keys": [
+    "155fb8c863f8f82d",
+    "39a95f4168f69b12",
+    "3eee62c8d38f960c",
+    "5fd3dd1b6f24a532"
+   ]
+  },
+  {
+   "id": "2026-11-29-b44dbc24593721d2",
+   "date": "2026-11-29",
+   "title": "People must remain in control of the future",
+   "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+   "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+   "source": "OpenAI",
+   "tier": "official",
+   "also": [],
+   "coverage": 1,
+   "category": "政策与标准",
+   "regions": [
+    "其他"
+   ],
+   "importance": 2,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-11-30T21:49:50-07:00",
+   "keys": [
+    "453a7f5a85efd58c",
+    "b44dbc24593721d2"
+   ]
+  },
+  {
+   "id": "2026-11-29-4c945f5c069b1314",
+   "date": "2026-11-29",
+   "title": "Watch Anthropic CEO Amodei Calls for Federal AI Regulation",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNLTE3T2x6SGhEM20yRmF3RHZLbHhFUS0wR3VHZzdndmZEMHpGbHVFYVEwSXIxd01VZ2F5Z1Nzaldtb2l1RmZ6Vmd6VG5pRmZ3VGhDNlJkQU9haVBNcTlGOHRnUlVwWjVZV1N6T29tQk1tclZXLTFXQ2NWNDJISG83cXVJdEZRTWlVcGt5eDh4ZENzQmN2aUpQc202UUtfTHlSLW5uNUM2by10RUU?oc=5",
+   "source": "Bloomberg.com",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "美国"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-11-30T21:49:50-07:00",
+   "keys": [
+    "4c945f5c069b1314",
+    "7bd351a5e027ba6d"
+   ]
+  },
+  {
+   "id": "2026-11-29-3373fbe40eeb5802",
+   "date": "2026-11-29",
+   "title": "超跌修复与政策风险偏好回升双重驱动，港股科技资产有望迎来价值重估，港股通科技ETF嘉实(520670)聚焦港股AI硬科技",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9ZWGIyMW1uZWtWbDRzSC1FUW1pSnB3WHN2ZEhEZXFHU1BrTHltOUE2M3ZLQlptRzJPNEpDaWdyakdTMmY4UnVDbUN3aURxeFRDTDFVLXFMVlc?oc=5",
+   "source": "Jiemian.com",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "政策与标准",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-11-30T21:49:50-07:00",
+   "keys": [
+    "3373fbe40eeb5802",
+    "a1b9613a5f5d88c3"
+   ]
+  },
+  {
+   "id": "2026-11-29-9f34ccda268cddca",
+   "date": "2026-11-29",
+   "title": "更好提升中小学生人工智能素养，教育部发布《素养框架》",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ZbmNsUFotai1vSzhiMy1FNmQ0WFUxT0tXa1h0X3U3QmRxX3FDZGtfYTVEUUQ2NHFGX1ZHVDBqek9qVEdZNlFUN3FNclpaZ2VmMXRLVkJZcVM?oc=5",
+   "source": "Jiemian.com",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "政策与标准",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-11-30T21:49:50-07:00",
+   "keys": [
+    "499ed6422691bedf",
+    "9f34ccda268cddca"
+   ]
+  },
+  {
+   "id": "2026-11-29-58f513aeab9e71cf",
+   "date": "2026-11-29",
+   "title": "沪游月报｜杨浦出算力补贴政策，游族加码AI",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBjRHo0dmR5Z1ZncVVNQlNYa2FQYV9FMzBHSEd4dS1rMU1tc1JmVm0zcEM0bzlwNG9UcE5pWVpaTTFDQ0lqdFpVdFkzOTlwazlablJ3TDB0cFFLdUlGUmRwSA?oc=5",
+   "source": "ThePaper.cn",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "政策与标准",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-11-30T21:49:50-07:00",
+   "keys": [
+    "58f513aeab9e71cf",
+    "d409939b00a71d8b"
+   ]
+  },
   {
    "id": "2026-11-29-2adeb25725c93d14",
    "date": "2026-11-29",
