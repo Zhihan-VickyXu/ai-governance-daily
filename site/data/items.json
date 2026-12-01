@@ -1,6 +1,82 @@
 {
- "updated": "2026-11-30T21:49:54-07:00",
+ "updated": "2026-12-01T01:45:52-07:00",
  "items": [
+  {
+   "id": "2026-12-01-3323915c34f2de15",
+   "date": "2026-12-01",
+   "title": "FM Academy | Free AI Training on EU AI Act and Governance",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcko3bjdhS0VnMEN3LTVCVHpVQzdhOG5EcXNCamt2eHF0cjNiMDlmdF9sX182ZEJ0ZlN1MVF2RGFhWm5hdkpVMEVBS2haVExwZjBnZ2s3VXRIUTVFRDBCSHVMMXE3akdsTWt4bU80NklfV0o5TmdvTzNMWUUyQWhuSlR3UmZ5UHJlNGFmQ0duc1o1d2ZyR3BOeXM0OXJKWEVUbUs5eFhsbHBwZDZfODUxLUh0Y2l4WV9QbGFBLXl2RUg5V245eFNvOW13OUo?oc=5",
+   "source": "Finance Magnates",
+   "tier": "",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "欧洲"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-01T01:45:49-07:00",
+   "keys": [
+    "3323915c34f2de15",
+    "bdd9025ce39888cc"
+   ]
+  },
+  {
+   "id": "2026-12-01-567438b209640e3a",
+   "date": "2026-12-01",
+   "title": "行业警钟敲响！Anthropic 公开 AI 治理方案，为立法提供参考",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQclNNTFowR2hYckU1MGkzd0FLckhDX0hzd2djUWQ4bUJvbUsyMmU1azJIZ05lWTk1aGtEelRZV2ZmeUhsN3NYYUFlYkdWd19MNXNCOU9PSENTcjdDMkdTZVdHa3dyT0JOaTZNbE5raUFlTm5vSE92RFVWd3JuOW5VTHFNN2JjWUJmdFpoRw?oc=5",
+   "source": "Sohu",
+   "tier": "",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-01T01:45:49-07:00",
+   "keys": [
+    "567438b209640e3a",
+    "c5fa6736e45ab627"
+   ]
+  },
+  {
+   "id": "2026-11-30-7088682aa02335e4",
+   "date": "2026-11-30",
+   "title": "培养适应智能时代发展的中小学生——解读《中小学生人工智能素养框架（2026年版）》",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE02blJnSmwwbDNTUm9uTGNVOUtVTG5vU1RSTlRJZHZrODI5cEptLTJfbHUzVEdyMDdmWW5yQnY3T3A2czB6bWxVeTJPWkxNMWxYeGU3ZUZObFpCU0xIamw5Zg?oc=5",
+   "source": "ThePaper.cn",
+   "tier": "a",
+   "also": [
+    {
+     "source": "央视网",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9LdkZWOHVKNlFWMlY0M2NTRW53bWk3QnZtNGx6UWlCUUd1SHN4ZmduejRlVkpVZnNPZWFWR3NUSzhraDFkYkRCTDIwcFhYX2pFTHZ2Q25nSVFiR093bEFESEVWS2JwYXV4QU1OMnR6NHoyMzZYMUx6cQ?oc=5"
+    }
+   ],
+   "coverage": 2,
+   "category": "政策与标准",
+   "regions": [
+    "其他"
+   ],
+   "importance": 3,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-01T01:45:49-07:00",
+   "keys": [
+    "5c61724dc8d7020a",
+    "7088682aa02335e4",
+    "92b4adfdf680cff9",
+    "fc2c976172e3f726"
+   ]
+  },
   {
    "id": "2026-11-30-54f0d9974d831c8b",
    "date": "2026-11-30",
@@ -164,6 +240,144 @@
    "keys": [
     "3264cbd0f21f8e9d",
     "b6df80861120e030"
+   ]
+  },
+  {
+   "id": "2026-11-30-db3aad73fbd24a86",
+   "date": "2026-11-30",
+   "title": "综述丨模型迭代注重效能 应用治理同步推进——11月全球AI发展盘点",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE40MnZoX3VMZFBhOC1ob0duUlpUSkhjaU1zWWpLMGs1aF84enY5amJQUEhYNWdGNTBJbDJMWHZXYWc3UWx0dGRaZ0dHWG1LeTFNaklybGk2UVhfUUNJWlVVTmVLWVB3R1VRV3drSlBJYlF3elIyajZGc0JsemYtNFE?oc=5",
+   "source": "新华网",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "全球/多边"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-01T01:45:49-07:00",
+   "keys": [
+    "0ff41c48c0dd19c5",
+    "db3aad73fbd24a86"
+   ]
+  },
+  {
+   "id": "2026-11-30-babae20f719a358d",
+   "date": "2026-11-30",
+   "title": "[正点财经]英国首相伯纳姆警告AI发展可能超出人类监管和控制能力",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5FaGg4T014OW9SaHVfMFBZRThYd0UyTGpiZ3BfZEZOd3Y1bDBfeXMzM1NiMFhUTFJuZlhiWUs0V3hJTDBvZHhzSFBJUGlmZk8xZ0s0elRqOC00aVY2RkZialh1QWFldWNxY1NPc0dSc0ZHeUZrRXc?oc=5",
+   "source": "央视网",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "欧洲"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-01T01:45:49-07:00",
+   "keys": [
+    "aa4284d412573117",
+    "babae20f719a358d"
+   ]
+  },
+  {
+   "id": "2026-11-30-0d86416de28f2363",
+   "date": "2026-11-30",
+   "title": "Cyberattack on UK welfare ministry was 'enabled using AI tools', says Burnham",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdmtzOTRRTkZvdDlPeVllbWVrdzVVZXdFa1FDSnBKbUxxSnZCbDVjUEZ6U1NHOEF6TXJudVhMYm1YbVFLQThSWS1qMF9oT0s1NWxtUWlJcTFCV0w5RjdnNVNFRlpHZUVTanNRUE9sQ01TWHQxM1FQMks2bi1RUmMxUFRXZ1ptRVdwQTVVcnZ2QzRtdHM2dnBRTVBDU0E0UElHd2pSMGNENkctV0V2VWk0?oc=5",
+   "source": "Euronews.com",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "欧洲"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-01T01:45:49-07:00",
+   "keys": [
+    "0d86416de28f2363",
+    "29345e7fb8ea0259"
+   ]
+  },
+  {
+   "id": "2026-11-30-05856592c4e4aef1",
+   "date": "2026-11-30",
+   "title": "Anthropic和Open AI同日发声关注AI安全 Anthropic暂停新模型训练至少六周",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5jMXdRMGVHUURzQzE4VmdXNXlqSmZVVFJ4OXhSckZFaXJLR1NKbnFEV0VOMFVVbzBDSkdqbkt1OU5EY0VjUUhXSnZhTGJZdHVZemdmY3B3NnZOcU9SSXNMOEpHREs?oc=5",
+   "source": "财新",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-01T01:45:49-07:00",
+   "keys": [
+    "05856592c4e4aef1",
+    "ba343793b55d36cc"
+   ]
+  },
+  {
+   "id": "2026-11-30-ffd7c3a4b18a3465",
+   "date": "2026-11-30",
+   "title": "OpenAI与Anthropic踩下研发刹车，网络安全板块大涨",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9raHFaZllmaVhucWlJMURlV2xySGtTaTNSTEtRTGJYWFBrRHBHclFVc0xBcXRXWDNFbHNhQkFaNzNMVDI3SmlRM082OXpzMlM5bzVr?oc=5",
+   "source": "第一财经",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-01T01:45:49-07:00",
+   "keys": [
+    "ed87b8c479b395a9",
+    "ffd7c3a4b18a3465"
+   ]
+  },
+  {
+   "id": "2026-11-30-d5ee89c066f03dbf",
+   "date": "2026-11-30",
+   "title": "Amodei Unveils Regulatory Framework Proposal for AI Safety",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVDJBTDgyYldqSk95U0ppcUYwQTRGUFVLY2ROY0EtSG1tOGdDYWVNdF8yNVFJLXRUTGotdnJtaVJ4bEc2Q1BrVEVfT2E2VVhZcFZKMHE0TUQ2M3RkTVRQZktVUW5jUm44S3habTRBU2x4Y2lSRmdtSWxudjlyRVNKTF9UcjlQanNUaVMzZHBvWUZGUVUwR3hFd1NwZkFmSXg1N19SS1pydjYzNFgzbjVWcmJzUHFza1ZvdWc?oc=5",
+   "source": "PYMNTS.com",
+   "tier": "",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-01T01:45:49-07:00",
+   "keys": [
+    "96da3a33d0a0bb59",
+    "d5ee89c066f03dbf"
    ]
   },
   {
@@ -758,6 +972,52 @@
    "keys": [
     "453a7f5a85efd58c",
     "b44dbc24593721d2"
+   ]
+  },
+  {
+   "id": "2026-11-29-ab8e1adb7b10c187",
+   "date": "2026-11-29",
+   "title": "Australia's financial system faces rising risks from AI, central banker says",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWGZ0WnJDTVhCb2hmcXJneXRsd21mbzNNWE5uUDJHWGRDVzBKLWl1WjY1ZURXb2VaVl9CVUZSb3NwNlc0YnZ4djk4MUtxdDVKdDlqUWVhWWlUTEpxc0sxT251VDZYd1Y1dnN5dEc5T1FteWlsMFlFMDdIRkVWeEkwYjdBUXpERy1GN3R3VVN5UjBCV0w3c2JOUm5fY1NFMzhaQjYwTzJNVjQxR3RpQ3BYdFNudlNVNmxmTWNwR1JfMA?oc=5",
+   "source": "Reuters",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-01T01:45:49-07:00",
+   "keys": [
+    "3edab049190a81d6",
+    "ab8e1adb7b10c187"
+   ]
+  },
+  {
+   "id": "2026-11-29-0d1a231c9e979273",
+   "date": "2026-11-29",
+   "title": "Feedback Gerrymandering: Steering Learned Judgments with Honest Feedback",
+   "summary": "A model trained to represent a community's judgments depends on who is asked to evaluate which items. When participant time is limited, each person can judge only a subset.",
+   "url": "https://arxiv.org/abs/2611.40097v1",
+   "source": "arXiv",
+   "tier": "b",
+   "also": [],
+   "coverage": 1,
+   "category": "安全研究",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-01T01:45:49-07:00",
+   "keys": [
+    "062e77b35b92dde7",
+    "0d1a231c9e979273"
    ]
   },
   {
