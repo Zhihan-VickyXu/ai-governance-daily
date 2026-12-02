@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T05:34:09-07:00",
+ "updated": "2026-12-02T08:20:48-07:00",
  "items": [
   {
    "id": "2026-12-02-c77377c0677f4e9f",
@@ -101,6 +101,75 @@
    ]
   },
   {
+   "id": "2026-12-02-89239a8ef5712078",
+   "date": "2026-12-02",
+   "title": "Europe’s ‘nudifier’ ban tests limits of policing AI-powered internet",
+   "summary": "The move threatens to expose gaps in Brussels and with national regulators in how EU AI rules are enforced.",
+   "url": "https://www.politico.eu/article/europes-ban-on-nudifier-apps-tests-limits-of-policing-ai-powered-internet/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "source": "POLITICO Europe",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "政策与标准",
+   "regions": [
+    "欧洲"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-02T08:20:45-07:00",
+   "keys": [
+    "4b9422549235f7dd",
+    "89239a8ef5712078"
+   ]
+  },
+  {
+   "id": "2026-12-02-4d253fb540842646",
+   "date": "2026-12-02",
+   "title": "Terrorists Aren’t Waiting for AI Safety to Catch Up",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNjFDcHhVbEVlTk9HN3g5bTNPdFVUOVg5WU9QS0E3dHp5SUE3elRqdWw0VVYzdWhhR0RCbUdZemppRDRqeDN0NjgwWUxBMzYtOFZXZEg1aU1wOU8zaThqakg1Z3RuOWVUWWRwdmxpOHJlRnBxTDhvRDlCZV9mMmdHRUJzWTVTR3NlR18tYUJzUER1Zw?oc=5",
+   "source": "Lawfare",
+   "tier": "b",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-02T08:20:45-07:00",
+   "keys": [
+    "4d253fb540842646",
+    "e298edc7123ee38a"
+   ]
+  },
+  {
+   "id": "2026-12-02-7f541da9f4eaea41",
+   "date": "2026-12-02",
+   "title": "Italy’s New AI Framework: Liability, Litigation and Enforcement",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQX2J0TzFJcFlfcFI1UENKeTlMUWZRcUZHNFFrbndLd09NcUQ4amFQZHBBalRKV2VSbVVBa1FhbFJ4LURnbnVHR21zUGNzYzlrYmxycERjejZPRFlEVGthemFxTklORE55SkhGcW02WHJSRWpndVNaTXFWcDA4cHMwSWszcFdqVE1aX0M5cTROSU0zZHFL?oc=5",
+   "source": "Watson Farley & Williams",
+   "tier": "",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-02T08:20:45-07:00",
+   "keys": [
+    "7f541da9f4eaea41",
+    "90eac7dd15a06b3d"
+   ]
+  },
+  {
    "id": "2026-12-02-62574f34f668c0f6",
    "date": "2026-12-02",
    "title": "瑞士金融监管局警示自主人工智能给金融业带来新风险",
@@ -131,8 +200,13 @@
    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9lbFZmZGFUaXlNRTdTRGNOUzBIOVltamxxNkdHQlNtVFVLX04xX3cwTG5HYnFuMzJQMG1tMUc3LW5md3dLVzNaNUVxUWxYRllkU05tOE56Zlk?oc=5",
    "source": "Jiemian.com",
    "tier": "a",
-   "also": [],
-   "coverage": 1,
+   "also": [
+    {
+     "source": "第一财经",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBXbjRQM25ERkdzZWNleDFKZWtvc2N2Y21FUENaSDMtYXVtYUpFUmtjQWM4Tzd2dmlUa0VfUC1Rc1RXdGxaRENCRE1zdTBPSXNLNTVJ?oc=5"
+    }
+   ],
+   "coverage": 2,
    "category": "行业动态",
    "regions": [
     "其他"
@@ -143,6 +217,8 @@
    "createdAt": "2026-12-02T05:34:07-07:00",
    "keys": [
     "019933a39acfbb0d",
+    "405a78e7a6ab2d97",
+    "45902ea4f7ef3d68",
     "ba60c7e02f3e96f6"
    ]
   },
@@ -368,8 +444,13 @@
    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOS1p5c2UxVGc0VWc4OV8yVm1LS202Z014eWQxcDFJWWk0ZkRBX3NfMDZFRmYxRzVwRVB5dGpuMENyQ25LLVRHZDN4dThpQ3Y1R01vQmMxd0kwNVVsampoWDU3d3gyMDFXNDRDcVk4NVdoZlU2ZkxuMERSVDk0WmF0Q2ZEdXl5eDlpTFFJYmJ1VERmcnF1TDJrdDY5Q0NZNm9XTWo0N0hpSEUxTFZ1MHFSWG9KUWYzVTcydndSNWNUUVN5Tzd2NmhMWHhmNGxhNjQ?oc=5",
    "source": "ABC10",
    "tier": "",
-   "also": [],
-   "coverage": 1,
+   "also": [
+    {
+     "source": "Jefferson Public Radio",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNlVWUmFZS1RlcmtyQTh3U3dPM0dBNDF0WFB4RWRaZVNRMWUtR0lpMXc4RnZtSTBzeThPX2VHSExkNUxOUzhpTmF4RE5XRUNtRllLVU45Z2hZZ19SWlBmRTNzSkl0MlF6ZWRFczFOYThnd3JaTFpnc3FSbmxkS0lWSWd3c0NURFBTeUozdXFZckFYTlhYSUYyMXp0QmktX2dYaWVmV2UzSGhuamtXcElhM3lMMmhKRDRtcHp3RGpCaDhnZkdV?oc=5"
+    }
+   ],
+   "coverage": 2,
    "category": "政策与标准",
    "regions": [
     "美国"
@@ -379,8 +460,102 @@
    "addedBy": "auto",
    "createdAt": "2026-12-02T05:34:07-07:00",
    "keys": [
+    "81953f175d3719a6",
     "8ad301a5b291b794",
-    "9757ad272461dce1"
+    "9757ad272461dce1",
+    "99a00f4d549347c2"
+   ]
+  },
+  {
+   "id": "2026-12-01-c7e1749496b4d228",
+   "date": "2026-12-01",
+   "title": "Google faces lawsuit from parents over AI in schools",
+   "summary": "Google is facing a growing backlash over its push to embed artificial intelligence tools into schools, including a class action lawsuit from parents of school-aged children and lawmakers calling for a investigations of t…",
+   "url": "https://thehill.com/policy/technology/google-ai-classrooms-parent-lawsuit/",
+   "source": "The Hill",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "美国"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-02T08:20:45-07:00",
+   "keys": [
+    "c7e1749496b4d228",
+    "e63954aeb4d125d7"
+   ]
+  },
+  {
+   "id": "2026-12-01-2e72af42a6e9bb1b",
+   "date": "2026-12-01",
+   "title": "Perplexity fends off some claims in Amazon lawsuit over AI shopping agents",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUGxMSnpvMVpXVVVwRE5hVHNta25XYVNWXzJON0stcGx5a19SREE3ZVVUTE9hbmJXaXhyano0bnZSWjliZFROUUFhVmlTRHhUU0I1eGJIR09HRWQ0Z1RkX1BLYzk5TlV4RWRwNlRmeHVlc2hRYnJEcFpLSXNUT3VCeTI3Y0NvZkg1eGN4a2dQemhSUzhjN2tXZWlidmExTnJNOTBleDFjcUhGaFp6UEszRVRlaDNZUDJLSHRxRHRpQjFKZw?oc=5",
+   "source": "Reuters",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-02T08:20:45-07:00",
+   "keys": [
+    "03e3b69a65b6f14c",
+    "2e72af42a6e9bb1b"
+   ]
+  },
+  {
+   "id": "2026-12-01-2feed8cdce73982e",
+   "date": "2026-12-01",
+   "title": "CNAS专家提出美国两党AI政策妥协方案：聚焦能源基建、移民人才与前沿模型安全立法",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE05WDZFbWtWZktPUXhIdUMzbHVhci1TbGlpMkE0N0ZCV0I5Vm8wQktKd3JGVDlPVFdQRFRkQUFJTXVOSEZLc0RvVFQ0RDlIM19VS29GZg?oc=5",
+   "source": "虎嗅网",
+   "tier": "b",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "美国"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-02T08:20:45-07:00",
+   "keys": [
+    "176eb677ecaf5b73",
+    "2feed8cdce73982e"
+   ]
+  },
+  {
+   "id": "2026-12-01-1d708cc4258fde43",
+   "date": "2026-12-01",
+   "title": "VishingArena: Evaluating Role-Dependent Safety of AI Agents under Social-Engineering Attacks",
+   "summary": "As AI systems are increasingly delegated authority to act on a user's behalf (holding credentials, executing transactions, and mediating communications), their safety is typically treated as a fixed property of the model…",
+   "url": "https://arxiv.org/abs/2612.01196v1",
+   "source": "arXiv",
+   "tier": "b",
+   "also": [],
+   "coverage": 1,
+   "category": "安全研究",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-02T08:20:45-07:00",
+   "keys": [
+    "1d708cc4258fde43",
+    "fb4e27a077f506d3"
    ]
   },
   {
@@ -1066,6 +1241,52 @@
    "keys": [
     "3264cbd0f21f8e9d",
     "b6df80861120e030"
+   ]
+  },
+  {
+   "id": "2026-11-30-6a6a56e26f3a4356",
+   "date": "2026-11-30",
+   "title": "中国电信星海御风2.0正式上线，AI牵引打造穿透式监管新引擎",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0ySURIWFphYWg3Z1dYQXdTQl9IZHREdTZaTmVoOWZqYXpUZ0l2SlZZTFNBNURWNjNIWEhEXzN4Tm0yMmVseDl1U2FtMUs5bHN4MndsbFh0OE8?oc=5",
+   "source": "Jiemian.com",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "中国"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-02T08:20:45-07:00",
+   "keys": [
+    "6a6a56e26f3a4356",
+    "be15c2568aa63449"
+   ]
+  },
+  {
+   "id": "2026-11-30-ec3f86ed714d17ee",
+   "date": "2026-11-30",
+   "title": "The Rights Monster: Legal, Ethical, and Scientific Problems with AI Personhood",
+   "summary": "Human civilization rests on personhood. In an extensive investigation drawing upon neuroscience, philosophy, and law, we show how granting personhood to frontier AI systems would be both unjustified and disastrous.",
+   "url": "https://arxiv.org/abs/2612.00121v1",
+   "source": "arXiv",
+   "tier": "b",
+   "also": [],
+   "coverage": 1,
+   "category": "安全研究",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-02T08:20:45-07:00",
+   "keys": [
+    "5baaf9fd6484102f",
+    "ec3f86ed714d17ee"
    ]
   },
   {
