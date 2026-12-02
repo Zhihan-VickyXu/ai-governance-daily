@@ -1,6 +1,803 @@
 {
- "updated": "2026-12-01T01:45:52-07:00",
+ "updated": "2026-12-02T05:34:09-07:00",
  "items": [
+  {
+   "id": "2026-12-02-c77377c0677f4e9f",
+   "date": "2026-12-02",
+   "title": "AI Act ban on nudification apps starts applying",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQVMtSzNWVWVrUGxPdUFaQU9SN3RuWEhNenRBMXFjMUhPT0lvUVYtbkVQVEpHbkJlTHdBMGlldlhjME1wODhhVFRwLUVaejM4RkFHOUlKYUpSckVFWWtSYmNsRzJLWUpzakk4QTZ1aDJZTFppa0psY2Y3blhtcUF1N1hsQ0o2TlJaOVZuY3VHc1M0TjR3dEhjMmc4bXQyd3pYZ1p0WEpOX3lGd1E?oc=5",
+   "source": "European Commission",
+   "tier": "official",
+   "also": [
+    {
+     "source": "Shaping Europe’s digital future",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQWpEOTB0VDNpUVBaMmktU3Rja0UzcGNBYVRlaks0MFJWQU8wVHg5Z25MaHZPMnhvRGF6d1hTSmlSbm5TRUE1cTQ5VTVoT2VSQ2hlX2JjeDhsLTRnUVZDSTVtRmllc2FXMVFsSVVaem15bm51dmJQSzZTRHk4UnNoeWZCY3JrNC1haXhxREhHcw?oc=5"
+    }
+   ],
+   "coverage": 2,
+   "category": "立法与监管",
+   "regions": [
+    "欧洲"
+   ],
+   "importance": 3,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-02T05:34:07-07:00",
+   "keys": [
+    "61db15e81ab2f8a4",
+    "79f346f85ffd5702",
+    "aef3f4f4b2cdf067",
+    "c77377c0677f4e9f"
+   ]
+  },
+  {
+   "id": "2026-12-02-9eb29e72fe908c33",
+   "date": "2026-12-02",
+   "title": "Consultation on the draft guidelines on prohibited practices for AI systems generating non-consensual intimate material and child sexual abuse material",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOT0FnNVZiNS1JX2FBODhjRW5vU1M4SnhsYndJYlhPM1p5UHVyX0tVdDlqWkdIWjBpLTRtM0NBN0pPWXZDbGdmcGU4bm1oM2dIVi1UM3gzMjZSbEx4SlA4TVZWMm5NU2FDbFE5SE1WWDdBbEpBMVZwdkFneFZKRWdJZGltc0RYQlN4aERJOW42Z1h2blRGQVRjQ21tcXR2d3QtRWpMd3NJbnpRNktTVlk0ZndIZGtIb1NoS0EwalpvbWsxN2ZSRkdxOUJ2NW51S2NHZEhPWmZtSFFudVpoR242M0xRWGt6dw?oc=5",
+   "source": "Shaping Europe’s digital future",
+   "tier": "official",
+   "also": [],
+   "coverage": 1,
+   "category": "政策与标准",
+   "regions": [
+    "其他"
+   ],
+   "importance": 2,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-02T05:34:07-07:00",
+   "keys": [
+    "85b713b234216b51",
+    "9eb29e72fe908c33"
+   ]
+  },
+  {
+   "id": "2026-12-02-f7633f046098413a",
+   "date": "2026-12-02",
+   "title": "Parliamentary Assembly committee calls for stronger safeguards against gender discrimination and violence in AI",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPSFJaR1czajg1MWM1aGxBNlpkdF9tZTFYNi1fM0NpRHpxSktXRkFRcERrTGZzRFB2LXlsdlRheXF2N0N4TXZBYUlwd2MwNzdHd3FpbVNVZm9oYlRwYVRKZzdZVWpBeU80QkpvRzdKM2xMd1JtdmdBeGllWmlXaDk4Tjczcy1LRExmZ0p4SGZUanZyTmoxWlFkQmtxY1lXVVZybXo1QUdETk4teWtPTE5qRnlJU3p1VjVOSVM1T2RNdVZ2ZjA0ekFxdGNHbDRjOVlqYWJYTUI0VExFX2llc2U2aQ?oc=5",
+   "source": "coe.int",
+   "tier": "official",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "其他"
+   ],
+   "importance": 2,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-02T05:34:07-07:00",
+   "keys": [
+    "33b0af2f9f147e24",
+    "f7633f046098413a"
+   ]
+  },
+  {
+   "id": "2026-12-02-581838f9eaba9640",
+   "date": "2026-12-02",
+   "title": "多部门联合印发意见：开展“人工智能+城市治理”试点城市建设",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8zMmRhTDg5bmRWTjJWUWpoZ1NZbmdBcnpuYXpPcmgxbDRCZnR3ZGRPNURsRmh5NXFzdFhCZEwtLVh2R1pGc0pUQ1lWeHp2Q25oaEZIQUczaFpWRFlHZGl4Zg?oc=5",
+   "source": "ThePaper.cn",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "政策与标准",
+   "regions": [
+    "其他"
+   ],
+   "importance": 2,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-02T05:34:07-07:00",
+   "keys": [
+    "581838f9eaba9640",
+    "91bce0061a085c66"
+   ]
+  },
+  {
+   "id": "2026-12-02-62574f34f668c0f6",
+   "date": "2026-12-02",
+   "title": "瑞士金融监管局警示自主人工智能给金融业带来新风险",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1HUWMySEdmb1l6ZDFEMUw3UXlQQmxQbHJDVXd6OElYNXZLY3MzWlhCY2Nta3VRSHZoMk5PZldLbzU1eG9nZjhBNU42cjB3cVdGcGJOdjIzaFM?oc=5",
+   "source": "Jiemian.com",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-02T05:34:07-07:00",
+   "keys": [
+    "53480f1318bb4f1f",
+    "62574f34f668c0f6"
+   ]
+  },
+  {
+   "id": "2026-12-02-ba60c7e02f3e96f6",
+   "date": "2026-12-02",
+   "title": "我国将实施“人工智能+城市治理”行动",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9lbFZmZGFUaXlNRTdTRGNOUzBIOVltamxxNkdHQlNtVFVLX04xX3cwTG5HYnFuMzJQMG1tMUc3LW5md3dLVzNaNUVxUWxYRllkU05tOE56Zlk?oc=5",
+   "source": "Jiemian.com",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-02T05:34:07-07:00",
+   "keys": [
+    "019933a39acfbb0d",
+    "ba60c7e02f3e96f6"
+   ]
+  },
+  {
+   "id": "2026-12-02-7157607797f08380",
+   "date": "2026-12-02",
+   "title": "住建部等九部门发文，到2030年打造一批高水平“城市治理智能体”",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8xNV9qUjRsSl9sTjhaVllpUUlPaFQwZkIwVlg3aUFLU0p0cWpSRzk5TU5xVHZzMXFydnBMQWVMUDVIVHRrR2R1TElaYldGODF3YTlZRHY0SGY?oc=5",
+   "source": "Jiemian.com",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-02T05:34:07-07:00",
+   "keys": [
+    "5120a2df441616da",
+    "7157607797f08380"
+   ]
+  },
+  {
+   "id": "2026-12-02-13e46bccba5d4385",
+   "date": "2026-12-02",
+   "title": "9部门：到2030年将建成一批“人工智能+城市治理”标志性创新工程",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1PcXhSdUx0WHdZTmpveGJ6WnFXTE00UHJ3cFpfbkV1RGI5UTk1RVE1VDFVQTJkd011blBqbDVodjNEYUdhcjNKcVZfeDltZG1xRUtydFZhQVlWLUJBUkNNSg?oc=5",
+   "source": "ThePaper.cn",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-02T05:34:07-07:00",
+   "keys": [
+    "13e46bccba5d4385",
+    "7236b8e1b1814a89"
+   ]
+  },
+  {
+   "id": "2026-12-02-da63e98cec5d1597",
+   "date": "2026-12-02",
+   "title": "“城市治理智能体”要来了，9部门部署“人工智能+城市治理”工作",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBLdHZZMGRjXzZ2VV80UGozQ0hSQmFacHJORGVnaXVhN0l5X2NaWXJseERaX2phc3NNR2RINGlsNzR4N05mQ2VxYWFhSkk0Q0hpbHIyMjNGNDhaQW11c3pHWmZUWkNUNTlJazNKMmRn?oc=5",
+   "source": "人民网财经",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-02T05:34:07-07:00",
+   "keys": [
+    "68040ca6beddeb1f",
+    "da63e98cec5d1597"
+   ]
+  },
+  {
+   "id": "2026-12-02-e426f2c8a5673d98",
+   "date": "2026-12-02",
+   "title": "UK Has Unique Role in Shaping AI Regulation, Minister Says",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQjZ0MUltNzZVa0JPSzYxVlBQYzRPSXRHQnhQMmthYXhoNk9IbnhDSmR3aks3WFZnOGdyVFVrcEdEc1JmSFhFTUgxRGg4dWk1cHFLc1hmbHhjQmpZekdkSEp1SmxFbm5sd2VnZ1I2TlZWeGQzeXRoNWJ4Ymw3T1R0NlhhQXg0cnJJT1gzMmtsRUUxRGFBb05peHdzX0JaVEk5ZERWUDBick5OeVdm?oc=5",
+   "source": "Bloomberg.com",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "欧洲"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-02T05:34:07-07:00",
+   "keys": [
+    "42f2d864beb38013",
+    "e426f2c8a5673d98"
+   ]
+  },
+  {
+   "id": "2026-12-02-fe4bb7dfbca21aa7",
+   "date": "2026-12-02",
+   "title": "Scoop: Sen. Bernie Sanders will declare AI a national emergency on the Senate floor Wednesday.",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1SOEM1R2dZLUJySVByMTY3R2N6NzNJSWR6TmRrdDZJV01mcEpEOGJpUEtxV3ZEemhvTk9jYjVTSHRDQU96VWliZFd2TDNxenVoRzRESDdETDg4MEJrekFQeEtmR29uUDgwdTV5ZmlPZ2puZlp0dmYzQw?oc=5",
+   "source": "Axios",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "美国"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-02T05:34:07-07:00",
+   "keys": [
+    "6a5c9448358ad1c3",
+    "fe4bb7dfbca21aa7"
+   ]
+  },
+  {
+   "id": "2026-12-02-3c56a4eadd1a29b8",
+   "date": "2026-12-02",
+   "title": "‘A line in the sand’: how Andy Burnham woke up to AI risks",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQOHZBQ1NjXzFIa0F3RkxKNDNiNWV5VEdULUVkLU9jMGFSRFhkeldvYlpnYmxyRmF0RjloTlJRcmxDelRXZzQtY3Y5aXdyWXUyRi1oemJEdmdsNGx5TGlnWGZQN2tlRDlNbTRqUjhmZkJDSkZXUGpkWG5CdU9BSUtIZ3pzbWdOcWJZR05fRUdyREFMdw?oc=5",
+   "source": "The Guardian",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-02T05:34:07-07:00",
+   "keys": [
+    "3c56a4eadd1a29b8",
+    "e18219dc240d348c"
+   ]
+  },
+  {
+   "id": "2026-12-01-2c6d56445a099df0",
+   "date": "2026-12-01",
+   "title": "Gavin Newsom to issue executive order on AI next week",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWFFYbkZnMlhrazlwdTJ3blg2LVhfTDdtY3Ntdy1icjB0dUlHQlZBcEVGWHhhMjNhejJpZlVQZVAtS1I5Q1p0dUtpWVJMU2ZzQnFyQkJtdHNsY1RhTkVfbElxaDFGNWxiOUVybkNTVjM1S043ODJVT0sxYWpIM3VnNDAxeUx2YkhiV2s0Z1ZYTTZwODFUeXpSRkhMaFFaVEU4bTg1UmpR?oc=5",
+   "source": "Politico",
+   "tier": "a",
+   "also": [
+    {
+     "source": "CASRAI",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNEhmUWhQSE1CSHo4VHNnamlldlAtaUpGREhYYW42a25EV21sMWc1UEVBb0psNEdmekpyZC1QeGpHQXo0T0FqbFZIVlRvUGJSaUJhR2NCby1HX1Q5Q0NPclRYcVQxc0I4anhVTW51Sm5wQktZdjRiYklmek1vX2pIRTNmS1k?oc=5"
+    }
+   ],
+   "coverage": 2,
+   "category": "政策与标准",
+   "regions": [
+    "其他"
+   ],
+   "importance": 2,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-02T05:34:07-07:00",
+   "keys": [
+    "2c6d56445a099df0",
+    "58d8b2307d3ab640",
+    "86c52f8f5cebec4a",
+    "f29f088c3a5238e6"
+   ]
+  },
+  {
+   "id": "2026-12-01-091412025f0a09a0",
+   "date": "2026-12-01",
+   "title": "Canada Took Government Web Service Offline After AI Cyber Breach",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVjZOZGs4QjVPZGJuTmRUd1V1V08xajBSbUk2SjlQdHZhZDRXdXJYeksxcUhVQk5NeVhUT1N6SC05RklFYVJfRTRoSjJ0ODRSZC1FN0NmTEJSTmdmU1NUMllzOHRNbTN4VDJGa1lSeU1XRFp1RThuaE5oa3NVVlVpbVVrNXBNdExpbE9BWUZBSXp4RkxHR01qSFdnSTRmOFZXOWJvWEFEY0N2NUNYaVpWc2o4czlNUQ?oc=5",
+   "source": "Bloomberg.com",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "安全事件",
+   "regions": [
+    "其他"
+   ],
+   "importance": 2,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-02T05:34:07-07:00",
+   "keys": [
+    "091412025f0a09a0",
+    "361eda90d9890421"
+   ]
+  },
+  {
+   "id": "2026-12-01-a5beedbf5bb1fcb8",
+   "date": "2026-12-01",
+   "title": "Congress passed a giant infrastructure bill",
+   "summary": "A sweeping bill that overhauls how the US builds energy infrastructure just cleared the House, and President Donald Trump is expected to sign it into law.",
+   "url": "https://www.theverge.com/policy/1048405/bipartisan-infrastructure-bill-baaja-passes-energy-data-centers",
+   "source": "The Verge",
+   "tier": "b",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "美国"
+   ],
+   "importance": 2,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-02T05:34:07-07:00",
+   "keys": [
+    "24fbdefc39146ddd",
+    "a5beedbf5bb1fcb8"
+   ]
+  },
+  {
+   "id": "2026-12-01-9757ad272461dce1",
+   "date": "2026-12-01",
+   "title": "Newsom plans executive order targeting AI safety in California",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOS1p5c2UxVGc0VWc4OV8yVm1LS202Z014eWQxcDFJWWk0ZkRBX3NfMDZFRmYxRzVwRVB5dGpuMENyQ25LLVRHZDN4dThpQ3Y1R01vQmMxd0kwNVVsampoWDU3d3gyMDFXNDRDcVk4NVdoZlU2ZkxuMERSVDk0WmF0Q2ZEdXl5eDlpTFFJYmJ1VERmcnF1TDJrdDY5Q0NZNm9XTWo0N0hpSEUxTFZ1MHFSWG9KUWYzVTcydndSNWNUUVN5Tzd2NmhMWHhmNGxhNjQ?oc=5",
+   "source": "ABC10",
+   "tier": "",
+   "also": [],
+   "coverage": 1,
+   "category": "政策与标准",
+   "regions": [
+    "美国"
+   ],
+   "importance": 2,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-02T05:34:07-07:00",
+   "keys": [
+    "8ad301a5b291b794",
+    "9757ad272461dce1"
+   ]
+  },
+  {
+   "id": "2026-12-01-97fa445a22f554ec",
+   "date": "2026-12-01",
+   "title": "Lawmakers question regulators on AI, bank failures in House hearing",
+   "summary": "House lawmakers pressed federal financial regulators on the risks of incorporating artificial intelligence into the U.S.",
+   "url": "https://thehill.com/business/6252037-house-ai-banking-risks/",
+   "source": "The Hill",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "美国"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-02T05:34:07-07:00",
+   "keys": [
+    "97fa445a22f554ec",
+    "a5bc4c7da1d090e3"
+   ]
+  },
+  {
+   "id": "2026-12-01-e2a89f2826a5df7d",
+   "date": "2026-12-01",
+   "title": "UNICEF chief warns on AI risks for children, calls for regulation",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWU4wWkZIdFBGY1EtZUpvUXFkdmhmTUhoRTNVdk9GeVdyR3ZzYllqQ3Zjcll2c3VoN3U0aTVpTXBFNzY2MWhiS3EzekVKZkFKaHVTR09BOElCRWRvUFU0eVVJNzdzOWVac2RvdlRkN3NGSV9LRTdqZXRNVU9xemhPZGVTcmRmdGVWTTFkUnBMeEFxQng0aG8ybGVweHhnZkQwTDFPMGNVSjhDc3VTbkRZbUJR?oc=5",
+   "source": "Reuters",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-02T05:34:07-07:00",
+   "keys": [
+    "308c68809f75c314",
+    "e2a89f2826a5df7d"
+   ]
+  },
+  {
+   "id": "2026-12-01-975398bf5c463d82",
+   "date": "2026-12-01",
+   "title": "Anduril’s Stephens questions Congress’ ability to regulate AI",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSUY1NEtEcWJFWV9IZ05zWWtPbWhhWmJlQXcxS0RFcUV1d2ZkUDFUVDBuUlBuekExeEFTLVdEbEs4cFNLQm1YOWZJVy14ZEZKOHJjQnJFWW9RT3dRQkJSM3NHUTNTcURrcUJBSVppSDMyNndWTXFxNlhoMjJrMk5Vc0pJSUotYmttd3JST1lmckdMLTBWN19YTFNSLWt3N09QX0VuVUZWNmNCRExjQ2c?oc=5",
+   "source": "Politico",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "美国"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-02T05:34:07-07:00",
+   "keys": [
+    "975398bf5c463d82",
+    "ba4dc1882d4815ed"
+   ]
+  },
+  {
+   "id": "2026-12-01-c8a2f6077d5e8d18",
+   "date": "2026-12-01",
+   "title": "11月香港保险业客户信息安全事件连发，AI时代网络攻击不只降低门槛",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAyajFpVXYyMFlpQTJmNlhSVG16SUFkY1RsemVzMHdpMVhTWl9TTjk0aFo0VmhjM19tMFNZOXZIdExhZ2R1ZnI3UUQzWHVibXJST2hvakNR?oc=5",
+   "source": "Jiemian.com",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "安全事件",
+   "regions": [
+    "中国"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-02T05:34:07-07:00",
+   "keys": [
+    "c6f22d63255d6efb",
+    "c8a2f6077d5e8d18"
+   ]
+  },
+  {
+   "id": "2026-12-01-bca22ed7f5e14ead",
+   "date": "2026-12-01",
+   "title": "California policymakers discuss the future of AI regulation",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUWt6V195V1ZLQ21FMEdVTkVfWjlkZUtJXy13LTJPcjhIMWxKQlp0N0FFcGwwd2M5WVJoY3d6Zmg3eUdDeE1NQjBXYVVYVkRpbm82SENLWHV6YkdwelJQVFkwaEttYWpMVzhRUFR0ZnhUTm9Vc3lMU1dJZ0xlQnNlMlhHaXRfVUxhcG41T1RNYWJGU3UwckFabVQ0dnM4eTgwR19Oc20tSjN5T3RJaGc?oc=5",
+   "source": "Politico",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "美国"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-02T05:34:07-07:00",
+   "keys": [
+    "77605f3fbcd27f5a",
+    "bca22ed7f5e14ead"
+   ]
+  },
+  {
+   "id": "2026-12-01-f02597a91bff5740",
+   "date": "2026-12-01",
+   "title": "Reps.-elect Wiener and Jones discuss next steps for AI safety and regulation",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPV1FPSEtMNU4wZThNdzBJOTJTQkJUYVh6YWFtWF9YQkhVVklIOTNXRURhTElOUW1UdEpZQ3RmaUZ4TGFWYlVmUTAyR2JWWmlnYUhEMlhEV05FbldWLVZIS3pIUEx2MWRJVnk1M2ZjNlhxZUlFR3A4MnRkbmJYNFlaWFFWT0tuOTRuNUxFUVlTclk2U184OGRkTl9vTlBOSWFEdkFSQklJTjFyeGFURTlQSUR4RmxteWw3TFFDX0VJdU1VRTQ?oc=5",
+   "source": "Politico",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-02T05:34:07-07:00",
+   "keys": [
+    "4bedbe8e31dd1013",
+    "f02597a91bff5740"
+   ]
+  },
+  {
+   "id": "2026-12-01-67f9770dfc0f4422",
+   "date": "2026-12-01",
+   "title": "Macron says AI liability should fall on companies, not tech execs",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTGNiY2VlX3o2Q1R2UmlZdkRuTlUtTWhPSi1OejczSm1pZllmOV9CajVwWTV5d2RiSDU1YU5vSWJwbGswdmNqTXpUam1acTFSTThrTGZmbWlNYzV4WV9EQ0U0M1R3T3gtSTVibXZQZGlFc1NUeEVBbEhTaTRqMVU0OEtkNkpTVjJqNHR1MEpMOA?oc=5",
+   "source": "Politico",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-02T05:34:07-07:00",
+   "keys": [
+    "67f9770dfc0f4422",
+    "a897355b59fbdf2c"
+   ]
+  },
+  {
+   "id": "2026-12-01-d986f8e785cf641e",
+   "date": "2026-12-01",
+   "title": "Watch What's Next for AI Regulation After Jensen Huang Hearing",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQWh2c090Yy1xanczaEdBMm44TXBhbERRLUJ6VWxpNmNDbVdVbHNfTUF0WGhhbjBTUHBtVlZESld5V1E1UkNObXFnRnJ3UlZaemYzYW5YWkJ6YWUwd2JLdjRPR0FNZC1zYVFaT2RCRnItMC12RTVDV19UbHFGZnQwUXM0dmo3WldZQWtpRmg0ZHZzN1RpcmJ5ZEpVMXNPYXB4OUVaYUtQSWhDaFFUMXZLZQ?oc=5",
+   "source": "Bloomberg.com",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-02T05:34:07-07:00",
+   "keys": [
+    "66dac36a67494904",
+    "d986f8e785cf641e"
+   ]
+  },
+  {
+   "id": "2026-12-01-bb846b512c9d76e8",
+   "date": "2026-12-01",
+   "title": "UK watchdog urges banks to prepare for AI-driven cryptography risks",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSWNMdGxiZ0FXLTRsdmo3V1doZm1ueHZNZWwyc2RUNXdBV3hWWXJZSHdxWlhqbEktM2cyVnRrU3pTVG1rSXBYeE9MV2lCV2dnektYc19pTThIOURSVGMyTGVIQklsTUlIT2UzNmJwT0NsN3pQSXNQeHdyMmp6REVPMktDVXpLNm1NT3VaTV9BY0ZBSXF6SW9LeG1KRUNlcDVxb01xag?oc=5",
+   "source": "Reuters",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "欧洲"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-02T05:34:07-07:00",
+   "keys": [
+    "79e11418ba2027db",
+    "bb846b512c9d76e8"
+   ]
+  },
+  {
+   "id": "2026-12-01-cad2801bd1503683",
+   "date": "2026-12-01",
+   "title": "Asm. Rebecca Bauer-Kahan says AI safety standards must go further than SB 53",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPR0hMMlFGbXk2Vm56NGIxRWFnSUVQZV9TdXQ5X3VJbG9yUXpnanJxT2lBcHQ3QUR0OXNxZnlGRE1ZaE9QT0VlSjNwU1dhUDZaNkpGeGFzbEJwZThQTHlSNlREQWJVMGJVSEctcXBZYVNaY2FQR3VPTkNQLTdjZmhpdHFXUEZfTVc3TUVaY0w1ekZsQWVVTGJPV0RyQU9MRGFHYXRjQ0FNdnVkR1dFdFhJQmpBdHRQUmJmSGtOMGNNZERyamc?oc=5",
+   "source": "Politico",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "政策与标准",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-02T05:34:07-07:00",
+   "keys": [
+    "4b0b0274f969a353",
+    "cad2801bd1503683"
+   ]
+  },
+  {
+   "id": "2026-12-01-e052bf6ad37a4f39",
+   "date": "2026-12-01",
+   "title": "California’s consumer czar Rohit Chopra is coming for the chatbots",
+   "summary": "Former CFPB chief discusses his new role as the state’s top consumer regulator, oversight of AI and why consumers feel powerless against corporations Rohit Chopra knows a thing or two about fighting for consumers.",
+   "url": "https://www.theguardian.com/us-news/2026/dec/01/rohit-chopra-consumers-chatbots-ai",
+   "source": "The Guardian",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "美国"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-02T05:34:07-07:00",
+   "keys": [
+    "02df88e5bec26f62",
+    "e052bf6ad37a4f39"
+   ]
+  },
+  {
+   "id": "2026-12-01-c160103bbc972941",
+   "date": "2026-12-01",
+   "title": "Megaspeed's $13 billion in AI computing deals: What internal records reveal",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPV3RFZTJVVG5XVG5POXlMQWxheUxhcjFxcXM2MjZUX2dRT0Q2dVNZU0dLMWsxdEdQRWhDdFpzMGp4eTB0LWlRaVQ4YU5uMVFYWHo1a1N6WU9RTExGdUJYUEktWGdwVUM1UUJhb3RsZE91RjVTTFRubTJFQ2F1ZDVhc21VeDVob1dyYmVMNS1ucURGOFp0Y3JsNTZub1Q4TzNpeV9EaXhZUi16NExRbjVCNkpvRnJ6Ukt1VFl4NHpQSUF0OFZzR2I3N29R?oc=5",
+   "source": "Reuters",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-02T05:34:07-07:00",
+   "keys": [
+    "c160103bbc972941",
+    "d25ce594e4b7b3de"
+   ]
+  },
+  {
+   "id": "2026-12-01-35d23274e495a949",
+   "date": "2026-12-01",
+   "title": "OpenAI’s Nonprofit Becomes Largest U.S. Charity, With $167 Billion",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPN25PZGI1RmpkOURkRDlMc1Q4ejN1bnRIUTFzbHRoOW1aTWt0OER5UHlIUkl6V2FIeUhtcDdQNDM1bHJDc0dWUEFwTk1Fd25qNG80azR5YnpzZ01RalJkVHZNSlZ5ZnpfakFmOUUyZjYyb09UQTVrQ0poYTMyMmQ4Q2tib2ZzZGVUc3d2WA?oc=5",
+   "source": "The New York Times",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "美国"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-02T05:34:07-07:00",
+   "keys": [
+    "35d23274e495a949",
+    "b784cbd87ad169f5"
+   ]
+  },
+  {
+   "id": "2026-12-01-5ad2ebad31a2efa2",
+   "date": "2026-12-01",
+   "title": "Tech megadonor Chris Larsen calls for ban on self-improving AI",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcWQ3cldac0ZHYWU2T2tkV2RGRldBd0RVYnpuZ2VxYzVpWmtVZHdqNDdiNkV4d0NkdndlcDVkRFdnSDd2WVVwWkdKSUdkOXRJZnhjTWZramNYU24tUGtmYlRYc0lNRHlLOUppTEtvU3M3RFdlTUxKLTFPdWlvNzR0QjRObDRzejJBUUx5U2o5TFRuRl9YR1hYQWtWNUNxQlNxLUc5Y0dFSzdrSzl4eU5zYw?oc=5",
+   "source": "Politico",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-02T05:34:07-07:00",
+   "keys": [
+    "5ad2ebad31a2efa2",
+    "cdb2609f49c9f51f"
+   ]
+  },
+  {
+   "id": "2026-12-01-86d41ec6045a2f0c",
+   "date": "2026-12-01",
+   "title": "EU ministers call for global AI safety pact after new Anthropic warning",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcmVCekdpRzNaQjdCUG5SeDNET0FBLUkxX19RV1V1N0ZKdmxTSEZkMUdfV1VmT0tQNFFmLVM3Vm9uX1pDUjhMRmFlS09fd1ZDUWJMelliT2tGUDVkNS1YWEpDaDY0R3R2XzRmVEstY1ZLUmVuTHNsVERWSnk5Z3lnd1QzYWRMaXVqUnlCekVFZlBjMzIwRzVkcWtyMTNnb3B4TktuQ2xkMA?oc=5",
+   "source": "POLITICO.eu",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "欧洲",
+    "全球/多边"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-02T05:34:07-07:00",
+   "keys": [
+    "855250bd477cc94e",
+    "86d41ec6045a2f0c"
+   ]
+  },
+  {
+   "id": "2026-12-01-7f46e45e58e8e2ff",
+   "date": "2026-12-01",
+   "title": "Democrats risk getting frozen out on AI",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbTdsMmx5NEZ2cWJIcnZQSGNaenhtd3dYVHM3aXRvQkxmaVhUcm5jV2M4d0ZaRVdZN0E2QzVKdEZwMjRhY3piNnZ3ei04WUowZmFxUlNsdURnZkdFcUZlNmIzZDV0SllFUlU0eVRlajFuMnFpa29SU05TRERDYjRJMDEyWk91ck3SAYwBQVVfeXFMTVV4WWJXYzFUY1Z3MjZXYWkzTTJna3l1ZFhfeFdFMjh3TzhWaHpIcW9ONzdUZVg2a0lLVURoVlVUeC1CLUZGX0tMblJhbjVTQ1psSi02QlJxR1UwTTVfVzBwNHpXajhWeTcwRFluYS13TlJNNDBPV29jUzVxQ3NaWnVMX2NuLXNhMHV3d00?oc=5",
+   "source": "The Hill",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-02T05:34:07-07:00",
+   "keys": [
+    "7f46e45e58e8e2ff",
+    "c32abfaa332359df"
+   ]
+  },
+  {
+   "id": "2026-12-01-18d461fb6ab7abd5",
+   "date": "2026-12-01",
+   "title": "Democrats urge probe of Google’s AI policies in schools",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZ1JjSUZEam1IT0lTVmRScG5vS2dQZTFSejgzTEZpX1A1UGtHd1pQYkRtWktmQlBlWk9pLVhISl9TRjhOZDFXbmlwUHRPejFVZGZYcGVfLV9kUHR5UkhEcFBITGpodkMyX1RIdThnTkppUTB2ZVp0VUplN1RTc3doSmtaQU9mcGFJYVFTUUVWaHpvblFyTzVJdHJ6LU9MamtFaVlEZUtsVQ?oc=5",
+   "source": "Politico",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "政策与标准",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-02T05:34:07-07:00",
+   "keys": [
+    "18d461fb6ab7abd5",
+    "8d25b181b3978d60"
+   ]
+  },
+  {
+   "id": "2026-12-01-f10e5655ad8a9777",
+   "date": "2026-12-01",
+   "title": "同态科技以密态计算筑牢AI安全底座，驱动可信数据空间高质量供给",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9oUjBoZ09MS3JnNEFKSU9idTZGRjRxYkxOekc2WmZGRTV4UXZPWXllVzRJSGtPZUVOZzVxZnhuRjdST3RGdFhEankzUzFmekFoNUFUTFpiRjU?oc=5",
+   "source": "Jiemian.com",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-02T05:34:07-07:00",
+   "keys": [
+    "82065cdfe499413c",
+    "f10e5655ad8a9777"
+   ]
+  },
   {
    "id": "2026-12-01-3323915c34f2de15",
    "date": "2026-12-01",
@@ -89,9 +886,13 @@
     {
      "source": "人民网观点",
      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBLSHlrX3hOd3ZuQlpMVU9NNXItYTFETWpRaVpuRVd1ZDRSY0czQTBYaFR5QlliS3Y4b1JOMFQxUWpPZ18wSGc4WWRlZ1NRZHFCWDVGektGbXpWVVVaRWJtaXgxY0J4ckMwdWJVWDlaY3o?oc=5"
+    },
+    {
+     "source": "中国共产党新闻网",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBMU3FkWUpIMU0zX1lsQzhSR1lQQkt4S3lkTkctczlfRTR6MldlX2g0QjFKV1dkUlQyR0RKNHJJUzBMTnVnSWlYWjBVX19hQU9tUHFLUFJzUktKMktzVGU0VWZGbGlEUDZocms0?oc=5"
     }
    ],
-   "coverage": 2,
+   "coverage": 3,
    "category": "行业动态",
    "regions": [
     "其他"
@@ -103,7 +904,9 @@
    "keys": [
     "0e52431fc5abef80",
     "54f0d9974d831c8b",
+    "8ab403ef6d657f9e",
     "8dc263b7959cb3f2",
+    "d7d70006ff5c7285",
     "e0cefd0dbcff1ef8"
    ]
   },
@@ -141,6 +944,29 @@
     "33eebda2ef891f53",
     "4af3d64fc474b6ff",
     "d6af36d0659a3adb"
+   ]
+  },
+  {
+   "id": "2026-11-30-0c0a7a14a20f7cc6",
+   "date": "2026-11-30",
+   "title": "中小学生人工智能素养框架发布_中央部委动态_首都之窗",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBfY0RfZ2JabGJJUjM3cjJ4WS1kSWtpdFF2MHVrZzhSVzU1eGR6RDFZb0x3YzZCYm54Y3JoTGZyZjZQVEN4THFJUUVHNk9tY2ZBLUgyZnhaVE9kZ3c1bVNiVXh3VTJIS1RJNTBCTTYxWVNEeDRSYk1B?oc=5",
+   "source": "北京市人民政府门户网站",
+   "tier": "official",
+   "also": [],
+   "coverage": 1,
+   "category": "政策与标准",
+   "regions": [
+    "其他"
+   ],
+   "importance": 2,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-02T05:34:07-07:00",
+   "keys": [
+    "0c0a7a14a20f7cc6",
+    "299741078f14e12e"
    ]
   },
   {
@@ -250,8 +1076,13 @@
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE40MnZoX3VMZFBhOC1ob0duUlpUSkhjaU1zWWpLMGs1aF84enY5amJQUEhYNWdGNTBJbDJMWHZXYWc3UWx0dGRaZ0dHWG1LeTFNaklybGk2UVhfUUNJWlVVTmVLWVB3R1VRV3drSlBJYlF3elIyajZGc0JsemYtNFE?oc=5",
    "source": "新华网",
    "tier": "a",
-   "also": [],
-   "coverage": 1,
+   "also": [
+    {
+     "source": "ThePaper.cn",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE10T0hPMDRwdzNhUk1nRkEwR3IzOHk5a3VLdEo5VGlFZExUVV96WWtQTTNqaHgzemRQMXBVeFNvY25VVTIwUk5wLXZMQzJJQmhvWldZQmJlZkcwcDJmSWhRVg?oc=5"
+    }
+   ],
+   "coverage": 2,
    "category": "行业动态",
    "regions": [
     "全球/多边"
@@ -262,7 +1093,9 @@
    "createdAt": "2026-12-01T01:45:49-07:00",
    "keys": [
     "0ff41c48c0dd19c5",
-    "db3aad73fbd24a86"
+    "a980dc9456b3a915",
+    "db3aad73fbd24a86",
+    "f93f7979cf0a4159"
    ]
   },
   {
