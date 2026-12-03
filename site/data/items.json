@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T09:43:47-07:00",
+ "updated": "2026-12-03T12:59:24-07:00",
  "items": [
   {
    "id": "2026-12-03-c6ee5f3c02ebaf35",
@@ -58,6 +58,144 @@
    "keys": [
     "8df84929090276c0",
     "ea8db0bfe8343173"
+   ]
+  },
+  {
+   "id": "2026-12-03-c6260e0da6c04d43",
+   "date": "2026-12-03",
+   "title": "人工智能引发加密货币安全担忧 比特币跌至两年多来新低",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE16MFA4OGxKNlQzWEEySDhReEMwbUpheFlDT2pRaWhJZ3BxMG5wdE1uZk5LTDJROUR6enQtdUk1NUNGdUc3UUpURGhpVHppMVJ4dVlVd2FQWnhtZk1uS2VxT2VETWdYalFNbDJZ?oc=5",
+   "source": "联合早报",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-03T12:59:22-07:00",
+   "keys": [
+    "c539153413b5fbde",
+    "c6260e0da6c04d43"
+   ]
+  },
+  {
+   "id": "2026-12-03-2b2a98ea1f89f019",
+   "date": "2026-12-03",
+   "title": "AI safety researcher calls for 'speed limit' on development",
+   "summary": "AI safety researcher Nikola Jurkovic on Wednesday called for a \"speed limit\" in place to slow down development of the evolving technology.",
+   "url": "https://thehill.com/policy/technology/6257333-nikola-jurkovic-ai-safety-researcher-development-slowdown/",
+   "source": "The Hill",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "安全研究",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-03T12:59:22-07:00",
+   "keys": [
+    "0326585bb6225b08",
+    "2b2a98ea1f89f019"
+   ]
+  },
+  {
+   "id": "2026-12-03-7652348b37e195bf",
+   "date": "2026-12-03",
+   "title": "Answering the call for AI oversight",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBRNjNnTG96WGZ6Sm0zOTl5YndKd29FX2hMRDdJTjJRRFU2cmU2cVk5TkprTUpTVEZmN3JXdDU1WmFUbWZHUzdlS29Qel84OXZqLUtONXpJejN5NXdxNGpPOEZZTU8tNXVESXd4ay0zMzZUNzlPM1UwaUxPbw?oc=5",
+   "source": "Brookings",
+   "tier": "b",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-03T12:59:22-07:00",
+   "keys": [
+    "2416cd1d751ca8df",
+    "7652348b37e195bf"
+   ]
+  },
+  {
+   "id": "2026-12-03-f514d5aa0b210e56",
+   "date": "2026-12-03",
+   "title": "US House subcommittee weighs AI policy options amid growing cyber incidents",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNb24yZWVSNFZqVjlaYWFSNmhSb2VXWmlYS205Mmh4YXZ5Y2h5Zlg0SXJMVHFWN2lOcE96YXhVbGVfMmdiR2pLb2tmQmhzbDg0UmFldEFkdHFvTEpFd0lscGJwMTN3cXdrMWRZd19mYlRwMG1LczEweVBfU2YtMFBaT1VkVk1PaVZlMlM5NlZITkdycHVlRDhsSEFHaUxaOHRj?oc=5",
+   "source": "IAPP",
+   "tier": "b",
+   "also": [],
+   "coverage": 1,
+   "category": "安全事件",
+   "regions": [
+    "美国"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-03T12:59:22-07:00",
+   "keys": [
+    "d3c04cedf66381e7",
+    "f514d5aa0b210e56"
+   ]
+  },
+  {
+   "id": "2026-12-03-60f56f6b7e48d452",
+   "date": "2026-12-03",
+   "title": "Not all AI is created equal: What policy for young children should ask",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeWY4MGt4VDlTTE0xeU5tUUQ1Z1J3U19fNjBFTTFhbmRaUHdyRjY3MFQxbGtTckVnX19YX2hOeExNYW1TSWVtS0wxeUJmNGs0OGswTTVhUWdab2ZiRUxuMmd6bVJGZkhlajVmdW5ENzBER0wwX051SUFXVmRYU08zN1dwQTA2ckJySm9sbXdLd2lfeTkwUjNJWjZlYUJKMkZOMzk3ekd0SVg?oc=5",
+   "source": "Brookings",
+   "tier": "b",
+   "also": [],
+   "coverage": 1,
+   "category": "政策与标准",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-03T12:59:22-07:00",
+   "keys": [
+    "1e8f50c6be50fb09",
+    "60f56f6b7e48d452"
+   ]
+  },
+  {
+   "id": "2026-12-03-4db7fa2303879ddf",
+   "date": "2026-12-03",
+   "title": "The EU AI Act: Commission publishes draft fundamental rights impact assessment template",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNczE2V1RKcktLcUpLV2FFSlIzdXp4STdkWGNJN0g4SWhKd2ltNER6aHhpTUc1TzZSVWpZcTAtZnZ1STFTRjg3OVYzSHFYT2gzR2hPTFJmY2pPVjM0WEVSS3hpM2tQMFdSeWNTck9veHFEM0RYc0xrZERKUENjVXlJdF9PSmEyT0RRMEVGLURMNzE5b1hGbmNBRXN5WEVFSXEycTliQUpTU3FaY01uYmpZeGxSZzFBN2w0Um9FcHFwMURTeERkdFowdXBlZzRHM3VVdXN1T0V2eFlLNUpIU3M1UnhJS0MyRnFvXzdiemJpRFptZTAtdFE?oc=5",
+   "source": "Addleshaw Goddard",
+   "tier": "",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "欧洲"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-03T12:59:22-07:00",
+   "keys": [
+    "4db7fa2303879ddf",
+    "af19cd811f712d4b"
    ]
   },
   {
