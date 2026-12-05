@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-04T15:05:53-07:00",
+ "updated": "2026-12-04T18:21:11-07:00",
  "items": [
+  {
+   "id": "2026-12-04-7a1de1ae1e769d62",
+   "date": "2026-12-04",
+   "title": "China-linked hackers used AI to breach US agencies, NYT reports",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQN2hOY2VaZ2lTelNBeEY2UW9VY2tBUEttVU9Mal9mdmFvTVdJaUdTaS01Z1dmZnhabmluc2JNcDNWQVpWb2VBWkVTS044SGRyeEpheHBFazJEbThvejZfZGxhWG56RDlEeXB2cWo5Ty1XS2x2eDluSXZFOFJ2cVhCazBJalk2a3VLMWFkTERHRFZFbUw2ZHF6TEhvUlZiTnl3SEszRFFPOGZSbGNtdmVibk91NmJKS3h0NUNPUDBR?oc=5",
+   "source": "Reuters",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "安全事件",
+   "regions": [
+    "中国",
+    "美国"
+   ],
+   "importance": 2,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-04T18:21:09-07:00",
+   "keys": [
+    "328248df75346053",
+    "7a1de1ae1e769d62"
+   ]
+  },
   {
    "id": "2026-12-04-3a406358ca245687",
    "date": "2026-12-04",
@@ -22,6 +46,52 @@
    "keys": [
     "2271c4e06a489189",
     "3a406358ca245687"
+   ]
+  },
+  {
+   "id": "2026-12-04-a944a12eab075711",
+   "date": "2026-12-04",
+   "title": "Canada's AI safety institute says to assume AI agents can break out",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWHZOdFo0TmtvMU5ROUliY0JSZDFGd0thSEszMmRtR1FLTC1ZSG11RG9tQkR5VGpjMzdhRDFGRmFIUkdleWVlNlVnQW9aR2RGU1hBZ0ZUVUtRS09iYzN4LUNZVzF2VW9ubU5xc3ZtazZkRm8zREVzU091NmsyR2NRYVhBNmhwdlVzSXhjQ3Bzak8?oc=5",
+   "source": "MLQ.ai",
+   "tier": "",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-04T18:21:09-07:00",
+   "keys": [
+    "2ccce69fe838c957",
+    "a944a12eab075711"
+   ]
+  },
+  {
+   "id": "2026-12-04-c97d8e2480917a53",
+   "date": "2026-12-04",
+   "title": "欧盟拟调查Anthropic与OpenAI AI安全事件",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8zNFM3SVZNQ1RaYnF6R2hEN1kwSVVuanprVHVTZGFDMEkyY0NoU2FleUs5OUtpSGpyWlJhUDlxaTRsQURYN0puMmZaZlhudWNSUW5WamtQb2dXeHJJekE?oc=5",
+   "source": "DoNews",
+   "tier": "",
+   "also": [],
+   "coverage": 1,
+   "category": "安全事件",
+   "regions": [
+    "欧洲"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-04T18:21:09-07:00",
+   "keys": [
+    "a23c04437dd398ec",
+    "c97d8e2480917a53"
    ]
   },
   {
@@ -428,6 +498,52 @@
    "keys": [
     "8df84929090276c0",
     "ea8db0bfe8343173"
+   ]
+  },
+  {
+   "id": "2026-12-03-2c6c6219a9cb742b",
+   "date": "2026-12-03",
+   "title": "市场聚焦：化工、AI安全、华为算力三条主线并行 市场反弹动能依旧强劲？",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9aMUZIV204b3h5ZDdySWc2S1JrT1lSenVwQnB2aUZEMnlWdmJjb21DZHpDNUhOYzFKMEJRcHZRcHB6LW9wVzNSNUZvRU80YWE3aVJ5Wg?oc=5",
+   "source": "第一财经",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-04T18:21:09-07:00",
+   "keys": [
+    "2c6c6219a9cb742b",
+    "c809030c3808e31d"
+   ]
+  },
+  {
+   "id": "2026-12-03-0cd3209121a73ae6",
+   "date": "2026-12-03",
+   "title": "AI冲击金融安全网！全球银行防线恐提前告急 欧美监管集体施压",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBvLWVjUzEySTRrTzI5aFN4RmdjN3o1Tjl5SFZ5MGZjV1lxZ2ZtekRtZ3hhQjY1bzlRNGNINktGOXdmR1NfaktkVGQ1dXlyV0k5MmRndUhTNmtWdFNkalFNODBseFVxZnNDa2hfbzFRY2VXZ1o2RTJLcQ?oc=5",
+   "source": "新浪财经",
+   "tier": "",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "全球/多边"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-04T18:21:09-07:00",
+   "keys": [
+    "0cd3209121a73ae6",
+    "7e72241a9631b001"
    ]
   },
   {
