@@ -1,6 +1,171 @@
 {
- "updated": "2026-12-04T18:21:11-07:00",
+ "updated": "2026-12-05T15:00:18-07:00",
  "items": [
+  {
+   "id": "2026-12-05-4aee6672df7b517f",
+   "date": "2026-12-05",
+   "title": "MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare",
+   "summary": "Blaise Metreweli says use of artificial intelligence is bringing frontline ‘ever closer to home’ and calls for humans to retain agency Why has MI6 chief issued warnings about Russian AI cyber-attacks?",
+   "url": "https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning",
+   "source": "The Guardian",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "安全事件",
+   "regions": [
+    "欧洲"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-05T15:00:16-07:00",
+   "keys": [
+    "0be286198ed90b3b",
+    "4aee6672df7b517f",
+    "94b6a0d9f0d96055",
+    "ec41947fa98f9db8"
+   ]
+  },
+  {
+   "id": "2026-12-05-ad460c7f7c709ad2",
+   "date": "2026-12-05",
+   "title": "‘Unified across the political spectrum’: protesters march in London to demand AI regulation",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUEdJRkxSM2w4Y1IwX0dpNGdMNlRyWndMcXFhQksxcTM3ZXpwZ0s4OHNMajRoUjB3b0hrR3RySzdRbFZ3ckd0VzdraWZ1WWhJX0Noa2V3cHZkd080eVM2bDhrWUtfMURDNERsTS1tQVF6amtpb1hzQ0IzQ2FVYkwyaTVwSWRMVmRKT0l3YmlfcGpPMDlMSHZYR09UOA?oc=5",
+   "source": "The Guardian",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-05T15:00:16-07:00",
+   "keys": [
+    "371b1fba47814ab9",
+    "ad460c7f7c709ad2"
+   ]
+  },
+  {
+   "id": "2026-12-05-7b7a42cd9478f32f",
+   "date": "2026-12-05",
+   "title": "Anthropic investor warns of 'human extinction' threat from AI",
+   "summary": "Billionaire Skype co-founder and Anthropic investor Jaan Tallinn told the BBC that governments are not braced for the true impact of AI and they must take steps to regulate it.",
+   "url": "https://www.bbc.co.uk/news/videos/cw20x41m4n82o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-05T15:00:16-07:00",
+   "keys": [
+    "7b7a42cd9478f32f",
+    "84d1799df0162762",
+    "a866d069c454561b",
+    "b121e8858ad80cab"
+   ]
+  },
+  {
+   "id": "2026-12-05-f0d460e13e96d038",
+   "date": "2026-12-05",
+   "title": "UK spy chief urges leaders to ‘act now’ to contain risks posed by AI",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQX2xRWWVXVmdLTHRCblhXRWFXVnlaR2FCcUVuVTFyNVJOWnVnZG0yZ3JZOFJBQURYY3R5ZHF3ZDlJX3JObFQ3RWhUNnVHci1FcnRsMmg0bTY0amlLWFphbkRKZDRiZUJ0cDhXQjhzY245ZURGR1MzdG14cnFBUHFtUEhYMGRyamczSFpYSF8wcDdnMU5laHdCS3ZqckJCVmNGbFMyd3JKbFZzQ0HSAbABQVVfeXFMTVV1RWNZOXFzNm5EcGFvZ1pVa2lqMXNaY2laZFRtYjFlOFFZcDNxSkpVNmQwNFUzUDRQa1lNdVNHZk11WC1HVTRyYkhfOWZyaTh3c0lvazk1T3hNYTJTUjJ1ODY4eVYtX2tuQ1JiMHpTZ0txYkl1Rk5Lek1USjRPbkV0QWRRRFBiOTcyY1pZQjV4d29KMWhjSzhrMHdPV2RsNW9JelZYZGszVnF2OXQtb04?oc=5",
+   "source": "Al Jazeera",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "欧洲"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-05T15:00:16-07:00",
+   "keys": [
+    "d421c9a0a4f400b4",
+    "f0d460e13e96d038"
+   ]
+  },
+  {
+   "id": "2026-12-05-f46a6427a8cec639",
+   "date": "2026-12-05",
+   "title": "AI能攻破密码和比特币？NIST研究员回应红星新闻：对后量子加密标准有信心，但别掉以轻心",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4yUjVvRzVuXzNYUENSeVowMEJuUVRvMF9yNG5hWDd0M1dWa0pXWGV5TmNtOW9hMC0wc2pBdmhHVTRqTk4wQkxxdmJLQlFJOHpDd1dvYktvS09MZkd6dHdTNQ?oc=5",
+   "source": "ThePaper.cn",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "政策与标准",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-05T15:00:16-07:00",
+   "keys": [
+    "ba010867ed690f9f",
+    "f46a6427a8cec639"
+   ]
+  },
+  {
+   "id": "2026-12-05-5e770999a899b0a3",
+   "date": "2026-12-05",
+   "title": "追光丨“AI老师”走进操场，如何让孩子安全“动到位”？",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbktyb3UzblVYUnUzT1lZTG1nZHVpbUpiUUowUzNhbnIybDN4YUlMajRVODRNWEVyb3FzTVNKdGFJTEFXM0JDaXhIVjNuOGZPSzVHQkllUHY1WnFBY29CbGVMdVlnWlB0bWV3bmRaaFJPTFl3TXRpcVphbGZhZUNIU0pWWF9Jc0E?oc=5",
+   "source": "新华网",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-05T15:00:16-07:00",
+   "keys": [
+    "5e770999a899b0a3",
+    "a280332284a4da28"
+   ]
+  },
+  {
+   "id": "2026-12-05-c75461f0dcb515d4",
+   "date": "2026-12-05",
+   "title": "How a ‘completely fake’ phone call is linked to MI6 chief’s warning about Russian cyber-attacks",
+   "summary": "AI is being used to drive mistrust and escalate conflict between UK, France and Russia amid war in Ukraine, says Blaise Metreweli MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare The hea…",
+   "url": "https://www.theguardian.com/technology/2026/dec/05/why-mi6-chief-issued-warnings-russian-ai-cyber-attacks",
+   "source": "The Guardian",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "安全事件",
+   "regions": [
+    "欧洲"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-05T15:00:16-07:00",
+   "keys": [
+    "54b53b8c4bd267ac",
+    "c75461f0dcb515d4"
+   ]
+  },
   {
    "id": "2026-12-04-7a1de1ae1e769d62",
    "date": "2026-12-04",
@@ -46,6 +211,144 @@
    "keys": [
     "2271c4e06a489189",
     "3a406358ca245687"
+   ]
+  },
+  {
+   "id": "2026-12-04-fcda55e06fbb6b24",
+   "date": "2026-12-04",
+   "title": "Texas Supreme Court says state law allows AI-generated deposition transcripts",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOS1FyV1JDUDRzaTEzaGx0SzJqcEJka2ltLW5DRFpTczM1QWgzTTdHVG1lbU1WMXV1b2lkNTJfSjFVc3Yxcjdxd1VNbVBJUDNFUEUzVVZlLWJlc3JOMUlDcmxvQ2p1ekMyaEJ6VnpwbzVDVC0tZWVRQ1c5enV1U09KVVpURDdGNGVOeEEwVkpKeE9UNEhhRzFrUjd6bkNEWkR2c0tiazJwNVNzcjlINDJncjF6RkZELUF1SERpa0YzQWx3Nm52clU1d0tB?oc=5",
+   "source": "Reuters",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-05T15:00:16-07:00",
+   "keys": [
+    "0fe6b583571bd51a",
+    "fcda55e06fbb6b24"
+   ]
+  },
+  {
+   "id": "2026-12-04-e566f9172cb55763",
+   "date": "2026-12-04",
+   "title": "AI与加密安全机构联合敦促升级后量子密码标准",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5rVTF1RlBDbE05SC01S1FPYlM2NDRVTlhsTEZQSVNXcEZ6TkVVNUw0UUxWYWttdnI1c0FELWdPc3IyNVVudko0REtRMEdpbThRdWptZFE3R1RhSGNERnNzeQ?oc=5",
+   "source": "ThePaper.cn",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "政策与标准",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-05T15:00:16-07:00",
+   "keys": [
+    "129ed553524fe681",
+    "e566f9172cb55763"
+   ]
+  },
+  {
+   "id": "2026-12-04-d3893ab58808e1e2",
+   "date": "2026-12-04",
+   "title": "Few clients report cost savings from law firms' AI use",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTXAtOFJ3UU1SSlFGcjE5Sl9iMEZXQThQaVN3ejR5X214RlJLZzRweHdKb0VER25aVE1JYnlIOThOVng4X1NfU3AxdlZFWHFURXhpX0pLWWM0a1hublBMUEllZ0ExRE1FZGJEam9TaVh5d05icUJ3aWRYR2tFLUtBNllERklkM1NJMjZmelRacWJ2SEJrcEMwUHFXTHoxU1JzQzJ6UUw2dw?oc=5",
+   "source": "Reuters",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-05T15:00:16-07:00",
+   "keys": [
+    "c75c5e5a92e3ec7e",
+    "d3893ab58808e1e2"
+   ]
+  },
+  {
+   "id": "2026-12-04-6360b9745718a615",
+   "date": "2026-12-04",
+   "title": "What AI policy for France's next president?",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQmUwS1J5eTFiRVZTSi1wVjZ2VF9QbVJmTFA0NXRTODRDMlRSSTc1ajZtUnhwT1hCaVk1VGZqN0dCU2NuNGZHTzh3bkZfSFh4T2ktOGhTNk45T09JYm9abHU4UEJXb3ZUaWM1UnlZNXM5YkNlRDlJYnFUR1A4RUZHX2tFV295a1BSZ25sYUNhZDA5M2lnZkdRc290bGJFeC1xbndiQmlHZDZKV2V1aVAyVw?oc=5",
+   "source": "Euronews.com",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "政策与标准",
+   "regions": [
+    "欧洲"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-05T15:00:16-07:00",
+   "keys": [
+    "35d35c69c72fe6e8",
+    "6360b9745718a615"
+   ]
+  },
+  {
+   "id": "2026-12-04-be2eb42a89351a64",
+   "date": "2026-12-04",
+   "title": "“AI安全不是关个开关就行！”盖茨罕见和Anthropic唱反调：AI不应该有“人格”，也不应该赋予AI道德地位-36氪",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB6cjNaTEpqQlhJSkZhNl93LTBuR25oTEV1bVZveEdiUTk5cFdxekZwRDdRcGdSMGdTQ2VIaGlOTnp6b0JObko2Y3ByckhWLU9W?oc=5",
+   "source": "36kr",
+   "tier": "b",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-05T15:00:16-07:00",
+   "keys": [
+    "886385833c1905fd",
+    "be2eb42a89351a64"
+   ]
+  },
+  {
+   "id": "2026-12-04-5bc0ba22a263afde",
+   "date": "2026-12-04",
+   "title": "从伦理倡议到落地执法：全球AI治理进入差异化竞速期",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbjRNT2JnY1NlOWU0N0JvWnZUTlBhd1VnX2lUOUJQaUZ2SlpQVXo4d2lWcDlTZ0M2RTF4cGxReWNleWVQSGlmbDdiTEhkUTBOUVUtWmxaVTlkVXdmd1F3WVVGbWNoTVJfSmVFMXFkcUM5bVdjazRyVGZRY21lQi1RTmJfbEdFZ2d3?oc=5",
+   "source": "Sohu",
+   "tier": "",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "全球/多边"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-05T15:00:16-07:00",
+   "keys": [
+    "5bc0ba22a263afde",
+    "9c5f5886a143a37e"
    ]
   },
   {
