@@ -1,6 +1,52 @@
 {
- "updated": "2026-12-05T15:00:18-07:00",
+ "updated": "2026-12-05T17:34:28-07:00",
  "items": [
+  {
+   "id": "2026-12-05-299a658682d540eb",
+   "date": "2026-12-05",
+   "title": "British spy chief warns of AI’s ‘catastrophic risks’ and cyber disruption ahead",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRkV2eGE0TnpHZWYyS0pZbzJUcWRWRlJuY3Y5eUwxSjFRemplekE0QWpwQmF4cFRGdDZaQk1KVDZPYVNnVU9rWDU5VkRGNDlrMGxSaHhOREJVeWRFOE9uX0hpbXRnLWVmbnV5Vm1MUXkxcEpGYVJYXzFzWjJiSG43X2k4a25WVkRRYW1wTTlKdEJCNFgyQlpGNw?oc=5",
+   "source": "AP News",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "欧洲"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-05T17:34:26-07:00",
+   "keys": [
+    "299a658682d540eb",
+    "a8f0e07fc46e0179"
+   ]
+  },
+  {
+   "id": "2026-12-05-e912533ab0482b18",
+   "date": "2026-12-05",
+   "title": "AI技术威胁互联网加密安全 美国科技巨头加速采用新加密标准",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE44RXlCTk40dXJZUUgzTE1zZ19TTTJWRXNwRkNZbW5KUjlZWUw2UXlLVktoaWd1T0hFMlRrVHV4V2FscHYtTEh0Wkh3UldaaHl5NHVKenFCVTJfdERKQWYxc01nZWVzYk0?oc=5",
+   "source": "联合早报",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "政策与标准",
+   "regions": [
+    "美国"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-05T17:34:26-07:00",
+   "keys": [
+    "80d08c47fe58cacc",
+    "e912533ab0482b18"
+   ]
+  },
   {
    "id": "2026-12-05-4aee6672df7b517f",
    "date": "2026-12-05",
@@ -211,6 +257,29 @@
    "keys": [
     "2271c4e06a489189",
     "3a406358ca245687"
+   ]
+  },
+  {
+   "id": "2026-12-04-aa583b2089561df9",
+   "date": "2026-12-04",
+   "title": "EU begins enforcing AI Act transparency rules - Industry Report: European Policy",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1JUUdHZndoYU5NQWQwQ0RDSXplbFpMR1pYemUzMGdDZHpfclNNSlA4VTFmM3pqMUhSNDhIRHE4eDhHUmRrTlNYNGlWRDRPaG51bjBaOTFfejdEcFRUR2owRFZqTDNGQQ?oc=5",
+   "source": "Cineuropa",
+   "tier": "",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "欧洲"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-05T17:34:26-07:00",
+   "keys": [
+    "04d01432873abced",
+    "aa583b2089561df9"
    ]
   },
   {
