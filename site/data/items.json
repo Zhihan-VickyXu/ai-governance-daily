@@ -1,6 +1,220 @@
 {
- "updated": "2026-12-05T17:34:28-07:00",
+ "updated": "2026-12-06T14:59:26-07:00",
  "items": [
+  {
+   "id": "2026-12-06-0b2e147687fb3b60",
+   "date": "2026-12-06",
+   "title": "UK business secretary rejects calls for new law to regulate AI",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVGZNT0xWU3V2Y2M1bGZ5SWJocmJGX3ZkT2ctdGNwSmFzMllOWHZzTkZ4T1MtMDRkSHN3dGJKQVJZLTdfUHA2U29leDJOaV94M2hMU1BHTWdmLWI2cVI4T19IaTd3S1UycUZmMnVka2c1ejVpMlNYR1R0ZnJMRzk2RlFWdFJVSTdoTGZnbjB5MjRldVJ3N0syV2pUUDdwWXRSaklQQkJHbHpfZUVBVmtDMF84em1uMXJ5NXBpYjg2dlVaZw?oc=5",
+   "source": "The Guardian",
+   "tier": "a",
+   "also": [
+    {
+     "source": "Financial Times",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMm5qR3QzZXNSMFZjMWF4NlVTZm40Zl90N2tRVWI1XzNwMUNNTmFiZHFTTnhHWENJRWxBMXRpaEVVdlNsaWJWc2xGRTNMZ1l6a0Z6SmFmem96Y0JZZnZ1MXNXeHhZUVZUNkRGRTdwTmF2SFZ5RmtKdGh5dUhkbGl5Q3RrU2Y?oc=5"
+    }
+   ],
+   "coverage": 2,
+   "category": "立法与监管",
+   "regions": [
+    "欧洲"
+   ],
+   "importance": 2,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-06T14:59:23-07:00",
+   "keys": [
+    "0b2e147687fb3b60",
+    "76b1ece9e7bf63a9",
+    "be114131ef6f83f2",
+    "d3b79f752c96d15f"
+   ]
+  },
+  {
+   "id": "2026-12-06-8c5e0d8514329980",
+   "date": "2026-12-06",
+   "title": "Opinion | A.I. Companies Are Doing Science Experiments. Regulate Them That Way.",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1qRWw1YVZCZXJETUd0Zk1idXdPREtGaHFZYnVCQ09DdFZwRG94THZwLVpxVFpOQ0ZicWVPdGctdjVQTmROMGhuVUFrRjFuaWNaYlVnZm5LSDVCVi1xbldHMkZneEVBajJ4QXdiQW5lbHltMDVleXV5MWRXSFZ5QQ?oc=5",
+   "source": "The New York Times",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-06T14:59:23-07:00",
+   "keys": [
+    "7fcc775ca75b01bc",
+    "8c5e0d8514329980"
+   ]
+  },
+  {
+   "id": "2026-12-06-dea6c110ad14eb00",
+   "date": "2026-12-06",
+   "title": "中国AI企业智谱被指靠英伟达晶片训练模型 美议员拟收紧出口管制",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBKU1Z4ZkVkQW5tZHAwdGZia2pvb3NTUGR2cFJVaHlsenVnbHF3X0w0S0JHZkJFWldJdlE1Qm1USEt1dW0yWFc0SzNoLXZ1MzhYNmlVdXFRbVJpNGlXZVNaTTB5QWo2Mm8?oc=5",
+   "source": "联合早报",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "中国"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-06T14:59:23-07:00",
+   "keys": [
+    "0edc679777c7dfba",
+    "dea6c110ad14eb00"
+   ]
+  },
+  {
+   "id": "2026-12-06-bf1bc145352be4a5",
+   "date": "2026-12-06",
+   "title": "‘Stab in the back’: Sellers close shops on Etsy in key Christmas period over new AI policy",
+   "summary": "Move just before Christmas means losing festive sales but small businesses are angry their content could be used to train AI models Artists and makers are closing their shops on Etsy even though it means missing out on v…",
+   "url": "https://www.theguardian.com/money/2026/dec/06/stab-in-the-back-sellers-close-shops-on-etsy-in-key-christmas-period-over-new-ai-policy",
+   "source": "The Guardian",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "政策与标准",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-06T14:59:23-07:00",
+   "keys": [
+    "8602024041753f55",
+    "bf1bc145352be4a5"
+   ]
+  },
+  {
+   "id": "2026-12-06-0908c1f6d9e891dc",
+   "date": "2026-12-06",
+   "title": "Network-Induced Bottlenecks in Distributed AI Safety Oversight",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNbkVyN25jVVF1dklpV3Frc0hzSnhfaTdCU1hBb0IzanNkeEZfSjNtWVNGUGpKaUplOGI2WlJIRVNCTDJkajg5X0hMNmdGLWNxSVlLTURPTTE3Z3lYZU1xMVR0d0lWUi0taktfbUY1UHUxYUhDZUlydF9zRkZDTWs3Szk2SQ?oc=5",
+   "source": "alphaXiv",
+   "tier": "",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-06T14:59:23-07:00",
+   "keys": [
+    "0908c1f6d9e891dc",
+    "c2fec547c9d1d8d9"
+   ]
+  },
+  {
+   "id": "2026-12-06-aaf6d9bdb08b9470",
+   "date": "2026-12-06",
+   "title": "【華府專訪】AI安全專家：AI發展超預期 失控比核武危險",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5WTWRNZ3B0Q0diSXJxOFRMdlZwTE9UcGR0UzlVMS1BYVRqeUVCNW1YWjhCSDRKMFdzcTVJZTBCNmhXdDJHa2FwTE9ldXl1NzVoOGxJcW9VWkMyMHl4M2NfWtIBZkFVX3lxTFBLalFxSGlLajdWdGRGSWJSSkEtWkxkbVg1UXBsNU1DUjcxZnpvd3JZRXZ6RFdfdDlKYUxEbzNXOU9LbzhfS2dCZ3gtUTVmLVpWMTBiSC1aeG9nQ2RRNzFVazUxUE9ZUQ?oc=5",
+   "source": "新唐人電視台",
+   "tier": "",
+   "also": [],
+   "coverage": 1,
+   "category": "安全事件",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-06T14:59:23-07:00",
+   "keys": [
+    "52df6fad351d8ed9",
+    "aaf6d9bdb08b9470"
+   ]
+  },
+  {
+   "id": "2026-12-05-0b6bd7e8e2e92912",
+   "date": "2026-12-05",
+   "title": "多哈论坛与会代表探讨AI治理国际合作--国际",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE44eEJ6U3hFbnNLdWlsNVljRjFjbk1TTFBTeU9Iam9GellXTFU0V05aTmYyVzRZMElXMzFCLVJjMHpQNlZhWE9RTUJWeWlGeWMzbGE3MjFNZkIwR0pDMjQ0aDFOdzI5dnRYNUJz?oc=5",
+   "source": "人民网",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "国际治理",
+   "regions": [
+    "全球/多边"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-06T14:59:23-07:00",
+   "keys": [
+    "0b6bd7e8e2e92912",
+    "d5f5e00f681b93f4"
+   ]
+  },
+  {
+   "id": "2026-12-05-4b2c02175a418ba1",
+   "date": "2026-12-05",
+   "title": "公安部网安局：生成式人工智能安全，需要我们共同维护",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0zSEtQcW5iVWJqbk1UVUZiMl93MjNYUG81STZQejl1UUlPeHdhTzl3WFJrTkdTcmNRckR3SEJ6UzBlanpIQm1Kc19HenZfbzY4cUJIS0FGREM?oc=5",
+   "source": "Jiemian.com",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-06T14:59:23-07:00",
+   "keys": [
+    "4b2c02175a418ba1",
+    "4eaa3b01a92c67da"
+   ]
+  },
+  {
+   "id": "2026-12-05-1755486ba883f202",
+   "date": "2026-12-05",
+   "title": "Seedha Samwaad | EP 3 Part 2 | Identity, Democracy, AI, Governance, Foreign Policy | Sandeep Dikshit",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9RSUFORVpjaU1JMHVvY3pOYkRvZy0xVjZIT2ZfcnBhd2lfblRQbWlQbm1NNDk5Q19CYkpxNE03dXVWQQ?oc=5",
+   "source": "YouTube",
+   "tier": "",
+   "also": [],
+   "coverage": 1,
+   "category": "政策与标准",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-06T14:59:23-07:00",
+   "keys": [
+    "1755486ba883f202",
+    "2b91e8e8df98566e"
+   ]
+  },
   {
    "id": "2026-12-05-299a658682d540eb",
    "date": "2026-12-05",
