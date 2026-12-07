@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T14:59:26-07:00",
+ "updated": "2026-12-06T17:38:03-07:00",
  "items": [
   {
    "id": "2026-12-06-0b2e147687fb3b60",
@@ -29,6 +29,75 @@
     "76b1ece9e7bf63a9",
     "be114131ef6f83f2",
     "d3b79f752c96d15f"
+   ]
+  },
+  {
+   "id": "2026-12-06-2975a0cc313c1a64",
+   "date": "2026-12-06",
+   "title": "美国家安全局考虑对AI行业涉密码学工作实施限制",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0zT25JUHd3akZTbVVuUGYtMXdtcU16b3FhbE40TlcwajEwb2RqdW5ELWxzbGNYUWtlU3lhZmxBdmh4cmh1TjRhY2V2LVNMdUd2X1hOZzUzNGM?oc=5",
+   "source": "Jiemian.com",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "美国"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-06T17:38:00-07:00",
+   "keys": [
+    "2975a0cc313c1a64",
+    "5f1bf23673e24b04"
+   ]
+  },
+  {
+   "id": "2026-12-06-6d82ad75ab9468f6",
+   "date": "2026-12-06",
+   "title": "在密码安全的岔路口，别让AI“误入歧途”",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE14V2JmNW5OU3FqLVQxNnpOU1FXTHFWdFJ4MXBQaDNBaWpXbjFNMlcyb2VLNy01dDdFV0VJWnlIM2FIY0IzX0RyR3dFbzU3MFRDVVVzdy1vSW5DdzZrX2VqOA?oc=5",
+   "source": "ThePaper.cn",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-06T17:38:00-07:00",
+   "keys": [
+    "6d82ad75ab9468f6",
+    "daa1604b0a0855fd"
+   ]
+  },
+  {
+   "id": "2026-12-06-23e6f91416cc2831",
+   "date": "2026-12-06",
+   "title": "Trekking Through Compliance: Episode 53 – Starship Oversight: AI Governance Lessons from The Ultimate Computer",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQM3ZuY1Z4azQtUFRNVmRfVDVwLUZvQ0h0dEdURjMwbVI1bHJuaDI5Q0tWSFJoNWtiWUw2bnU1VXprRERHalBCeGp5NXdxNmFWS0lpRUJSVlgtMEo1QzZmMW1Za2VBalhNR2piZUk4ZUZ5WDI3RGFPUGlPempTSU9nY3VTbXduNzhpTTdDMk5uR3FoWmlEcVV3Zg?oc=5",
+   "source": "JD Supra",
+   "tier": "",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-06T17:38:00-07:00",
+   "keys": [
+    "23e6f91416cc2831",
+    "a6078b21e2dd99b8"
    ]
   },
   {
