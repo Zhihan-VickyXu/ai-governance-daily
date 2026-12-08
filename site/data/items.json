@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T20:40:49-07:00",
+ "updated": "2026-12-07T23:17:21-07:00",
  "items": [
   {
    "id": "2026-12-07-e507cdfd1d3eb84c",
@@ -45,6 +45,213 @@
    "keys": [
     "42d3b58a3c272367",
     "77299111ae57d0df"
+   ]
+  },
+  {
+   "id": "2026-12-07-128c4d9bee392da1",
+   "date": "2026-12-07",
+   "title": "动荡中迪拜金融中心仍扩张 密切关注新加坡金融AI治理",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBiQnh1WEp4cnplWWExQThsQ2Ntb1Z2MFNhSUZBTUkzamhYdXU0N0hmWlBTVWcwV0tLQ2pOdUtuRE5UeHA3SExIR3BsLUlMejdtS2NTXzZXNEZtMC1oT1Mwc1BObEhVdUtmd2tEVDJiOA?oc=5",
+   "source": "联合早报",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-07T23:17:18-07:00",
+   "keys": [
+    "128c4d9bee392da1",
+    "140b618191ccd7ab"
+   ]
+  },
+  {
+   "id": "2026-12-07-973ce7ac09c61182",
+   "date": "2026-12-07",
+   "title": "从银行到油轮 AI时代网络安全风险全面升温",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBQSHA4b3N2SzlfR3JycXNyU2d1ekRUSktrRHVfXzBmODF0X01YU2I2dFQzTUo3OWxNMVp0RTQ4NmVMeU1SWlNGMGtsbXZoNzhiVkNfa1hiNjFNSk4zWURlYjYzVkJzMjA?oc=5",
+   "source": "联合早报",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-07T23:17:18-07:00",
+   "keys": [
+    "973ce7ac09c61182",
+    "deebe31a4e1208c9"
+   ]
+  },
+  {
+   "id": "2026-12-07-a24dde722d7fc814",
+   "date": "2026-12-07",
+   "title": "Internet Uproar: Anthropic CEO Admits \"Behind-the-Scenes Pushing\" for AI Act — Netizens Suspect Smearing NVIDIA & Jensen Huang Over Fear of Open-Source AI Models",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9UV3pCQWs5eU1neUZsT2R3Yk5MVzhTRGFoaWFhV0NibGtCeUZMaWFRSkszaFJlVElDc25LX2lqdHZ2dHd2b3BPU25VUDFOTWNZSmJF?oc=5",
+   "source": "36Kr",
+   "tier": "b",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-07T23:17:18-07:00",
+   "keys": [
+    "44c94dadc28c7705",
+    "a24dde722d7fc814"
+   ]
+  },
+  {
+   "id": "2026-12-07-e2e82bf1f97a6917",
+   "date": "2026-12-07",
+   "title": "TxRCA-Bench: Evaluating Agentic Root-Cause Analysis of EVM Exploits from On-Chain Evidence",
+   "summary": "DeFi exploit transactions offer a well-specified testbed for AI security agents because each incident pairs a deterministic, publicly auditable on-chain event with a documented root cause.",
+   "url": "https://arxiv.org/abs/2612.10624v1",
+   "source": "arXiv",
+   "tier": "b",
+   "also": [],
+   "coverage": 1,
+   "category": "安全研究",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-07T23:17:18-07:00",
+   "keys": [
+    "de9c32bbb03eddac",
+    "e2e82bf1f97a6917"
+   ]
+  },
+  {
+   "id": "2026-12-07-ddc25673878ee80e",
+   "date": "2026-12-07",
+   "title": "Finance Last Exam: Can Frontier Agents Survive Senior Review on Practitioner-Built Financial Work?",
+   "summary": "As frontier AI agents advance on financial QA and structured workbook tasks, maintaining benchmark headroom while staying grounded in real-world economic work remains a central challenge; we show that forward, first-prin…",
+   "url": "https://arxiv.org/abs/2612.10511v1",
+   "source": "arXiv",
+   "tier": "b",
+   "also": [],
+   "coverage": 1,
+   "category": "安全研究",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-07T23:17:18-07:00",
+   "keys": [
+    "ce126abc42282ce0",
+    "ddc25673878ee80e"
+   ]
+  },
+  {
+   "id": "2026-12-07-c36c8435a6ed4662",
+   "date": "2026-12-07",
+   "title": "Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI",
+   "summary": "Who decides about the moon?",
+   "url": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
+   "source": "Import AI",
+   "tier": "b",
+   "also": [],
+   "coverage": 1,
+   "category": "安全研究",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-07T23:17:18-07:00",
+   "keys": [
+    "4f58ede6d81e18f9",
+    "c36c8435a6ed4662"
+   ]
+  },
+  {
+   "id": "2026-12-07-70a89f2131f1610b",
+   "date": "2026-12-07",
+   "title": "ChinAI #384: Replacing Nvidia? Not all Chinese chip firms can take advantage",
+   "summary": "Greetings from a world where…",
+   "url": "https://chinai.substack.com/p/chinai-384-replacing-nvidia-not-all",
+   "source": "ChinAI",
+   "tier": "b",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "中国"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-07T23:17:18-07:00",
+   "keys": [
+    "70a89f2131f1610b",
+    "a2117f32b2c88430"
+   ]
+  },
+  {
+   "id": "2026-12-07-f8534e0701e56bf6",
+   "date": "2026-12-07",
+   "title": "South Korea weighs AI Safety Institute upgrade, revisions to framework law",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5DeEYwUnpDRUw0WVVHcHZzVDdYRTNiaTNQNGd2bWp2WWY1bmZQb0J2NEdJVEViVnRwT1VyeWlkQV83SUpack5mcGIwQXRxMXF6VDFwZHpLZTNFQdIBWkFVX3lxTE5DeEYwUnpDRUw0WVVHcHZzVDdYRTNiaTNQNGd2bWp2WWY1bmZQb0J2NEdJVEViVnRwT1VyeWlkQV83SUpack5mcGIwQXRxMXF6VDFwZHpLZTNFQQ?oc=5",
+   "source": "MLex",
+   "tier": "",
+   "also": [],
+   "coverage": 1,
+   "category": "政策与标准",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-07T23:17:18-07:00",
+   "keys": [
+    "eddfc831f445492a",
+    "f8534e0701e56bf6"
+   ]
+  },
+  {
+   "id": "2026-12-07-51a8571dc1976a75",
+   "date": "2026-12-07",
+   "title": "California lawmakers propose AI safety regulation bills",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQd3lCc1dBNTV3R09WeHNaWjNUa1lrZHhmMXNjeUdkcDgwVkg3QXJvdWdiX0JHUXRtMkxJOHBLYXMwa2ZJVjVZUWxsTjZkSmlhVXJaM051SHFDeElna2xXVkh1eWxNaHpNVnVwN2Zza2dza0ctRy1GVk53Q3lNLXBxZ21vcFZid2lHcDB2bXZ5aWU?oc=5",
+   "source": "Yahoo",
+   "tier": "",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "美国"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-07T23:17:18-07:00",
+   "keys": [
+    "014207dbc6297e07",
+    "51a8571dc1976a75"
    ]
   },
   {
@@ -969,6 +1176,29 @@
    "keys": [
     "52df6fad351d8ed9",
     "aaf6d9bdb08b9470"
+   ]
+  },
+  {
+   "id": "2026-12-05-f0c14a3afd795eb0",
+   "date": "2026-12-05",
+   "title": "Societal and organisational drivers in AI safety",
+   "summary": "Artificial intelligence (AI) failures are already being reported, and failures in real-world applications could have serious consequences.",
+   "url": "https://arxiv.org/abs/2612.09242v1",
+   "source": "arXiv",
+   "tier": "b",
+   "also": [],
+   "coverage": 1,
+   "category": "安全研究",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-07T23:17:18-07:00",
+   "keys": [
+    "68826c833151e3f8",
+    "f0c14a3afd795eb0"
    ]
   },
   {
