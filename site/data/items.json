@@ -1,6 +1,670 @@
 {
- "updated": "2026-12-06T17:38:03-07:00",
+ "updated": "2026-12-07T20:40:49-07:00",
  "items": [
+  {
+   "id": "2026-12-07-e507cdfd1d3eb84c",
+   "date": "2026-12-07",
+   "title": "《北京市促进“人工智能+视听”产业高质量发展行动方案（2025-2029年）》政策解读",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE11MExNNFB5VVhXVFpvcXFWNHhxTUFyU1FHWGhqLUVfYVNHWjJRaHdIWXc4M092LVBTYmRLRHhFNzR2WEVrTS12NEtkbXVQUTB0RERCSUZtZVNwSFlDaERGLTdKTHRjbVpzT3ZldXkxajB2dDAyVGxMamRB?oc=5",
+   "source": "北京市广播电视局",
+   "tier": "official",
+   "also": [],
+   "coverage": 1,
+   "category": "政策与标准",
+   "regions": [
+    "中国"
+   ],
+   "importance": 2,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-07T20:40:46-07:00",
+   "keys": [
+    "2f82032e9f740a70",
+    "e507cdfd1d3eb84c"
+   ]
+  },
+  {
+   "id": "2026-12-07-77299111ae57d0df",
+   "date": "2026-12-07",
+   "title": "The impact of AI on Fiscal Policy - economy-finance.ec.europa.eu",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeFpaZWFhNUQ2bnR4ZnRhYWgydzM2RkNuMmFBdXZGQ2hBZlo1VWxuNWdud1pZZlE5RGV5OTMwOE5iR09WTmREYzJ2VUpSZnZHbWZ3OEcyaUh5OXhjS2pOWXE0N0RidkFDMDFScWZQMnhrWThRYng2Qi1mVS1QVlB6eks5LVVwdE1u?oc=5",
+   "source": "economy-finance.ec.europa.eu",
+   "tier": "official",
+   "also": [],
+   "coverage": 1,
+   "category": "政策与标准",
+   "regions": [
+    "其他"
+   ],
+   "importance": 2,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-07T20:40:46-07:00",
+   "keys": [
+    "42d3b58a3c272367",
+    "77299111ae57d0df"
+   ]
+  },
+  {
+   "id": "2026-12-07-a46b50103584ebdf",
+   "date": "2026-12-07",
+   "title": "中信证券：AI密码学进展引发安全担忧，关注前沿模型监管收紧风险",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ON2R0ZXdrZF9XSzVuZTVRbUU4My1LWjNNVHV2RnowQV96aHViWUtkcERNeU1wUjJKaEIxX0JTLTFzWXpFeDJpVkpsbTMtcDEtNXJMVTU3NUE?oc=5",
+   "source": "Jiemian.com",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-07T20:40:46-07:00",
+   "keys": [
+    "06fd7ccb5ba9539d",
+    "a46b50103584ebdf"
+   ]
+  },
+  {
+   "id": "2026-12-07-1bc309612d864026",
+   "date": "2026-12-07",
+   "title": "AI Threats to Markets Are Becoming Real, Indian Regulator Says",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZ05PNXJSbTNaa2tDd1IyRkZUbHVUTXZZSV80TjFIcXJWdV9xSWR4Mm5hcDBBS2lCRXMzSXJfa0k1OEY3RmJaZkk0Qnp1bVFneGFPNW90LUsyZXZsYTJTQkljLXRZSmJ6Q2ZNQUF4Y1d3Tno0LS1lUUdkdlFVT3RSLW9rUFFSNFRnd3F1LVdfc1E0UkxRT2FpNnVtWnRMWFZiVnVaanFvVkZyRU0ySTc0bG9R?oc=5",
+   "source": "Bloomberg.com",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-07T20:40:46-07:00",
+   "keys": [
+    "0a916cdfe1101ff6",
+    "1bc309612d864026"
+   ]
+  },
+  {
+   "id": "2026-12-07-e318f4b0248fc9ac",
+   "date": "2026-12-07",
+   "title": "US banks face pushback on efforts to shift liability for AI agents to consumers",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaEVLVzFYdGJNb21SWG42RTVPTkk1M3I0ZzQ1ZE9TVlRBS19xNm1zQWlhdkhXUlZZeXBQOUlqd2tJbUpMLS1iRVpFcE5kUk1Fb1NRcXlaZ0xxSmY5Sk1RRWpCbEZETVdjbzl1MzFjNzlhd0lsLTlHYnJVT0JuWnhiOTBESklhR292WldSdWRsTWZJZUxDT3VHRDBMOUNhZTlpUGFHNzhwNmwyWmJ6VEZrWVZoa2E4endzS01PcmpUZw?oc=5",
+   "source": "Reuters",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "美国"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-07T20:40:46-07:00",
+   "keys": [
+    "12abd7cd9578ad1c",
+    "e318f4b0248fc9ac"
+   ]
+  },
+  {
+   "id": "2026-12-07-ce526a97be86e121",
+   "date": "2026-12-07",
+   "title": "California Lawmakers Seek to Embed Safety Auditors in AI Companies",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9qX2UxdDR3SXRiUWRmUUJ3eGpIbkJ6RnhvRzA2UzV2ODBiN1hkb0JLSTRoQ0o1NmNOWFk3ZUtvSUp1RmZNam9YYzBkVUMwOVFZUTBuVkR6aUJYUGc4bGVBQWRLNnJERTdhMmRqYm12WkJ6dWMxUGF1M0VzSHc?oc=5",
+   "source": "WSJ",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "美国"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-07T20:40:46-07:00",
+   "keys": [
+    "15ccfe3a4a2a3e80",
+    "ce526a97be86e121"
+   ]
+  },
+  {
+   "id": "2026-12-07-e8fd9c95af9b931d",
+   "date": "2026-12-07",
+   "title": "究竟｜AI攻破密码学是“狼来了”吗，安全风险有多大？如何防范？",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5XZ3Z2LU9XMklWSzRDelZFaE45Nk1ORl9jdHNPRzFyc0NLelRZTkZpNzRxSXYxeDlTcEg2MGtkcGxhLXJ1V0xRMTBrV29TMUl6SnZNZzd4OFZsNU9uNTRfWA?oc=5",
+   "source": "ThePaper.cn",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-07T20:40:46-07:00",
+   "keys": [
+    "0713f3158f0a7d5e",
+    "e8fd9c95af9b931d"
+   ]
+  },
+  {
+   "id": "2026-12-07-5248e1ec1c268bc6",
+   "date": "2026-12-07",
+   "title": "Bitcoin steadies above near-3-year low, but worries over AI risks persist",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNM1dYQlJkOVNtblhNVUxuT1FaTDU2NVBIaUpKRnFfUUtRbWgzeFZIZGlMMDVKVE5zeTdaS3VoVVdJajVVTzJ1aTJWR0p3V25wbXZteEx1WEFvQy1XQkFlNkJZeDlvdmNDbjNuSXRyRzlGV1YySEF1Yy1IZWNORlZWcXotRzBIbGdJVi1YQWFsS1g0SXhYN1RkcWNaTV9GcEJJMXM1V1FtZUFrSWtLMno3NXRGWQ?oc=5",
+   "source": "Reuters",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-07T20:40:46-07:00",
+   "keys": [
+    "5248e1ec1c268bc6",
+    "a36fc43cceb13c75"
+   ]
+  },
+  {
+   "id": "2026-12-07-d8c2c36b85316ea7",
+   "date": "2026-12-07",
+   "title": "Restricted AI may be needed amid encryption fears: MiniMax safety head",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPY2poMVhzbUZPRVFNaC1qaUhIUGI2Tl8xanJFUFpHcHlhbTRVeU01VldZZnRYZVVMRHV1TTdQQ3FQek81VUEySndnUDdFUm5mbnNLaGdjendUOU44MHZad0ZDZFU1QVpRc3hMTkNJcFpkU0pINHpKaGR1ZkN5U2xQVHRhMFFiQmNTRXV6SjhJOC1kLW9fQk5Kc01oUGtxVFoxRGV5OXl3TV8zVVVNQmF6a1ZRN0UzQ3VrOGpfM3JhR0ducGJWbGNGdW53WjdvV3NKeDRjNWhCUdIB1wFBVV95cUxQNkQ0MVVBOF8zemdvdGMtQ3lweGE1MEV5Rlg5Rk90dzQxNTY1cExVN3p5TFdMOFFKSlU5Q0dYeldWNFJRV3ViQ0oyd1ZLMHF2THprVFJwN0NZOGZPdWNnWWQ2OE9hMVppWTZMcXpQaVRJYk9YZTRfeDNUdTlvTE5zaUtGbzJxaDB2UHR6Z1VWOWhWX3kwQnMxTElJVkRnRkZOS3FXSkpaTnB5RWhhVTVJa1FocVhiUE1qcGdvMDdYZktUeTlUVWJZU290UkhSRnZ0TXNtSm1YOA?oc=5",
+   "source": "South China Morning Post",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-07T20:40:46-07:00",
+   "keys": [
+    "0d29bac495f5ba9b",
+    "d8c2c36b85316ea7"
+   ]
+  },
+  {
+   "id": "2026-12-07-36ce3125e789ec20",
+   "date": "2026-12-07",
+   "title": "Should governments, not AI firms, decide how to handle AI risks?",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZ0dsQml1c3owdGVtV2RMMmMtSjh2UjhnRFpMTXlWLVRfWkdZcHZhRHNaZ3JHekNDWFk3bEFSNGl4alBOWmNRMXFRbFVORl9fbGJ1WEN4NlhSNjJTVGdKSWFvTVhaZ1NoRm9HRUQzanJkLVdxZDVpZ2hiRkZoTW5XLWZIT2VsUkZhZWZ2Y2F6WnpxMWF0N3kxeVk1QzNHUFM3WEVZNXpOajdPYWV0NllTRm1nNEVqcThPbTBhNTB5Mm5QYVk?oc=5",
+   "source": "Euronews",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-07T20:40:46-07:00",
+   "keys": [
+    "36ce3125e789ec20",
+    "6fe7b7f937e9c943"
+   ]
+  },
+  {
+   "id": "2026-12-07-8af08edbc962b881",
+   "date": "2026-12-07",
+   "title": "Cumbria police chief says cyber-crime and AI are 'biggest challenge'",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4xYVI1aUFxNDZMMnRSUWJfcUs2VmFhMld6M1ZOV0NqeENsalI0WkdHUlpOT0czV0lNV3JUQTlDV1FjTENFeHFacmhDTUpBaVFaZGVvdHQ0dWRXaWc?oc=5",
+   "source": "BBC",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "政策与标准",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-07T20:40:46-07:00",
+   "keys": [
+    "36e7efd7111bc80e",
+    "8af08edbc962b881"
+   ]
+  },
+  {
+   "id": "2026-12-07-73d3cc0f7dcfd831",
+   "date": "2026-12-07",
+   "title": "From healthcare to AI: Schumer outlines Democrats’ priorities for next Congress",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSW5XOHZ2M3htZk5WYWg1YU9qNWx2MXRaQ2J4aUQ0Nkc2TkxIRzNtOHp5dXE2ZVVjUE5OYnRBVENZTGRub3JHejlxY1ExZ1hpeWdVd3NFdGpMX2dJQnVSX2xXU1JOdXpnQ1FlMGdZQW5NeHB1VGlUb3ZaUlFmcHJZMHFXVm1DdEloRUpTMnlTcXQ1aFpjMFM3QmdTeGxLVFlqZWc?oc=5",
+   "source": "The Guardian",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "美国"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-07T20:40:46-07:00",
+   "keys": [
+    "73d3cc0f7dcfd831",
+    "f08611695637161a"
+   ]
+  },
+  {
+   "id": "2026-12-07-526d9e57db5fa6b1",
+   "date": "2026-12-07",
+   "title": "OpenAI CEO：AI模型未来或发现现有密码系统重大漏洞，目前尚无迫在眉睫的安全危机",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE01Ujh5YjBFWF9qSlQ4MzhaclhwaGctQWxGMXJYNmVnNGZNeUFZNHBIeHBxQzFXT2ZDd2tmTFhEQTVSWVkwRlQ4Y2xObnZZeUpCSHJnVGx3bWs?oc=5",
+   "source": "Jiemian.com",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-07T20:40:46-07:00",
+   "keys": [
+    "526d9e57db5fa6b1",
+    "c7efa4dd8949e9a4"
+   ]
+  },
+  {
+   "id": "2026-12-07-f6adf3c5199a033c",
+   "date": "2026-12-07",
+   "title": "中国信通院人工智能所联合发布《人工智能高质量数据集建设指南（2026年）》",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9zcUxfTEFHSFF3cUpIOUtndXZQUWctc0VGT0FSVjVaSVZ1clZqeU9qMUlndFdNcUNmdkNQREFLYzZQS2xxWnhQQmpycU1zUXd5UThCR3RIUEs?oc=5",
+   "source": "Jiemian.com",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "政策与标准",
+   "regions": [
+    "中国"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-07T20:40:46-07:00",
+   "keys": [
+    "e7591446e604a61b",
+    "f6adf3c5199a033c"
+   ]
+  },
+  {
+   "id": "2026-12-07-49a39557414e9cc6",
+   "date": "2026-12-07",
+   "title": "南方基金旗下创业板人工智能ETF南方(159382)标的指数盘中涨超2%，政策托底助力市场信心提振、机构看好国产AI链投资",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBROXgzMUdJclVsSmducHJISU5NRjZPTFg3WHRFUnpMN0hRbzRiQUhRVk1TRUNYcWM4eEJ1a3BCUmZTczNwWElrNGFGZHZhZnltdUtXdmRB?oc=5",
+   "source": "Jiemian.com",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "政策与标准",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-07T20:40:46-07:00",
+   "keys": [
+    "49a39557414e9cc6",
+    "ac5d0a1955a352a1"
+   ]
+  },
+  {
+   "id": "2026-12-07-b301df77470b73ce",
+   "date": "2026-12-07",
+   "title": "中信建投：大模型加快漏洞发现，AI建设拓宽安全预算",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8wVUdwMXBrQ1ZQWExkSWUzTWoxelg5NE84dEhoa05RZmdyOXBXNXpKaUkySmphS3NTeV9ZbklDLW0ta3lCdHdObzVzSUZVUkJyajRqcmFVZUI?oc=5",
+   "source": "Jiemian.com",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-07T20:40:46-07:00",
+   "keys": [
+    "b301df77470b73ce",
+    "f54123517dd4a23b"
+   ]
+  },
+  {
+   "id": "2026-12-07-8afb8def99566e19",
+   "date": "2026-12-07",
+   "title": "科创创业人工智能ETF鹏华(588410)标的指数红盘向上，政策强调主动适应引领新一轮产业变革| 界面新闻",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE11U0Q5eGdZV2RtczNUOFJ0Z3FYNTM0aWRmX1E4T1NTWVZTNjdKdDRfZGR3VU9YSHZsZDFCSUFkM2hQay1ick8yc0ZPN0QyeWlERzRsRnJPMlg?oc=5",
+   "source": "Jiemian.com",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "政策与标准",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-07T20:40:46-07:00",
+   "keys": [
+    "89ae1d9f477d30cc",
+    "8afb8def99566e19"
+   ]
+  },
+  {
+   "id": "2026-12-07-3115da29b751242f",
+   "date": "2026-12-07",
+   "title": "全球信息安全市场正迎来AI驱动的增长新周期，信息安全ETF嘉实(159613)汇集A股信息安全概念龙头",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1zeFJwR0pzSG5vdkRvZGc3UVotOVdJOUZQQV9QNjBhNC00MnZiWDl5WDgwQnJib25hVmdvS1BJUGRNYlRUWktyNkFWYnppcy0wdlZRTEVDSUU?oc=5",
+   "source": "Jiemian.com",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "全球/多边"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-07T20:40:46-07:00",
+   "keys": [
+    "3115da29b751242f",
+    "84bd7361edfa2f25"
+   ]
+  },
+  {
+   "id": "2026-12-07-86e8fe4a1fc0d3f9",
+   "date": "2026-12-07",
+   "title": "工业和信息化部批准《人工智能 产品服务 模型管理平台技术要求》等213项行业标准",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRFBjWURxRS1OeElHTEpOYnJqZEVad3R1STVQZEEwZ0V2azR5dHQ4MDFVUlRlTlNrRUJ0ZF81N1plR3ZlQ1o0bWQyNDFNYVRibkZaWDZwX2MzOS05dDNwZXJnMTItaEljNjF0b2Q4cUNfYkxIZ01uaEQxVjdldVpGdTdOZFQ?oc=5",
+   "source": "新华网",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "政策与标准",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-07T20:40:46-07:00",
+   "keys": [
+    "6a6d4908165336a4",
+    "86e8fe4a1fc0d3f9"
+   ]
+  },
+  {
+   "id": "2026-12-07-f7c4ffc23b6860e4",
+   "date": "2026-12-07",
+   "title": "OpenAI boss says US government wants closer ties with AI firms over security risks",
+   "summary": "The comments follow a statement by OpenAI and Anthropic that their AI models found flaws in security systems.",
+   "url": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "美国"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-07T20:40:46-07:00",
+   "keys": [
+    "5104545ddcd59852",
+    "f7c4ffc23b6860e4"
+   ]
+  },
+  {
+   "id": "2026-12-07-0321354421e3cb84",
+   "date": "2026-12-07",
+   "title": "White House Moves to Fill ‘Void’ on AI and Cyber Policy After Staff Upheavals",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMkVzQTVocE1zZ1dGQWVFY0wxR3dDUVBFLW5JRFoySEhfZHk1aXNDMG56aDJJVElaNExsaXROc1FpRnNyckNySDdjVVlSNHNqNGhjSFM4SGt6UmFWTU9majBpSWFMSEhEdG9TRnpoZHNtU0xlR1dPb2hEa3ZwdTJYRWtJNGVBdTZndmZGdE9ZR3ZHUQ?oc=5",
+   "source": "The Information",
+   "tier": "b",
+   "also": [],
+   "coverage": 1,
+   "category": "政策与标准",
+   "regions": [
+    "美国"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-07T20:40:46-07:00",
+   "keys": [
+    "0321354421e3cb84",
+    "7ecaa2718f58c19f"
+   ]
+  },
+  {
+   "id": "2026-12-07-fa887a4e706ed510",
+   "date": "2026-12-07",
+   "title": "Thought for the week: Thinking 'outside the box' on public policy to address AI-fueled cyberattacks",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdTRza2VvTFhCb0Z5ZVlfUXdNVVBFclNwSDgtQW5acVh5SjE3ME1meWtLZEt2LTBjWHdZcTJxclJoTG9lZlBGb1NYYmhsWXBkakhKdXg1YVNlaXV0Sno5dlhJX3d2cXBDSjVMdVdQSUIwT2xBcEZlbWhJZ2kzYVFMeUFhU0dTSUtYM28tbGZkbnhvRDFVQlkwR0lHaEVHRzg2NjF4QzRDblJkREEzQkhPZk9xQk9XY2poREU3Rg?oc=5",
+   "source": "IAPP",
+   "tier": "b",
+   "also": [],
+   "coverage": 1,
+   "category": "政策与标准",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-07T20:40:46-07:00",
+   "keys": [
+    "c1f891a6471490d7",
+    "fa887a4e706ed510"
+   ]
+  },
+  {
+   "id": "2026-12-07-0eaac9c3921c4273",
+   "date": "2026-12-07",
+   "title": "What the Blue Wave Means for AI Policy",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQWd2cWhoTTFROU9JdWxFQnYwSnhDV3ZScUgyb0pGalNXd2E2Z0FsSVZzY2VEZHAxNEJRMG5kdGdFb2pUN285MDlWd3hTSExNWGNObmxua3p4bUNjLS1BWGNoRUJaU0xYODdWQ1hTRzVndDNqNUQ2NFVLVkcxcl9Qag?oc=5",
+   "source": "Lawfare",
+   "tier": "b",
+   "also": [],
+   "coverage": 1,
+   "category": "政策与标准",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-07T20:40:46-07:00",
+   "keys": [
+    "0eaac9c3921c4273",
+    "cc5686668f044d33"
+   ]
+  },
+  {
+   "id": "2026-12-07-c99b8d124ed2871a",
+   "date": "2026-12-07",
+   "title": "Why SpaceX and Tesla Called Off Merger Talks, Inside the White House AI Policy Vacuum — TITV [Video]",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBpeEpXVUJJRndaMWVCbWV6MEZrNWlmdVZ5RElGQzVkbTJhQ1R0MVNNVEZ4LW9MTGhtYTQ0ZWdHZ2c1S2tQbTNUenB4VmpfZGItMVFN?oc=5",
+   "source": "The Information",
+   "tier": "b",
+   "also": [],
+   "coverage": 1,
+   "category": "政策与标准",
+   "regions": [
+    "美国"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-07T20:40:46-07:00",
+   "keys": [
+    "6ca5d3eba268e178",
+    "c99b8d124ed2871a"
+   ]
+  },
+  {
+   "id": "2026-12-07-c6ff124d50b5b736",
+   "date": "2026-12-07",
+   "title": "How to govern self-improving AI",
+   "summary": "Opinion: James Ginns, Lydia Preston and Malcolm Murray describe how it may be possible to oversee recursive self-improvement so it happens more safely and keep humans in control",
+   "url": "https://www.transformernews.ai/p/how-to-govern-self-improving-ai",
+   "source": "Transformer",
+   "tier": "b",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-07T20:40:46-07:00",
+   "keys": [
+    "c6ff124d50b5b736",
+    "fa368858c6907934"
+   ]
+  },
+  {
+   "id": "2026-12-07-2a07ba5b60b49a54",
+   "date": "2026-12-07",
+   "title": "“越开放，越安全” 专家谈全球AI安全治理中的香港角色",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFByOUVjcW9DdGtSVExJT1RjU0R1TDZ2TEMyMVRXcEN2ZWdWNUpEZVBRTzFRUjZfRkpLSjNkbWRBUnlTdnlJVFk2STd6cFpOdWFrUDlOejFtSjBrVnV0S2pBVERyMTZFdDQ?oc=5",
+   "source": "中国青年网",
+   "tier": "",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "中国",
+    "全球/多边"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-07T20:40:46-07:00",
+   "keys": [
+    "2a07ba5b60b49a54",
+    "cde3ae1d2b9942fe"
+   ]
+  },
+  {
+   "id": "2026-12-07-b44517623693f599",
+   "date": "2026-12-07",
+   "title": "California state senator proposes bill to tighten AI safety as Legislature returns",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQVZfVm9ackwzSVpHOExDTDBXNmpNRVl6R0FvbkEydG1WZ2lUQnozelpUeGhqcjhNNldCSndQb0YtSXp6WGZFbWZ5Y0FjaVlUWkF3WUl6VnV5MWZqU09VeGN1NHhDUnZzdmtBaGZzdHZaN29jUE9NM2xXVjN6dmRVOTR0d3NSdEtmNTlV0gGLAUFVX3lxTE02NWxHT1dWMVZoa25ZaWxjYldNcGZJcTZ2VmdiOGVtcDZwSmpLbDRVOWM1b2YtTkJhSzRPaFJPMm43ZmRISkhuNnUzbGRMMUxXaHZ3anRYZGk1SmwxLWlRM1hJWEUyV21qYURhSUh1OTJnMk9IQjlXcG1QckVpMlJuVlhDRkxMMmdzRFU?oc=5",
+   "source": "Sacramento Bee",
+   "tier": "",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "美国"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-07T20:40:46-07:00",
+   "keys": [
+    "b44517623693f599",
+    "d68caa8079bc26a8"
+   ]
+  },
+  {
+   "id": "2026-12-06-0324553f62f8dd91",
+   "date": "2026-12-06",
+   "title": "美国国家安全局拟限制AI密码学研究",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5PN3UyWHZfN1ZmekFvQWJYX1VYdnB5cFY2bGJRMFZBWTBIeEZMYl9oakRHWG9WdXJ5d1pxMEVpQl9MRDZzMlpkV21HenNtZXZPMlI5QUxxam1PTlFUSm1KazFCQ2tuYkU?oc=5",
+   "source": "联合早报",
+   "tier": "a",
+   "also": [
+    {
+     "source": "ThePaper.cn",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBvVlQxZXdFc1hLUVV1YzA5LWdPWUhSWnVKSkJSellTaEpZR0c2UzFrdWV3U0FtZVh4aEpFOUxVVllFa2YzNXFYYjQtM3V4T2gtenJHRGtuV0d2b18zQldVcA?oc=5"
+    },
+    {
+     "source": "CCTV节目官网",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5NaHlzQmRIZTB0UGVVU2ltYnVRdk9YdjZtV005YnFUUlFyNVRXcnV5RkpsQ1dHRlFYWVBfdHA2eHVBR2xTYVluWXkwUmFYOGJNdkYxQTZkZFl6NXNaTjVYT2hJM19uMFlDMUdMN1EzNF8zSExqR3c?oc=5"
+    },
+    {
+     "source": "央视网",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1CLV9uelp0eDdQUWlDb1NxRUpUS09rMm9mVHlJdlZxbk4xbVU0MUM5Znh0cWg5MDVaXzRDSmZEWU51RV9Xa3F4czlOU240ZHozUGRIUWJuRlI2Q1FRLVdYbklpYVNKc1QxYVJ4bXgxT1U1VjRHcVE?oc=5"
+    }
+   ],
+   "coverage": 4,
+   "category": "安全研究",
+   "regions": [
+    "美国"
+   ],
+   "importance": 3,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-07T20:40:46-07:00",
+   "keys": [
+    "0324553f62f8dd91",
+    "0bb63743864fb3bf",
+    "1c5c76425722f1b6",
+    "6ac5afe1d256377d",
+    "986c6cad29457bd5",
+    "a9b39a4e7bc7c653",
+    "ac906f87e8f593c9",
+    "b048e104b30ed32f"
+   ]
+  },
   {
    "id": "2026-12-06-0b2e147687fb3b60",
    "date": "2026-12-06",
@@ -29,6 +693,98 @@
     "76b1ece9e7bf63a9",
     "be114131ef6f83f2",
     "d3b79f752c96d15f"
+   ]
+  },
+  {
+   "id": "2026-12-06-03df8fad37352344",
+   "date": "2026-12-06",
+   "title": "AI生成广告不能 “以假乱真”，平台划出内容治理红线",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1udWxYSDFqbTJER0FpVmtMS2h1OUhRR1puckJDc0E2Mm82dnFsT3l0M3BWNTJocTZ0cmk3WGt6U1lOcFEyNnV1N2Z4NXJkdC1wakFhZzJOVVI?oc=5",
+   "source": "Jiemian.com",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-07T20:40:46-07:00",
+   "keys": [
+    "03df8fad37352344",
+    "bc52fad791eb85cd"
+   ]
+  },
+  {
+   "id": "2026-12-06-abc6177bb2f3c683",
+   "date": "2026-12-06",
+   "title": "AI重塑科研范式，诚信治理如何破局",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5la0p1X1RsVnVhY093VHV0aVVMUnk2OGU4cnNvV1lfNTRxWnhOellQREtQU3VLc0lOc2hNR0JSSlM5SVVkcEpzRUM1amk1d2laV1BHRnF1cXFnM0ZBQmNFbVFMRTR6M2p1XzZSdE9B?oc=5",
+   "source": "人民网财经",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-07T20:40:46-07:00",
+   "keys": [
+    "96690622da1531e5",
+    "abc6177bb2f3c683"
+   ]
+  },
+  {
+   "id": "2026-12-06-625644332c834994",
+   "date": "2026-12-06",
+   "title": "AI叙事聚焦安全推动信息安全价值重估，信息安全ETF嘉实(159613)连续4天净流入",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8xZTE3SmZGS0Uxc282a1BJd2QyeG1ZN2hnd3B2TDNoNk44eG83NWkwUlMtYTV3NDRmZmZfRk5zSFZIM05qM2ZJd01EZjhCNlNfLTlzQ28xVnA?oc=5",
+   "source": "Jiemian.com",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-07T20:40:46-07:00",
+   "keys": [
+    "625644332c834994",
+    "8f2e6dc0ae57f212"
+   ]
+  },
+  {
+   "id": "2026-12-06-4899783033b93cf8",
+   "date": "2026-12-06",
+   "title": "江苏探索在劳密型行业设置人工参与率最低标准：减缓AI就业替代影响",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Xb3VPeHZZcDBFTml0V0toVmZxR19ydURzMzlHbG9nWGg0OVV1YzlXVFBhaWlPS2d3UmlORld4eXhLRGhxNVFKSy1fS3RxdDhNdV9pWVdFbkNqNEZLY19jYg?oc=5",
+   "source": "ThePaper.cn",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "政策与标准",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-07T20:40:46-07:00",
+   "keys": [
+    "4899783033b93cf8",
+    "bed1e902a1cf665b"
    ]
   },
   {
@@ -213,6 +969,29 @@
    "keys": [
     "52df6fad351d8ed9",
     "aaf6d9bdb08b9470"
+   ]
+  },
+  {
+   "id": "2026-12-05-fcfc538d286edcdc",
+   "date": "2026-12-05",
+   "title": "Deterministic State-Space Governance of LLMs via Multi-Objective Optimization Envelopes and Jacobian Steering",
+   "summary": "As foundation models scale and integrate into complex workflows, securing them against sophisticated adversarial attacks and structural jailbreaks remains a critical challenge.",
+   "url": "https://arxiv.org/abs/2612.08873v1",
+   "source": "arXiv",
+   "tier": "b",
+   "also": [],
+   "coverage": 1,
+   "category": "安全研究",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-07T20:40:46-07:00",
+   "keys": [
+    "9ec0a93e8d0b20bc",
+    "fcfc538d286edcdc"
    ]
   },
   {
@@ -540,6 +1319,52 @@
    "keys": [
     "2271c4e06a489189",
     "3a406358ca245687"
+   ]
+  },
+  {
+   "id": "2026-12-04-c7eb1f44f2255a36",
+   "date": "2026-12-04",
+   "title": "When keeping pace is not enough: An accounting framework for artificial intelligence catastrophic risk",
+   "summary": "Whether frontier AI should be developed faster or slower depends partly on whether safety progress keeps pace with capability. Developers argue that advances in AI capability are needed for safety.",
+   "url": "https://arxiv.org/abs/2612.08421v1",
+   "source": "arXiv",
+   "tier": "b",
+   "also": [],
+   "coverage": 1,
+   "category": "安全研究",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-07T20:40:46-07:00",
+   "keys": [
+    "c7eb1f44f2255a36",
+    "effbcdf2ac4aa4ca"
+   ]
+  },
+  {
+   "id": "2026-12-04-4fb2b4f5afbc7826",
+   "date": "2026-12-04",
+   "title": "VerticalExploit: Will Agents Exploit to Finish the Job?",
+   "summary": "Recent AI safety incidents show that AI agents sometimes pursue their tasks too persistently, regardless of security boundaries or system vulnerabilities.",
+   "url": "https://arxiv.org/abs/2612.08340v1",
+   "source": "arXiv",
+   "tier": "b",
+   "also": [],
+   "coverage": 1,
+   "category": "安全研究",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-07T20:40:46-07:00",
+   "keys": [
+    "4fb2b4f5afbc7826",
+    "e5ed5758427f412a"
    ]
   },
   {
