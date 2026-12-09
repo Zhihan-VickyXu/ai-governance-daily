@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T17:52:27-07:00",
+ "updated": "2026-12-08T20:57:57-07:00",
  "items": [
   {
    "id": "2026-12-08-d36d54222ddcf205",
@@ -38,6 +38,29 @@
     "d36d54222ddcf205",
     "d82742ca950e56ad",
     "f1a76bef024e106e"
+   ]
+  },
+  {
+   "id": "2026-12-08-dbad4928b97b8571",
+   "date": "2026-12-08",
+   "title": "Microsoft 呼吁美国国会于2027年上半年通过 AI 安全法案",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNFViVHA3aXVYWnBidmRxVkhwN3c1cm9zRDNiTXBfX19WZXgzQmRyaldXaS10UFJJOHBHV3BYdnBsWE03elVyRlJxc2x0MWhQMVN6Qmk2LXd4OUtINmE1OHJBRHlUdV90UWZic2VjeGhSNDlzU3RPVHQtd1VuTzJVbEQ2MA?oc=5",
+   "source": "remio",
+   "tier": "",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "美国"
+   ],
+   "importance": 2,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-08T20:57:54-07:00",
+   "keys": [
+    "dbad4928b97b8571",
+    "fd55c85dd1dd2603"
    ]
   },
   {
@@ -107,6 +130,99 @@
    "keys": [
     "0e1b817961162965",
     "394a70f08bfe9abc"
+   ]
+  },
+  {
+   "id": "2026-12-08-171e6002ec6aebfd",
+   "date": "2026-12-08",
+   "title": "Anthropic禁止用户利用Claude开发密码破解方法，微软副总裁呼吁对AI安全立法",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9feEUzMVN4THZYV2N3MFlYSl9tYWlabWpqc1VXd2EyV0U4d20zUE95RmlaV01URWFmdHNMeW4zeHB3VDUyNW1JV1p3azBfWVlKeTNhS2Ffd0JKLTd4eEVXYw?oc=5",
+   "source": "ThePaper.cn",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-08T20:57:54-07:00",
+   "keys": [
+    "171e6002ec6aebfd",
+    "3db3e805ac73d30b"
+   ]
+  },
+  {
+   "id": "2026-12-08-e8d15acaef9cf01e",
+   "date": "2026-12-08",
+   "title": "Anthropic CEO暗推AI法案遭炮轰，被疑针对英伟达",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBkbVR2cGFhN3ZMZWVJb0UxQ0xLbUQyU2E4Mzg2a2t0V0cyMzk5bGs1UkRzY19tajZtaUxGb1dfZnNIbFN6Ty1CWkdSSVFVbTB6b0ZYNm5hM08?oc=5",
+   "source": "Jiemian.com",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-08T20:57:54-07:00",
+   "keys": [
+    "8c51aea9d4d6ef3a",
+    "e8d15acaef9cf01e"
+   ]
+  },
+  {
+   "id": "2026-12-08-b7f3e113b96627a0",
+   "date": "2026-12-08",
+   "title": "微软总裁称人工智能正「逐步脱离人类掌控」，呼吁出台安全监管法规",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOejdTLUNiLUxITlYyZVdMRTFoZmwzZEx5NU5iamd2QUU1U0lrOHd0UUtJM0U2MU1NLWV1WTVhQk1XTHJ3QU5iZHRfYkh1bWoybmdEcy1iNGRRdXgzenJtVVh5b3pXLWliZFRVbEJ5WWM3VUlqQzh0WDJsR2NGZzdnTU5aN1ktRFVZ?oc=5",
+   "source": "Sohu",
+   "tier": "",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-08T20:57:54-07:00",
+   "keys": [
+    "b7f3e113b96627a0",
+    "ffb53f3ca6448711"
+   ]
+  },
+  {
+   "id": "2026-12-08-210531a14efc5237",
+   "date": "2026-12-08",
+   "title": "Anthropic CEO建议建立一项覆盖全球、且中国参与其中的AI开发暂停机制，外交部：AI技术的发展要精准把握监管治理尺度",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9tbWxwT042Z2hQWlkwLVcyeVg1WTlucGRlb3NhM3h4S3p2REhGdldPZFhSVl9VYlM0SkVoM3dGUVZ4ckNZRjFrZG5KSWY?oc=5",
+   "source": "凤凰网",
+   "tier": "",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "中国",
+    "全球/多边"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-08T20:57:54-07:00",
+   "keys": [
+    "210531a14efc5237",
+    "b3a71c87d48ca5e4"
    ]
   },
   {
