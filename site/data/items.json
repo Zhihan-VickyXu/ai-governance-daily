@@ -1,6 +1,768 @@
 {
- "updated": "2026-12-07T23:17:21-07:00",
+ "updated": "2026-12-08T17:52:27-07:00",
  "items": [
+  {
+   "id": "2026-12-08-d36d54222ddcf205",
+   "date": "2026-12-08",
+   "title": "Microsoft calls for urgent safety laws as it says AI is ‘slipping beyond our control’",
+   "summary": "Tech company wants US Congress to pass sweeping laws by July 2027, saying ‘bold action’ needed to protect public AI is “veering off course” and “slipping beyond our control”, Microsoft has said, as it called on the US Co…",
+   "url": "https://www.theguardian.com/technology/2026/dec/08/microsoft-calls-for-ai-safety-laws-brad-smith",
+   "source": "The Guardian",
+   "tier": "a",
+   "also": [
+    {
+     "source": "CNBC",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOamZWZk5oaTQwTFhLTkdxVDdWcWQtWVpGZ21rYWh0NE9hY0RRc2hfOTV4UXZMYVJWYS0tM2l4aTNNWGdUb3pETXhDZ3JMRDJZU2NXdFNiekI5SzRQajhCS3djV01SVTllX0JDdjJnXzlCNkZidmcyNzdDWlN0cW10bHJzdzB0N3ZYR0NHbWx3Tnlrc29JX1VGOGVmU3A5d3ZZemxKcEhZYlJZMzjSAbABQVVfeXFMUGNjbHVCNHNsUzZadkZRcjBJVS1xT25HM0Y3bTU3TV9DQXctYlFJMjhJZ0pCdDc2cmZ0TExtMkhIZ3BHaE9nWnlKci1hWWhFejA2LWlKaVY0UTU2c08tdThROVM2N19hSC02V1VYd1hZb0UyanhhSUNIU3pkbFpPUWdfNlBOWUU1WFA3WFdNNVc2NjZ5c0FrTWIzLWJuZ2JVVzNVMXNURW1OUWtpQkNRdng?oc=5"
+    },
+    {
+     "source": "upi",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTGVQYll4ZEpKQ2JTVF9CQVhnTFd5RWJoeFdiaTFsbDMycDZuVFZDa01PMVFhVTBXYm9qQjBDS1JLeU1vdVNyRjItaDkzUEtFM01tdWFCTUtGVVZncXNRTXlJSU5xV3pBX3R2cmhoR3FzblNJVlZKN0I0MTFQQi11UFdUY3o5WXNqVWR3cTkyalRIdzFVUnJGdW9TcWhfbzFDYXFKYXFTOUozV2_SAbABQVVfeXFMTi04MDhoZTRLRGRTSXFwMmUxUWpvbXcyTU0wanQxRkF0TWVuWjh4UGFkd2hnNFh1cnl0aGhDeFhiV0dmU3VMX29QV3hTT3ZyeG1HVERvVUNPcHBPTHRlT1JlNFFRMWRRZW5fLWZzc0pqN1RRMFN2b0k4VWJ1aWtkTVhaYzJETHplZ1ZaM2xiNFZORzc4UDBmY3BxRHJZQVZ6YjZWc2xtdk5pOWNnR2RSaEc?oc=5"
+    }
+   ],
+   "coverage": 3,
+   "category": "立法与监管",
+   "regions": [
+    "美国",
+    "全球/多边"
+   ],
+   "importance": 3,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-08T17:52:25-07:00",
+   "keys": [
+    "0ee5d2491e042b47",
+    "3b77f6bec134cd1e",
+    "8070db8b62a505ab",
+    "98f9639c8f1677c7",
+    "c87366a2e0840e04",
+    "d36d54222ddcf205",
+    "d82742ca950e56ad",
+    "f1a76bef024e106e"
+   ]
+  },
+  {
+   "id": "2026-12-08-9f4c59ec9fa9d66e",
+   "date": "2026-12-08",
+   "title": "Guidelines on AI-influenced evidence including “deepfakes” in judicial proceedings",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOT0JhbVI2M2t3QU9QT1k2THdLTUg3UjM3eHJSdnRybVRkTE90WXdKTUFHcFJxZmxOdlZVa0d6dlcydHFOU21ITTJBM2lob3daOG1QcmlUMHFBeUl4cmxRVW9fVUlNUHpnaE1ENzJaNV9ZVXE0b2VMUVlNNDVxREJYOVNQd1RVdjRVRGd3MEhlRXZIOXF0T2UzMzJCbDlrcXM1MTlFWENhZDdlNTJMcDZaU2ppeG5SUEE?oc=5",
+   "source": "coe.int",
+   "tier": "official",
+   "also": [],
+   "coverage": 1,
+   "category": "政策与标准",
+   "regions": [
+    "其他"
+   ],
+   "importance": 2,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-08T17:52:25-07:00",
+   "keys": [
+    "444de070b408cf9b",
+    "9f4c59ec9fa9d66e"
+   ]
+  },
+  {
+   "id": "2026-12-08-8b8e11b2fbed990b",
+   "date": "2026-12-08",
+   "title": "The EU AI Act Newsletter #116: Nudification Ban Takes Effect",
+   "summary": "The AI Act’s ban on AI systems that generate non-consensual intimate material and child sexual abuse material now applies.",
+   "url": "https://artificialintelligenceact.substack.com/p/the-eu-ai-act-newsletter-116-nudification",
+   "source": "The EU AI Act Newsletter",
+   "tier": "b",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "欧洲"
+   ],
+   "importance": 2,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-08T17:52:25-07:00",
+   "keys": [
+    "8b8e11b2fbed990b",
+    "a492a431e6166f96"
+   ]
+  },
+  {
+   "id": "2026-12-08-0e1b817961162965",
+   "date": "2026-12-08",
+   "title": "Microsoft呼吁国会通过全面的人工智能安全立法",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMGkxMTc2aGpzWjB6RVRnVDVtNUZaTHg2SndkbHVWV3Rlc2VheUxMeC1zLVpFblJGUk9hWFotdEhGYjROTzZPRHJCcEZzd3VreUtkLXBLUkM5SjZBTHFfdzA5aW0tcnpYQ1hHeXlWeG1JeDhlMjJkaEIteEJ2NHdxRG5EMHVWS2x4czVnTnNEaks3OWFWZzBBOE1UNA?oc=5",
+   "source": "Unite.AI",
+   "tier": "",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "美国"
+   ],
+   "importance": 2,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-08T17:52:25-07:00",
+   "keys": [
+    "0e1b817961162965",
+    "394a70f08bfe9abc"
+   ]
+  },
+  {
+   "id": "2026-12-08-d71b1eeae3781feb",
+   "date": "2026-12-08",
+   "title": "Global labor unions call for AI regulation to tackle ‘significant risks’ to workers",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQzVXd1FzUG9tLUtoUUxUeERIQ3l5d3RoQUNBX3lFZTBqTGhwTUNFTDZhTDNJYmtYc0NtNjRLSGhDMkxvRlpSSUJOcExpeFBMazR1Q0FPQ1RhYjhhVUlzS3FEUktIelpRT28yR3VNX3Z5OU5icGJCVk5HZEEtVldtcTZRSjh0dmp3dFFuS2pkaw?oc=5",
+   "source": "The Guardian",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "全球/多边"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-08T17:52:25-07:00",
+   "keys": [
+    "5a4b0ee613a23d59",
+    "d71b1eeae3781feb"
+   ]
+  },
+  {
+   "id": "2026-12-08-acd7c408ac789975",
+   "date": "2026-12-08",
+   "title": "微软总裁呼吁对前沿AI模型实施安全监管",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4teDRQVzlxWURDdXp1WWotYy1XUERGWFA2VGxYVTFLclg2QmlaZVQ5Q3RzVXFZa0dsQVVVcGR5ZWJFLTMzTzNENHdGb19mbzNBRnBqZ0tVRzA?oc=5",
+   "source": "Jiemian.com",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-08T17:52:25-07:00",
+   "keys": [
+    "2ca47083fdea2cfa",
+    "acd7c408ac789975"
+   ]
+  },
+  {
+   "id": "2026-12-08-e97bb4d9359f56a1",
+   "date": "2026-12-08",
+   "title": "Australia’s Albanese prepares to take up AI oversight at G20",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZ1REa1h0Z1BsMmxpdmMteU9GNGdPWHFvNzIxMDNaSHhDaVh5cHExbnQxdXBOeGJPaG1ONC0wOFE2TklDeHNjaFNVcHdIRU55MXV0eWZYekdZMzVOV0daZl83MVJVdDJVcG1TT0hDYlBweEhhMXJKYkFMNnhfekJQMHl6aDlpTmRZMkFadmJn?oc=5",
+   "source": "Politico",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "国际治理",
+   "regions": [
+    "全球/多边"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-08T17:52:25-07:00",
+   "keys": [
+    "116ac215cda48e93",
+    "e97bb4d9359f56a1"
+   ]
+  },
+  {
+   "id": "2026-12-08-4a485e4a17e8de0e",
+   "date": "2026-12-08",
+   "title": "'Sexualised features' of AI chatbots will be regulated, says Lisa Nandy",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5FMGxZNjZxSVh6YUYyMGNLSkVfYlVTcW1OSU90bERSNDBTZjA0SVlGV216dkNOSW1vQk1MVS1XZUNPMldLS1hzWnlsOFVUUktnZkNBWHdkY28?oc=5",
+   "source": "BBC",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-08T17:52:25-07:00",
+   "keys": [
+    "4a485e4a17e8de0e",
+    "699c7994987fe607"
+   ]
+  },
+  {
+   "id": "2026-12-08-0088827fd6cb6082",
+   "date": "2026-12-08",
+   "title": "江苏再添4款生成式AI大模型 累计备案已达129款",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9GWmhQeDRwSVhzNTNnaEswb2F1eWhpRTlVQUR0R2dOaU1QNXVOTzVZUXpWZU9hUTFZT0hvX2RMTTNOdXpEZGYtUC1NT2lXSXNTcTdqNWNDRFRlNEJCTGlYNy03OWpMVmRWTkE?oc=5",
+   "source": "人民网－江苏频道",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-08T17:52:25-07:00",
+   "keys": [
+    "0088827fd6cb6082",
+    "815cf630e9ad701c"
+   ]
+  },
+  {
+   "id": "2026-12-08-c690af2e6e9659f3",
+   "date": "2026-12-08",
+   "title": "UK plans to extend online safety law to standalone AI chatbots",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNE5JV1RfVF9ZRXoxTGhHNjc0UTlkeHltanFOanVhWHdzOVNWMWpKVUkwc2Q0VnNabXAwekZkVmw5VGN5emVxZ1ZheEMxM2ZXeldES0M3Tm1VSWRzaGNWeEFobjhWZlM4cjNieVBMd3JWcmtoSWRBRmgyQWh5LTJtbElRNjJ3dEJDSjJqbWRsN04wN0JJbHBHWHRocDRnV2IzdG9WWC0zYjhURHBuWXc?oc=5",
+   "source": "Reuters",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "欧洲"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-08T17:52:25-07:00",
+   "keys": [
+    "8828873ce41d3420",
+    "c690af2e6e9659f3"
+   ]
+  },
+  {
+   "id": "2026-12-08-51fd90bd23ecdb4d",
+   "date": "2026-12-08",
+   "title": "Beijing pushes for a global AI safety framework",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQV0JxWHdkdnNxR0JMaGEzSWhqTmxjWk1nWmRQY29BYjByb2hiTjVrWXlLWGdlOXRMVkRIb3g2Q0JSTjN6WUhUcWxVLWNhSmROMHpoTW96SEdiVmM1OTZnakJJWHFRVUFUYlRaT1d2dlJGLWtFMVhfVU8wem0wUVZsZHhlTVduVzU4VXBtOE9KajltUGJSN3RieEJ4SnR5X1pEaEhlOHk2czdWRUVWUkRyTmF4R1RXTEUyV3FPc2VPX3Y0Z2s0UDdHUmwwUkw2RTRlWGt6dURqV0FXQTVybEtWLXZWbw?oc=5",
+   "source": "Semafor",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "政策与标准",
+   "regions": [
+    "中国",
+    "全球/多边"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-08T17:52:25-07:00",
+   "keys": [
+    "51fd90bd23ecdb4d",
+    "f76bdc6b7b675a6a"
+   ]
+  },
+  {
+   "id": "2026-12-08-6a2becd659ce6d10",
+   "date": "2026-12-08",
+   "title": "China says it backs global framework for AI safety",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVVczRnRDZm5PR1JNam1ZdS02MGdyZVFaTmw4OTBsMEdVcVFRTnNZdW50a2hvZUd6aHVVd3IzOUYxMmlFSTduRkVBMk5PeHpST0RCc010TTc5dHpjcTRKYVNNTU1xbVdtTHpNdEtIb0dXNlJvQlJQQlFFVlRQa2RwZDNkWExjY1FMQ3NtN0ZVWQ?oc=5",
+   "source": "Euronews.com",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "政策与标准",
+   "regions": [
+    "中国",
+    "全球/多边"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-08T17:52:25-07:00",
+   "keys": [
+    "29e40e7ad8d54ae4",
+    "6a2becd659ce6d10"
+   ]
+  },
+  {
+   "id": "2026-12-08-0a43573294068aa1",
+   "date": "2026-12-08",
+   "title": "Microsoft president urges mandatory safety testing for advanced AI",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNWNncW1XMlBmZUZIQjFST3JVNHI0eDU1Wkl5YS0tSk5OTzA1MWFXUHAxMWhYRGpZUVJnTkJtYlluM1RHcURMN3NHbUEzcFVVY1RmUXVVR1BoZ3RjcDRuUXJkYWg0VVpMRGF4SGVJSlllT0VzWHBZUFNhSzlBQmFGWkZaMElOUzZCOG5JaVEyQWFNbWp6VV96ZF9sNjdhX2xTQkI4RmREOVdYTm5JQld3VEtIQnAwbVhrTnBiUm93?oc=5",
+   "source": "Reuters",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-08T17:52:25-07:00",
+   "keys": [
+    "0a43573294068aa1",
+    "8e7d81a544a4e256"
+   ]
+  },
+  {
+   "id": "2026-12-08-81758577760e0560",
+   "date": "2026-12-08",
+   "title": "Washington Sun removes, updates articles that violated AI policy",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSG1HcUMyUjFrUWpvOXlESEptZjVoRXEtQXhuQWdEUW9ZT1JiMVVHdnFTekUwbHlwaTZIbW1fek9xZTJ5X2JGX2gyZ200b1NwaDUxSkpMaFFySkRnem56TFJCT0QyS0ltY3luM0tqWDZaNy1CUmVGc3RKbG5zbFNDWThkZ2JVTG1ldktKN0w5aS0xQdIBlwFBVV95cUxPYkczY2xuY0lvRTQ1QnZ4UnF5eUFxbHZ6aERlMWVBa0RPeW0zbHF2UDZvb181U3U2b09Lam1wdlRzVWhPVFpOaGdMRFh2cThBZ0FwMEdKclVfMnZPZGVPZklSaGxLWnlLb0Q1SUJMYy0wNGZzbEZEUGhSVnlGcGgzUmVUSlMxek9sUWhWUFc3bkIzRDlBOVMw?oc=5",
+   "source": "The Hill",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "政策与标准",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-08T17:52:25-07:00",
+   "keys": [
+    "81758577760e0560",
+    "a4040fc45f85a5b8"
+   ]
+  },
+  {
+   "id": "2026-12-08-e5de49ca5216865b",
+   "date": "2026-12-08",
+   "title": "World on borrowed time with AI safety, Microsoft warns",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8wbS1sUUhPbTduclBFVmw1TV81REZFYlVza1AzbVlab2haa1JTSHE1S1RjVlN4VlIzMWkzZDQ3WDBrVEU4ckYyc2J3Wk0yOEtpSnRBWGVNVVpaZ2c?oc=5",
+   "source": "BBC",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-08T17:52:25-07:00",
+   "keys": [
+    "68ac84aa7b3f8383",
+    "e5de49ca5216865b"
+   ]
+  },
+  {
+   "id": "2026-12-08-508017c38397ab81",
+   "date": "2026-12-08",
+   "title": "Reforms are making China’s courts more just. AI is helping, too",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQ2MtY2d4VGtNWUVVcmxCSmVMbXlUTHZXQlI3aENYNVZibWRRUlY5bnRpY1A3R2hSM1E2UlhJV0dXSEpKT1dRVXFqVlBPNURMZUtlTWJyZEJ4R0tMLXIxR0FBT0dvZU9YbW5qai1MYXdGbFJvRDlubnVBR2dQSW5hN3VMU2QyalhkMjNYTVROVHVxWml0WE5qQndDNWpHSHAyUkxibmJ3?oc=5",
+   "source": "The Economist",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "中国"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-08T17:52:25-07:00",
+   "keys": [
+    "23a1220eff9b7f64",
+    "508017c38397ab81"
+   ]
+  },
+  {
+   "id": "2026-12-08-fd95ec0a1153f7e9",
+   "date": "2026-12-08",
+   "title": "微软总裁吁强制对先进人工智能进行安全测试",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ITDZNVDc4MFJKWi13NFV5N2k1dVBtRFhkMEVITlR4dkROT1FJQ1h2S1lScEthRGgxQm5GdkRqeGxxNVk1bzEySjJfbklkaGhnX2ZwZVZEYWw1RHNMVW90ekZoWlQ5M1NVN3JR?oc=5",
+   "source": "联合早报",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-08T17:52:25-07:00",
+   "keys": [
+    "c79d2698ad9d7353",
+    "fd95ec0a1153f7e9"
+   ]
+  },
+  {
+   "id": "2026-12-08-2809102a9ad0cfb0",
+   "date": "2026-12-08",
+   "title": "青藤无相AI入选《2026年上海市网络安全产业创新攻关成果目录》",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5pLXhhNU9ia0ZzYXlkbGpNb3Bzdlc4REQ4WUx2NElZcUJUaW1DRFNqY3NfZnpRZEFKa05zRmtCNE5CSDQ0OTJHMGZfdmpTS3NqbDVyZWFUbTI?oc=5",
+   "source": "Jiemian.com",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "中国"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-08T17:52:25-07:00",
+   "keys": [
+    "2809102a9ad0cfb0",
+    "a25d5575040a3be9"
+   ]
+  },
+  {
+   "id": "2026-12-08-957e76696ed1becd",
+   "date": "2026-12-08",
+   "title": "保密、猜测与相互矛盾：AI密码学恐慌暴露“狼来了”风险",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1nb0x0VjFFZVpsZ2lEelA5UThtaXBmX0dmQlRMTVl2LUswdjhqSWlJaHRlU0tRXzVMb0pjWGlTSVllNFRMN2VLamd4cnZxWlNaZHR5YUtEZmJtLW9TRV9xWQ?oc=5",
+   "source": "ThePaper.cn",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-08T17:52:25-07:00",
+   "keys": [
+    "957e76696ed1becd",
+    "c3687c558587d47b"
+   ]
+  },
+  {
+   "id": "2026-12-08-aa2325dde6916d45",
+   "date": "2026-12-08",
+   "title": "美司法部起诉三人走私英伟达AI晶片到中国",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9UMTZSYTBsUUU0a3pSX0p6R0hYYS1rejZ4UnVlX2hkQ1EwMFpQOVRjYlBmYWRCZFZPTmxJSkhLdEtSbWtQdHE1bUlHVTdxTHNYZ0lRQVd0TkhROXkyakc3ZVB6bEdTTGc?oc=5",
+   "source": "联合早报",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "中国"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-08T17:52:25-07:00",
+   "keys": [
+    "2fa09208b49cb116",
+    "aa2325dde6916d45"
+   ]
+  },
+  {
+   "id": "2026-12-08-3d701915c669fd9a",
+   "date": "2026-12-08",
+   "title": "微软提出五点 AI 安全监管方案",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBIQWhIQ0FqUlZ0TUhkMHJNRHd4al9pRl9PT2xaR3ltWTdKYklRMWVZSlRkYXA3SmdKY3NUYmFLRXBRNkxYVFQwZHFrb0VMMnVOLURTVllWVW4?oc=5",
+   "source": "36Kr",
+   "tier": "b",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-08T17:52:25-07:00",
+   "keys": [
+    "3d701915c669fd9a",
+    "66549e3063176a87"
+   ]
+  },
+  {
+   "id": "2026-12-08-467a172ec33c7929",
+   "date": "2026-12-08",
+   "title": "Under the EU AI Act, AI Companies Still Decide What 'Fair' Means",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdlZGYUU4a0Y2aUJKUGN6SVdsU2xjZzlNcERIYm94Z29nS0NMcUZZdU5FdVVnM09KUWluNW52SVVDakh6T3I5bFhKOWE3N3NmeW5DYmxCbnV3Yzdfc1JtalV1U2hiSGsxZHhLUG9OWVcwanc2b3Z4empHR0N4YXQ1RW9BQTEzMWdmUmptQmNZS1VBWEl3b3c?oc=5",
+   "source": "Tech Policy Press",
+   "tier": "b",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "欧洲"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-08T17:52:25-07:00",
+   "keys": [
+    "2068822b6bea970a",
+    "467a172ec33c7929"
+   ]
+  },
+  {
+   "id": "2026-12-08-c79037db9085d17a",
+   "date": "2026-12-08",
+   "title": "California state lawmakers introduce 2027 AI safety bills",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTVlZQ2RYVTFLdFNYQkpJejJXcWxVSV9YR3pFLWlaNk96S05vallrXzNoMlBrSmZLOWFLUHVCcnV0WkVaTWk5amZsa19IVEdpNnVtTHphV1ZNS0NMLWY2Wk1QdTBYaHBuVmRRZ2I2NjA4bzJ5N2pscUxKNUJXLXV3OVc2RzRqekJK?oc=5",
+   "source": "IAPP",
+   "tier": "b",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "美国"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-08T17:52:25-07:00",
+   "keys": [
+    "18081801ad2dd0de",
+    "c79037db9085d17a"
+   ]
+  },
+  {
+   "id": "2026-12-08-4987b95da5a3958a",
+   "date": "2026-12-08",
+   "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
+   "summary": "Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: \"Humanity has lost control, collectively, over the AI we have created.",
+   "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+   "source": "The Verge",
+   "tier": "b",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "美国"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-08T17:52:25-07:00",
+   "keys": [
+    "4987b95da5a3958a",
+    "d5a13b1dca503f14"
+   ]
+  },
+  {
+   "id": "2026-12-08-cb650f4cf99852b3",
+   "date": "2026-12-08",
+   "title": "An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing",
+   "summary": "Denis Shilov thinks frontier labs are engaging in “safety theater” rather than proper security testing. So he built an alternative.",
+   "url": "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/",
+   "source": "Wired",
+   "tier": "b",
+   "also": [],
+   "coverage": 1,
+   "category": "安全研究",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-08T17:52:25-07:00",
+   "keys": [
+    "9f8de161428e61ae",
+    "cb650f4cf99852b3"
+   ]
+  },
+  {
+   "id": "2026-12-08-ae5adb4a54bae055",
+   "date": "2026-12-08",
+   "title": "OpenAI, Anthropic Found Weaknesses in Common Encryption Standard, Reports Say",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMDJ2dk9xT2hiZmx0NTBlODVuMEYtVWFxZXdlOTA0a0k5Sjk3d2ZQRUFnaEJOSU9aYkREcjJWZHlKS183SU9ydk9UYlFLYkZibUdzZzhkemREaER1eDJHWTNuOXJxejhJLW15YVktTGVaMnBOYmJRRWFZaF9pSDJMODJGekNCQnNGTGFIclVkc3JVRWVZS0ZReTMtemgtWS05SUQ2VkNMcjJ1S3J6dGwyQWc5VQ?oc=5",
+   "source": "The Information",
+   "tier": "b",
+   "also": [],
+   "coverage": 1,
+   "category": "政策与标准",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-08T17:52:25-07:00",
+   "keys": [
+    "88d575d5249c504c",
+    "ae5adb4a54bae055"
+   ]
+  },
+  {
+   "id": "2026-12-08-830dc99ee0271b27",
+   "date": "2026-12-08",
+   "title": "AISN #87: AI Discoveries Prompt Urgent Call to Strengthen Encryption",
+   "summary": "Also, a new framework to enable accountability for AI agents’ online actions.",
+   "url": "https://newsletter.safe.ai/p/aisn-87-ai-discoveries-prompt-urgent",
+   "source": "AI Safety Newsletter (CAIS)",
+   "tier": "b",
+   "also": [],
+   "coverage": 1,
+   "category": "政策与标准",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-08T17:52:25-07:00",
+   "keys": [
+    "830dc99ee0271b27",
+    "974bf498a0c8387a"
+   ]
+  },
+  {
+   "id": "2026-12-08-3ed705e47125952f",
+   "date": "2026-12-08",
+   "title": "北京：我们支持建立保障人工智能安全的全球治理框架- 中国",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQjhzd2h3T1JkOFYwU19zbnhuN3NZTmdVcWR4MWctcEZLX0FJZnd3ZWY3UHdzaUVaOW1PdkM4dzgwVjFFUU9YdDdZazZ4TW1xQ19temNNUW1EYlhHdkZUWlc2dElQRTdCRWpIUzhSU0dFSUNVWDRoMjRrVUN2V09yOFdqZWczMXMzelF5ZzN4NW52RU9OZGM4?oc=5",
+   "source": "ANSA",
+   "tier": "",
+   "also": [
+    {
+     "source": "马来西亚东方日报",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1GX1N4M1UtLThZX1Y1eEI5ajdJX2hlWGZ1OF9sSERiVmh0Y3lIMlhVdTZLOC1VajNCT1pGNENITnp2MDFoMXhZOTdCVGg4MEhyVnVoNWRneGI0eHFxdzRzTUtVcHY4TlR0Z2VXV3BtQ1BjLW1aSGFFRw?oc=5"
+    }
+   ],
+   "coverage": 2,
+   "category": "国际治理",
+   "regions": [
+    "中国",
+    "全球/多边"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-08T17:52:25-07:00",
+   "keys": [
+    "067a8261c9206e83",
+    "3ed705e47125952f",
+    "6cd754555bb18893",
+    "a34a7088f389daa2"
+   ]
+  },
+  {
+   "id": "2026-12-08-fddcf69052e65ae2",
+   "date": "2026-12-08",
+   "title": "微软呼吁为人工智能安全立法提出五项措施力图防止技术失控- Microsoft 微软",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1COXY0QXVQLVZ4VzJBTE96WkdzX0ZjYkNjckFyLVA2ZmgzdWFoVkdqTk55cHNWMW1sanE1dGNNUWNUeGxZM0ZNN3JOVkJZaTJ0aThwSGZ1YkM1a1R3U0tlVg?oc=5",
+   "source": "cnBeta.COM",
+   "tier": "",
+   "also": [],
+   "coverage": 1,
+   "category": "安全事件",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-08T17:52:25-07:00",
+   "keys": [
+    "3d6cddbe919ce645",
+    "fddcf69052e65ae2"
+   ]
+  },
+  {
+   "id": "2026-12-08-282e5c493c6f3c2c",
+   "date": "2026-12-08",
+   "title": "Microsoft urges Congress to pass bipartisan AI safety legislation",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNVGtsd0YtUFpzNHlpRDRSRUNqRVBUdkgyVEs5WGFjZFZhS3VUY3V0SGczV05QOWRRSGo3WW1fRmxOTVBPUGtueFdpQS1LVjJfWjBENnFGdFZ0Tml5QVZCcVBmSW9wTml0dmo2U3ZWYkx4ZHpURzhQTWprRnQzYUI5UV9icVRockxtMldIRkYtM2V1bGQtNERvdEw4NzNhWUdnSW1KdWFsdWNFN19McFFWa2MxQkFZaVdCbDdJX0hiNVFyYnJxbzN3Nld3N0kxbll6XzJ6NWZpRDdlVk1y?oc=5",
+   "source": "cbs19.tv",
+   "tier": "",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "美国"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-08T17:52:25-07:00",
+   "keys": [
+    "08fc533fdd31fc00",
+    "282e5c493c6f3c2c"
+   ]
+  },
+  {
+   "id": "2026-12-08-a01716c97f0e9e97",
+   "date": "2026-12-08",
+   "title": "Becker introduces bill for California AI safety oversight",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPMXphdXhiSHdFZHpERkc5SjdYb0tFR2EtaHpuaC1KZkRIMm5qSXhzRzBBNzFIOGFUbEVZWGxadEdROGRFcE04WGFOVEZwamR1cnpaMEQySEU2aHJqT0dFaVg1czZ0cHFQeGtMR0Q4RVlhak9qQW4tbElQQnlwUmtQamh4ZnYzbnl2NjM1YjhPWUJEY29qSmhVUG1wUktsWnNra0JrMk1iSkcyZzdsR2MwQUM5Z1ZFWkhpSnZvckRfWkRuNi12a3ZJTUxKaDE3d1J4bERMdVphLS1wV1RrX2NTM09FOA?oc=5",
+   "source": "San Mateo Daily Journal",
+   "tier": "",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "美国"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-08T17:52:25-07:00",
+   "keys": [
+    "a01716c97f0e9e97",
+    "a03d93ca1ad67570"
+   ]
+  },
+  {
+   "id": "2026-12-07-8069fd7b85aa6aa2",
+   "date": "2026-12-07",
+   "title": "安全保密提醒：这些事，AI大模型不能做！",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9iand5dlZqWjhfZFNDaUpXdmpCa3dHVzlDeVVsTXJDWWRjTFZxbXB3VjJlSXFPaTVMQWZRUW5DT2RMb1JkaDB4OTJWbF9GTzk1cGtvNmI5YVphNlJIR0xLMmVWUkpKYXAxQS00ZXNwWkZBRllBUHI0MHNxTVZpT28?oc=5",
+   "source": "北京市人民政府门户网站",
+   "tier": "official",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 2,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-08T17:52:25-07:00",
+   "keys": [
+    "8069fd7b85aa6aa2",
+    "c0519b0e684d2d57"
+   ]
+  },
   {
    "id": "2026-12-07-e507cdfd1d3eb84c",
    "date": "2026-12-07",
@@ -45,6 +807,75 @@
    "keys": [
     "42d3b58a3c272367",
     "77299111ae57d0df"
+   ]
+  },
+  {
+   "id": "2026-12-07-b019a1f99a1fc4a8",
+   "date": "2026-12-07",
+   "title": "[天下财经]关注网络安全 AI威胁加密安全 美国各大企业紧急评估网络安全短板",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9wMmwxS1dXb240MUg2dWtaYS1IWGpyZlYxR1NHd0xJR0JYMjVHNXFjYTF3eXRYUkdoMXFDTjFuVnlPX012QjhUZTZWM3ZuVFg3RXJLREl6VlQ1cHp1NDBLYVdnSndyT3dZMlpKdHJJRnpTV1ZadGc?oc=5",
+   "source": "CCTV节目官网",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "美国"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-08T17:52:25-07:00",
+   "keys": [
+    "b019a1f99a1fc4a8",
+    "f23bf135baa1c526"
+   ]
+  },
+  {
+   "id": "2026-12-07-b02e7c52f8fcac7f",
+   "date": "2026-12-07",
+   "title": "UK Pensions Ministry Restores More Systems After AI Cyber Attack",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZ0hHM2swSzB6UVUxLTZKeXhQa241MnBwd2pwQmNFUmw0cmRZRzNpNUdhdkRPbGR3Z1NlNGlmcEJjMDlMVlE5TEFyc2o1Y29hMTkwQlBlR3RpdXZtX2pFZ1VpeU5JdkoxblFKT0FTUTFHbW5HTy1MR01ZenM1WHp1QXpSSjhnN0JWUkdFOHNLNDFnRUR0RDdIY3d6bktBSVRrRG1OX0NTNVBiMHcwckZfNDZaS3cyUQ?oc=5",
+   "source": "Bloomberg.com",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "安全事件",
+   "regions": [
+    "欧洲"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-08T17:52:25-07:00",
+   "keys": [
+    "9257ea55775d819c",
+    "b02e7c52f8fcac7f"
+   ]
+  },
+  {
+   "id": "2026-12-07-39586a60fb3b17f3",
+   "date": "2026-12-07",
+   "title": "Building One Risk and Compliance Framework for GDPR, AI Act and NIS2",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNGRzYTBOS0pndTJvVmE4ZVJzQWRNcy1wNEQzaUphYmNBSktRZlpBUEJJYjhrM2VfRFJQaDVsbU11RGVpdENMVFJwdUg0WDJtSGY5ZXc1d3NqaHNfWDlQaXByaXFuaVRVMmJUcjJuQjE4VVh4Wm5FZFdZU1p6Ty1rVzdrd3JFVU5nNlBTcWkxMmpIOW5oa2dxTGF5eGlPd3hKVW5TVFVKLWc1N1p4dkpJYVg3REQwUDlCbGJvZGZGTU9FSjg?oc=5",
+   "source": "IAPP",
+   "tier": "b",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-08T17:52:25-07:00",
+   "keys": [
+    "0974cd790854c127",
+    "39586a60fb3b17f3"
    ]
   },
   {
