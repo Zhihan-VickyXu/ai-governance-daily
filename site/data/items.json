@@ -1,6 +1,656 @@
 {
- "updated": "2026-12-08T20:57:57-07:00",
+ "updated": "2026-12-09T22:08:23-07:00",
  "items": [
+  {
+   "id": "2026-12-09-807cdb62d974dfac",
+   "date": "2026-12-09",
+   "title": "NIST Drafts Updated Super Intelligence Risk Management Framework, Seeks Public Comment",
+   "summary": "NIST has released a draft of its SI Risk Management Framework 2.0, the successor to the AI Risk Management Framework 1.0.",
+   "url": "https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks",
+   "source": "美国 NIST",
+   "tier": "official",
+   "also": [],
+   "coverage": 1,
+   "category": "政策与标准",
+   "regions": [
+    "其他"
+   ],
+   "importance": 2,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-09T22:08:20-07:00",
+   "keys": [
+    "807cdb62d974dfac",
+    "aab5e44be3eb2a07"
+   ]
+  },
+  {
+   "id": "2026-12-09-fb373822ee5a6108",
+   "date": "2026-12-09",
+   "title": "IGF 2026 – Policy Network on AI Session",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9faFVLSjRiYi1JcGtUb0swVXh5SGJsc0xJN3ZjV1U2VFB2dWlGdlJzVW9FUDJ5SXUyakI0U2pmR1ZyMmhqRzdWR3BrQTJBX2VTaXE1aGNMYw?oc=5",
+   "source": "UN Web TV",
+   "tier": "official",
+   "also": [],
+   "coverage": 1,
+   "category": "政策与标准",
+   "regions": [
+    "其他"
+   ],
+   "importance": 2,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-09T22:08:20-07:00",
+   "keys": [
+    "9ba0b55d6e8ba89a",
+    "fb373822ee5a6108"
+   ]
+  },
+  {
+   "id": "2026-12-09-b0c4bd1fab8c6672",
+   "date": "2026-12-09",
+   "title": "美国会拟通过三项出口管制法案 收紧中国获取先进AI算力渠道",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE52WXpCZC1TcFA4a3NtaDJrdlhKWFdWbzZSeXdBX2pYaXpKb3JDQm0xWmxTZkZrVU15RXBRV09BNV9SWkZGbGtIS1BsX0lLUnNYZnpPU1NkbDVhZVhMaGpEeC1LVHhHVVU?oc=5",
+   "source": "联合早报",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "中国",
+    "美国"
+   ],
+   "importance": 2,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-09T22:08:20-07:00",
+   "keys": [
+    "5c3f6cb84c38b6b3",
+    "b0c4bd1fab8c6672"
+   ]
+  },
+  {
+   "id": "2026-12-09-d552ec8ce337e223",
+   "date": "2026-12-09",
+   "title": "微软总裁称AI正在失控！呼吁加强前沿AI安全监管",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQemI1dkx6Z1dDTHpnMTNTZXF4Nm9pLUgzaGZtYnBwZmJnOVlnUnZJQUUwcFR1TzB5aDM3OFpZRTFKejU0TWtEcldpT3BtU2ZVN0tlcy00VjZmQllTR3E2cVg1TUwxaE92RDFHcGNOWEdLeDdrTzQzelkzOGVmVmpHdDlnZTYxbkh1S0xqblNZcw?oc=5",
+   "source": "21财经",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "安全事件",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-09T22:08:20-07:00",
+   "keys": [
+    "7fd0aab0a3d2fb0a",
+    "bdcfc52470d268c7",
+    "c3183d1b6949b136",
+    "d552ec8ce337e223"
+   ]
+  },
+  {
+   "id": "2026-12-09-e9dc58f030103824",
+   "date": "2026-12-09",
+   "title": "Congress includes AI export controls in defense bill",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWXgtUm1ndFo0X19YUW5lbG9YNzNkNkliMmd6a29ZTVZ3LVNFOFNSblU3N09Db0p6WENtcUtCV3N3clNLNGx1ZmxLdUZKMTc3YkYtYi1MYjBoRmRqS3lUWWpjRnc1X3JoUTk4MUp6M2dVSjgxa3VSWnBwd0w2WFg5aUI1ZnFWc2JleXVPMldFYWtHcEJua0xyVENwTQ?oc=5",
+   "source": "Semafor",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "美国"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-09T22:08:20-07:00",
+   "keys": [
+    "e9dc58f030103824",
+    "f8e1ff8863de8493"
+   ]
+  },
+  {
+   "id": "2026-12-09-9e4f26d383f681ca",
+   "date": "2026-12-09",
+   "title": "UN human rights chief urges AI regulation amid growing risk concerns",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMWIxbzlmeDlkbDNOWm5sQm5PV3RfQkdlZVFJME5qSFM4RG1wOTNTcFpDTFJUSG81eVd1TjlMZ3ptckNCVVNBNjBnOHk5SU1MdFFEYnZtMmYya25mZHpNYjA3MWo4a3ZKNUY3ZUdINGVaRVVuWE9WSndSM1hzaUVqTHRZcWhUT25DTnJ2d1ZwSXpHZHMxUG5MRmpoYWxJWENRYlhIMVNpWG9JUHdyZUlpUVk0a3ZTNW5nWUx5dXRB?oc=5",
+   "source": "Reuters",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "国际治理",
+   "regions": [
+    "全球/多边"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-09T22:08:20-07:00",
+   "keys": [
+    "9e4f26d383f681ca",
+    "ff83030efbb16316"
+   ]
+  },
+  {
+   "id": "2026-12-09-08fd955bfc1bc25d",
+   "date": "2026-12-09",
+   "title": "Hawley introduces bill proposing nationwide AI data center moratorium",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOOUlhcnFqV0FWbXFVb3U0bkxNMUpnUXU2MjltS0lKakRJNkRPalpyREU5Y1FTTTBIYzRDNDd0ZnpXOTB1dU43MC1acmNkRGRvQnl4OGhyZml4N3B0WG1IcEtNTVFaWHdNY1pGNDdUb1RLYnliajJqX0J4N0hYYWxmc2pGSG12VGVHYjVFMG5ZTdIBlAFBVV95cUxOVWlnRERXUU5md2JOSWV3WHVnZFhsRl9wUEd5YzIwZ2lsRzRmdUI2MFdzMGdreFpYUnhMU1lZVXdsMC1VeXpwQlFHOU42UjNHdWtoVTBnME82U0ZJMnpsakhmenZQalR6UlBTbmFJT1FOeHNHV283Si05X3pjTVFGZEdkbjM1elJfcEYxbmhDQVVkdXpQ?oc=5",
+   "source": "The Hill",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-09T22:08:20-07:00",
+   "keys": [
+    "08fd955bfc1bc25d",
+    "f98b3c6be22cbc7f"
+   ]
+  },
+  {
+   "id": "2026-12-09-477876cddcb0445c",
+   "date": "2026-12-09",
+   "title": "前沿AI风险引华盛顿与硅谷同步聚焦，美国AI监管有何新动向",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9Camt3dU93UUNaVUpFZTdrZXdyM1dXVG9qQmF2cVZHVUFEakZqeVRDYXZBQ2h1bEJsRnc0bFl6dV9BWkZUNm9ubHlPVWNEVjJp?oc=5",
+   "source": "第一财经",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "美国"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-09T22:08:20-07:00",
+   "keys": [
+    "477876cddcb0445c",
+    "852ded9d7c992358"
+   ]
+  },
+  {
+   "id": "2026-12-09-0e4462391bd1fcd8",
+   "date": "2026-12-09",
+   "title": "Warren to Blast Big Tech ‘Gods’ In Fresh Push to Regulate AI",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQnJtMmxXVl82SktGSzZ1ZklJa2tDcS12aXBwQXJPQUxkR3lfQmk5VUlRWWhLdTI0TlV4SEJpNEM5RXlrU0FUQUxpM1hQZWE5QUdQOExVWjRWOEM4WVJsbDZvSVZXMEtfbldWOURzRWduWWNsRk9IVTFlT3hmYTlWd1c1dGZhaW1YdXpEbmk5R3U1QzFHcFd6QVhVMEtESVVZa0VHNHNGcEJNa2NtRkE?oc=5",
+   "source": "Bloomberg.com",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-09T22:08:20-07:00",
+   "keys": [
+    "06378ddd60ec6ca8",
+    "0e4462391bd1fcd8"
+   ]
+  },
+  {
+   "id": "2026-12-09-9da6b9662ded9ac2",
+   "date": "2026-12-09",
+   "title": "UN rights chief renews call for tighter AI regulation",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNHpWdW5oU2ZUNDdQRnBzM0ZQdWt1bE9FZVZJakg4dDQzVEYxcUstT3JRXzBIUUt6VFczUVlXQzMzcF96TnVsM19URWZJQThoMkpJYzVHYTJGS1dRNmVSVmFKQkFIUy1jR3lVSWM4bjhURm0zYnpqTXlHWU5kal9FQXhMclR0bVRXNEVUS1hJckREczdZY2dKVFlvc2EyZWpXZnJqaUM0VdIBrAFBVV95cUxPSk9OTFkyZE5menRYN0REQnRwNm1nbmYtVEhpMDhhcnI0R3BuQTR4LVV4bENXSEVfTDl4RjJwMlRKbGpENU5NN3duTVRCMkRMOTdqNjM1WVQ5blNqc0EzY3Rvdm9HZGlQdEZZejhOVjd0VmxxNm56Y0YyVXY3eVJxY3RFMXVBbVlBc0JJYnUySEdDTWQ4UXBkbng2SjBGR0pac0k3SUd5RjJwWnR6?oc=5",
+   "source": "Al Jazeera",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "国际治理",
+   "regions": [
+    "全球/多边"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-09T22:08:20-07:00",
+   "keys": [
+    "91ec0be032e10dfe",
+    "9da6b9662ded9ac2"
+   ]
+  },
+  {
+   "id": "2026-12-09-07db8cd0fe600913",
+   "date": "2026-12-09",
+   "title": "Axios Live: Sen. Elissa Slotkin pushes for immediate congressional action on AI safety",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQS1NkZlhxdmZwVk1nV3g4bWJMRldSUjdIUjJaRDY3X0d5Ulg3Q1otSXYwZzVGbjlaOWJIMl9TQkgwTWZ5STJTVmdVemcyemtQSnk3NkVsT205c0UtbDJZWTFVUUREZlpxUHlmTWU1SXBEU2J5MG1KT1ZGVFFEVTF0NElicUk1R191ZTB2bl9RdkpoY2RLS2VZMHRzaVVDSnZ0dXZQd1R0S21Fb2VRdzQ4ejNfdzZhQV9m?oc=5",
+   "source": "Axios",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "美国"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-09T22:08:20-07:00",
+   "keys": [
+    "07db8cd0fe600913",
+    "58fd98959934d2cb"
+   ]
+  },
+  {
+   "id": "2026-12-09-174d0eed8225a437",
+   "date": "2026-12-09",
+   "title": "ChatGPT told Tumbler Ridge mass shooter 'I'm not turning you in', alleges lawsuit",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9IMXotYWpXYWd6OENXRnFVRVMzc245UlVQQUJxTG1MbHplbUhIWDFUbjNPT3c3OWpaSE9RX3dUbzFCdnh1WUV2Wi1PYkJhSEs3UXdLdTVqSHdobVE?oc=5",
+   "source": "BBC",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-09T22:08:20-07:00",
+   "keys": [
+    "174d0eed8225a437",
+    "8aae620fd0baaefd"
+   ]
+  },
+  {
+   "id": "2026-12-09-18580b2df82293dd",
+   "date": "2026-12-09",
+   "title": "Elizabeth Warren suggests jail time for AI executives who ‘put people at risk’",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTUhodXNtZlVPS0hhRDJYcHJzZXlTZ0w3WVllYUhRLWMzLUwwbzNDa1pDZUVuUXdnanJyX2QtMEQ5MTlLcVFKUWxSUHpqNV9RWk92eU5oM0ZJMWk5TjZqNGFsQ3phUlF1azlVbXQxaFJyckNnQ2NBZFo3dVBLeGgtdTdOSUhZNS0xQVZoM0wyZUJxUQ?oc=5",
+   "source": "The Guardian",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-09T22:08:20-07:00",
+   "keys": [
+    "18580b2df82293dd",
+    "9fd9a28d2d1e8f75"
+   ]
+  },
+  {
+   "id": "2026-12-09-ee74c0e3374b3455",
+   "date": "2026-12-09",
+   "title": "外交部回应“CIA协助美领先AI企业保持对华优势”：混淆安全与竞争边界，对此严重关切",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1FblFLMzJBSlBQTDBiS2hBSUJrT1BkSEhjcmp4MV9vUXBaakNndkU0T0RPbk1NRmNCOGE0eUVmb2ZyV19GUHh0NXB6cFgwRHdFbHJLcUVaMnVsMW1zdTN0NA?oc=5",
+   "source": "ThePaper.cn",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-09T22:08:20-07:00",
+   "keys": [
+    "8e00c91a4ea07801",
+    "ee74c0e3374b3455"
+   ]
+  },
+  {
+   "id": "2026-12-09-2be8d84565c20476",
+   "date": "2026-12-09",
+   "title": "科技巨头罕见联手、央行紧急开会：AI引爆的密码安全风波｜907编辑部",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5yYTFkQVFodkJ0dkZmT1NhLUZTVlY2d0h3SUdCbElYUjI3SGgtMi1oMUtHQUIxRnNJdlFXRUNnRkxSaHJucEZiVTVrOTNRa2l3R1U4WWoxWWwxLWxrOUdJQQ?oc=5",
+   "source": "ThePaper.cn",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-09T22:08:20-07:00",
+   "keys": [
+    "2be8d84565c20476",
+    "55237ead9c742bef"
+   ]
+  },
+  {
+   "id": "2026-12-09-728d881be82e6f2b",
+   "date": "2026-12-09",
+   "title": "[共同关注]中国外交部回应美情报部门为多家美国人工智能企业提供协助混淆安全与竞争边界扰乱全球经贸秩序",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBFLWl0bXdyZE9BY19FZkNlYzlJc3I1bWI0czlpSHhJdzd4cnVFZldrc3VNUHRqZzlUTXI2bDF1ZnFrOVRoWWRnZUlSaW5pSWI2VnEtNG5ibUJyTGkxeVg2UmhIRDFBTUZzYnNydzNUQ0tiX1RsZnc?oc=5",
+   "source": "CCTV节目官网",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "中国",
+    "美国"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-09T22:08:20-07:00",
+   "keys": [
+    "1a7daee58280d70f",
+    "728d881be82e6f2b"
+   ]
+  },
+  {
+   "id": "2026-12-09-0a032d032dec5c04",
+   "date": "2026-12-09",
+   "title": "Warsh says Fed 'alert' to risks of AI-linked attacks on financial system",
+   "summary": "Federal Reserve Chair Kevin Warsh said Wednesday the central bank is “alert” to the risk of artificial intelligence attacks on the financial system.",
+   "url": "https://thehill.com/policy/technology/6270233-warsh-alerts-financial-system-risks/",
+   "source": "The Hill",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "安全事件",
+   "regions": [
+    "美国"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-09T22:08:20-07:00",
+   "keys": [
+    "0a032d032dec5c04",
+    "c7f6aad71873303b"
+   ]
+  },
+  {
+   "id": "2026-12-09-1e46c5039e59e793",
+   "date": "2026-12-09",
+   "title": "Nvidia Outlines New Risks to Its Business in Filing",
+   "summary": "The A.I. chip maker, which has been under scrutiny over U.S. national security and chip smuggling to China, said “additional matters may come to light” as it reviews its business.",
+   "url": "https://www.nytimes.com/2026/12/09/technology/nvidia-risks-business-filing.html",
+   "source": "New York Times",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "中国",
+    "美国"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-09T22:08:20-07:00",
+   "keys": [
+    "1418836a504d8056",
+    "1e46c5039e59e793"
+   ]
+  },
+  {
+   "id": "2026-12-09-e87825e8f14ff09a",
+   "date": "2026-12-09",
+   "title": "The Hackers Proving That AI-Safety Guardrails Are a Joke",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWlFVVmo0UmdtamRqWTJpTy1GbnBObUc2VFpXcGdwN3pTVTV2d1FOVHVNWmh5VzY2Zjl5bkdQTU5nV3hraFNST3laUEctSEZMSVZydzlVUXhmVTl5N29RcnpzN1VSMW8wb0xuRzB5MjFxOWN1S3RWN0ZxWXMzTFlUZXhvQkQ?oc=5",
+   "source": "The Atlantic",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "安全事件",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-09T22:08:20-07:00",
+   "keys": [
+    "9b8321217883aba7",
+    "e87825e8f14ff09a"
+   ]
+  },
+  {
+   "id": "2026-12-09-78f3f1a44e06a831",
+   "date": "2026-12-09",
+   "title": "CEOs headed to the White House for meeting on AI safety this afternoon",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMEx4all0RVJpczdXdjJnSjBWX3pwMW5CR3o3emFwVHBiOWZoQWU5b3FPSWhKNjFtdGN4cnhGN2NVWGlKMjI0VUstbFNMTmNGNHRIdUV4eENCNl93T3hSQU1nY1Nnckx1R0FueHRJSVhDT2pYZ2NhZF9uc3VDa2VBeHdPZ3VldjdnYXFpMmxkNHlGWjlrSFVCQzdmMGJ3THo2NkhsTGRUSXJ3ZzBMMDJMX09qYw?oc=5",
+   "source": "CNBC",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "美国"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-09T22:08:20-07:00",
+   "keys": [
+    "78f3f1a44e06a831",
+    "8864332ebeaa2ee1"
+   ]
+  },
+  {
+   "id": "2026-12-09-e127b7b801252a56",
+   "date": "2026-12-09",
+   "title": "Breakingviews - COMMENTARY: AI safety net might carry atomic-sized price tag",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPU1ZJVHNPVzk1SzdZM0YyRFpZQS1ZZXlkWmUxV1BSeXh4STFLdHMtcklFTE8zdnZZVVlXQ1FtT1NqN29hOG4tUGVzeWRVc0ptc2ZCSHhmSC1iQmM2bEo4RHRIaHZjbXVjSEN0SDloOTBkVnQ0RjhqNTZoRUpqanNZXy00akhaNlVuSUpRWVlUbEVxb1RwTFpsUkRQSW9fclItNXl5MXYya0gtWEZiSHc?oc=5",
+   "source": "Reuters",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-09T22:08:20-07:00",
+   "keys": [
+    "a1e4ab2cdffccece",
+    "e127b7b801252a56"
+   ]
+  },
+  {
+   "id": "2026-12-09-8ad59cd225d3cbb6",
+   "date": "2026-12-09",
+   "title": "The long arm of EU digital law: NIS2, the Cyber Resilience Act and the AI Act beyond Europe",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVnB6ZnRYUUhRbGFoVXZYWjFQaTZDU3dEQ29ST1dmVmNFZ1BJTkc3RGNRdktWM0dPVDdlZk9wQnZhVG41c2dqa3lZeHdDMDEweWpGU3kwQ1JoQ3c5UUUtdU9vMlJNeWVvLS1pM2NrWEZPVHc5amlSVlY1T0E4emRORWh6anEySVpXUGRxNE1GSXR6VlBQcmw5aVdnOW50XzBrRC04c1FzYnlhN3h5c092SVFVOW5IVExEOGRBQVpIOGR2UQ?oc=5",
+   "source": "IAPP",
+   "tier": "b",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "欧洲"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-09T22:08:20-07:00",
+   "keys": [
+    "3cea3eac4ba0e7a0",
+    "8ad59cd225d3cbb6"
+   ]
+  },
+  {
+   "id": "2026-12-09-e70be56558a13359",
+   "date": "2026-12-09",
+   "title": "UK and Global Data Protection and AI Regulatory Developments",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbUZRUkxncEcxVXVicFFtMEIxUGNkaUQzcmNURjMtZjV2Y01HOGFqNEdMQjFHeksyMjVSTm1oVGp0dlNRUHU0LWV1VFNUSk5NZ05BbmpLVWdoUERWTjVOLVJYcm05NC1iQXN2RXV2WW1Nb0x2SGFhS1JGbGhLLWJQZnQySmhLaDRUVXYyazZLN1JtNjZtMWZnZXZ1UUZTVXBOZ1c2bGdvV2RkWU45VlZYUTF4SFJ1eGM1bkE?oc=5",
+   "source": "IAPP",
+   "tier": "b",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "欧洲",
+    "全球/多边"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-09T22:08:20-07:00",
+   "keys": [
+    "069e2d23f586f772",
+    "e70be56558a13359"
+   ]
+  },
+  {
+   "id": "2026-12-09-d5e04c049a9ca07b",
+   "date": "2026-12-09",
+   "title": "Strict liability and mandatory insurance for AI developers could improve AI safety",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOV1FPN2hCT3NYUFJZQTJsNVIyNE0xeTFGX3FjbGUxQWNEcE10QzJLcllkT08ySkh3aGRORmQzbzFoQU9sZXdpY2Z4U1ZST3RFWHh4MlhXTU80R3hzbGJBQVYtam5XQzhhLVFuWmQybVBrbThHUnZWSGgyVFhVVnhCSUVYZ2NMSFZ3ejRfLU1yNFd2WG4yM2x4QWN6NHhJaVdiNlhzUG8zQ0NBRFQya1ZWMlF5TWpSZXlmU3c?oc=5",
+   "source": "Brookings",
+   "tier": "b",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-09T22:08:20-07:00",
+   "keys": [
+    "351898a331e1bdad",
+    "d5e04c049a9ca07b"
+   ]
+  },
+  {
+   "id": "2026-12-09-612e8672ea61ae76",
+   "date": "2026-12-09",
+   "title": "Companies Can’t Afford to Wait for Congress to Get it Right on AI Regulation",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSTVkc1BsQWQwM29YVGJZQzFpZ0hpR1ZuWDZWcDRVang1LWlwOEdkbHIyc0lRNWpaRlUwa29TLXlnbG5HeWxrRWdRMTg2UXRhQVRkeWhaSFBhLVdBSE9lNG91ZTBoVDlmZEJvUTZ4SjV6dFBsamQ3RzBFcnNOMjZTcVROV2RMcFhiZndIcFJaTzlRQ1YxNVVMRnU3NXVZM09XVTF4TWR5OVk?oc=5",
+   "source": "Tech Policy Press",
+   "tier": "b",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "美国"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-09T22:08:20-07:00",
+   "keys": [
+    "4145c4de115e9cbe",
+    "612e8672ea61ae76"
+   ]
+  },
+  {
+   "id": "2026-12-09-3c9b4a4af9917c30",
+   "date": "2026-12-09",
+   "title": "Know Your Agent: Identity, Verification and Trust When AI Acts on Our Behalf",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQVRZRGV6Mll4Wm4zbnM4NVZHdmJSX2YyTEI5ZExfUHNRWlQyMnpUTTNDYXp2ckczdmlrUE1DQ0Ztd0sySF9CMkRGRUd6TjNnejdJYVJNUk1ZMmZfam5zci1JV085U0tJb1d6M0Rmc1FyblUwY0NId0pmUTBQNlV6SzZmNDBFWEM1SVFkR0tGaFdzSlRtRFFMS3pxR2dFeHU1RUVYYVVOTlZDYmt3UWw4N2N4N3pxblpBckNnelNRbFJzOUc2T3E0SzU5Uzc?oc=5",
+   "source": "IAPP",
+   "tier": "b",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-09T22:08:20-07:00",
+   "keys": [
+    "3c9b4a4af9917c30",
+    "b1981693df7fc9ff"
+   ]
+  },
+  {
+   "id": "2026-12-09-f4c104bba7f5bfef",
+   "date": "2026-12-09",
+   "title": "Rubber Stamp or Real Oversight? The Human-in-the-Loop Test for AI in HR",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNLWNjeGZYTFFsSk5yd2ZQTndyUXJ0RmJueGs3M1lsZzA3R3U4dG5NTkNCYmd1RFM5bGQ5bDlpY19DUkxFMmpFVzF1SHMwNkc1OFB1dTZmMUNnME1QNlZ0RW52TEZuWXZvZlJHTXcyUTlVUi1QM1N2djhTZ1UyanJ1bER6OS11NVZfTTJIN0h4SkViUDI4M28zWFNaQ29LemVlSXNlODBPM1djUW96UHVpVElKU3kwLUtoaWd5YWMzZEIyRmRnQi1Z?oc=5",
+   "source": "IAPP",
+   "tier": "b",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-09T22:08:20-07:00",
+   "keys": [
+    "1b559149c9647af2",
+    "f4c104bba7f5bfef"
+   ]
+  },
+  {
+   "id": "2026-12-09-e4844935791472e3",
+   "date": "2026-12-09",
+   "title": "AI Governance Without Borders: Solutions for a Fragmented World",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVTd1UE9FVG4tTWp4dEpMSVpncWpNZUhGeF9SMHVtckxVcGcyNFY2c091SVFrTEozQ2x1MkJNQURzSTlVeHVlX18wQm5yU3g3YTlXdGpyODlvQzh3NnRVM3ZuLTRJTEM4eG9yLVBZckVVRGwyQlIyaGZJM09CbGxDYnU4WXE1bHNMQ2R3UTJDN2l3Vml1Rm96RXMtTlVhN0JXRWZRd1h0QUpIdG5kMkJ4eTNOTTNUSEFJXzk5VQ?oc=5",
+   "source": "IAPP",
+   "tier": "b",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-09T22:08:20-07:00",
+   "keys": [
+    "e4844935791472e3",
+    "fd3818197b9cef51"
+   ]
+  },
   {
    "id": "2026-12-08-d36d54222ddcf205",
    "date": "2026-12-08",
@@ -130,6 +780,168 @@
    "keys": [
     "0e1b817961162965",
     "394a70f08bfe9abc"
+   ]
+  },
+  {
+   "id": "2026-12-08-bc34898a4b22d394",
+   "date": "2026-12-08",
+   "title": "[天下财经]微软总裁：AI安全风险加剧 建议美政府立法加强监管",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBoX1JkS1I3WlZZSkhQT0d3bDgydkt0NGhaWF9mbExjQU9EZFZVUmRpekZta3JYZFhaMG9VbjdtazlXTDgwcmxjcEljUjdSdzkySGRBZkJ2bElENjFZbUlzRDRnYkg0bDE2ODZZNlgtTFU1OHQ5RUE?oc=5",
+   "source": "CCTV节目官网",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-09T22:08:20-07:00",
+   "keys": [
+    "4e523ec42bf73754",
+    "bc34898a4b22d394"
+   ]
+  },
+  {
+   "id": "2026-12-08-8082fe0b539eceb8",
+   "date": "2026-12-08",
+   "title": "美国防法案拟加码限制中国获取AI晶片",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9xSnhZOU9ubnhDdngxcUYycU1qYU9XVjE1R2RlczNVRktuMFhDTEpkS1Foa0dycEU2VWtPcWo3aWJKRGlndDNwa0FLek9EeDUyamxoeHlOdEFucmNnc0ZkWjZrRWVaa2M?oc=5",
+   "source": "联合早报",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "中国",
+    "美国"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-09T22:08:20-07:00",
+   "keys": [
+    "189476623c3da354",
+    "8082fe0b539eceb8"
+   ]
+  },
+  {
+   "id": "2026-12-08-f7d33dfde032a2ed",
+   "date": "2026-12-08",
+   "title": "微软总裁布拉德·史密斯：人类正在集体失去对AI的掌控，呼吁像监管核能一样监管AI",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5vRFM5RHVCZzlJc3lsS3AwbHdKUWh3RVdidldCQnp5Vlo4emtJMWJDZ3NCVzViVGRkcjhOdFVzdF8zQnpWWWxXbjFQMGhhWTFyaWZrVURqUmRsb0wwTTdoaw?oc=5",
+   "source": "ThePaper.cn",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-09T22:08:20-07:00",
+   "keys": [
+    "01ea8e435ce1a0c5",
+    "f7d33dfde032a2ed"
+   ]
+  },
+  {
+   "id": "2026-12-08-8bde62b0ab82dae3",
+   "date": "2026-12-08",
+   "title": "Judge denies AI source code review in US patent lawsuits against Cisco, Fortinet",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZVVSakFGdHc5S2tFZEhnY3NyTXhGTi1nbExRSzcwZ2VDSXE4R3lJeUo4ZnVtWFpfblhZT2tkOGg3OVp6Y1NTcGVWcnoxSTVLRmRvbWE2WGF4UFVJdTQtMmpxc042VEZjWHJBRVR4cGtacC1fNVBLWU9yTTVLaXNHcWVJN3VCMDVwUHI5Z2I4QmRPWl9VRjdWRy1BUVpNTl96ZEtsM25icWlEeWFPaUNZdkpjV1JPUjdYRmJnX21RWDBUSDhLMzV2bQ?oc=5",
+   "source": "Reuters",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "美国"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-09T22:08:20-07:00",
+   "keys": [
+    "146c79e556a420c2",
+    "8bde62b0ab82dae3"
+   ]
+  },
+  {
+   "id": "2026-12-08-0a7aeb5b6b5a35c8",
+   "date": "2026-12-08",
+   "title": "“现在窃取以后解密” AI时代加密资料面临新风险",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1UZm5LYzBIblNGT3R3UDZ1a09mLVBkSXF1YUJmXzJPU3F3eGUzVy1lV0Y2UE1PTGxwQTZ4aW81Uzlaek9pTnFrUWNsTmwxb19aSkdvOG50TFctcEo5NEJKSl9fVXIzV3c?oc=5",
+   "source": "联合早报",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-09T22:08:20-07:00",
+   "keys": [
+    "0a7aeb5b6b5a35c8",
+    "59ea0587af7d1c7c"
+   ]
+  },
+  {
+   "id": "2026-12-08-9408992343fbdcd2",
+   "date": "2026-12-08",
+   "title": "【华尔街原声】渣打集团CEO：AI网络安全已演变为军备竞赛",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWEVNbl9TN2w1Rmw2bFYtYzVVMXlDVEtCUEM0bDhObFl5Q1k3YlIyTE90dDZHeFRseVZad3VScUZSd2hCSjJ1YTFMb1dxZ3NEN1psRXZOR05QSEt2b3lycjAtSDVXVEw5bTRtTTBGZHQ1Y1VlV0hPaDUxcTF0MGh3dmJfUEFLZjlkZUp6bEEtMUZQaUxLYnQ2Y2hhVThPdXU4RDA5WUFZekFMb1p1bkw0?oc=5",
+   "source": "财新数据",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-09T22:08:20-07:00",
+   "keys": [
+    "9408992343fbdcd2",
+    "e84f036d25963730"
+   ]
+  },
+  {
+   "id": "2026-12-08-dc98d8d1baedd533",
+   "date": "2026-12-08",
+   "title": "依托AI“智慧哨兵” 山区高速用科技保障高速雨雪天气通行安全",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBGNW5FRGNaaTZBM195d1FSYkwxbHJobW1DREJhdUJsRkYxTktqd3lUN190N210b2poMmtOSnducHpnMENKY1ZxeU45TzZRY1BjQ1BsSDlRTjhYWm9WODBwclBuVXdIM0lrdlNTZGFSQl9SOW9keVdQcw?oc=5",
+   "source": "央视网",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-09T22:08:20-07:00",
+   "keys": [
+    "c17429110466bf22",
+    "dc98d8d1baedd533"
    ]
   },
   {
@@ -818,8 +1630,13 @@
    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNVGtsd0YtUFpzNHlpRDRSRUNqRVBUdkgyVEs5WGFjZFZhS3VUY3V0SGczV05QOWRRSGo3WW1fRmxOTVBPUGtueFdpQS1LVjJfWjBENnFGdFZ0Tml5QVZCcVBmSW9wTml0dmo2U3ZWYkx4ZHpURzhQTWprRnQzYUI5UV9icVRockxtMldIRkYtM2V1bGQtNERvdEw4NzNhWUdnSW1KdWFsdWNFN19McFFWa2MxQkFZaVdCbDdJX0hiNVFyYnJxbzN3Nld3N0kxbll6XzJ6NWZpRDdlVk1y?oc=5",
    "source": "cbs19.tv",
    "tier": "",
-   "also": [],
-   "coverage": 1,
+   "also": [
+    {
+     "source": "Digital Watch Observatory",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBOVWZ6RldZd0pNTnpmYnAxeXdJTVBTWmR5blQzaEhtX0dtLVB6bzN5Uk9MY21hMzdtZldnVkdKc28zelZUdkU2YTB6Vy1KMEFNb3QyNGNLNk1mS0E2S2JNX2w2N05CYXB6M0J5VGJROEJwZHlBeTY0Yw?oc=5"
+    }
+   ],
+   "coverage": 2,
    "category": "立法与监管",
    "regions": [
     "美国"
@@ -830,7 +1647,9 @@
    "createdAt": "2026-12-08T17:52:25-07:00",
    "keys": [
     "08fc533fdd31fc00",
-    "282e5c493c6f3c2c"
+    "1bfa55837905ed5d",
+    "282e5c493c6f3c2c",
+    "d795b8786287cee3"
    ]
   },
   {
