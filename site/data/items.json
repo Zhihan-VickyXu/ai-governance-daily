@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-09T22:08:23-07:00",
+ "updated": "2026-12-10T00:56:51-07:00",
  "items": [
+  {
+   "id": "2026-12-10-2411cb83b47354d2",
+   "date": "2026-12-10",
+   "title": "美国会提出法案要求平台登记下载中国AI工具的人员，外交部回应",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8wWTJWWm5ybUZKQTFjanMtamNYSHR1bzd6TWcweUt0dVJmVlhsbHh1RUVIVVhXVnMxMXNMR1RFbkExbzlRclA0YjRtS0gtN2g5ZGk3NEZ4OVk?oc=5",
+   "source": "Jiemian.com",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "中国",
+    "美国"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-10T00:56:48-07:00",
+   "keys": [
+    "02e8684b1c78c75e",
+    "2411cb83b47354d2"
+   ]
+  },
   {
    "id": "2026-12-09-807cdb62d974dfac",
    "date": "2026-12-09",
@@ -69,6 +93,98 @@
    "keys": [
     "5c3f6cb84c38b6b3",
     "b0c4bd1fab8c6672"
+   ]
+  },
+  {
+   "id": "2026-12-09-1dd0c7399ae19ff7",
+   "date": "2026-12-09",
+   "title": "US Democratic lawmaker presses financial regulators to step up AI scrutiny",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZUI5M283cWlMY2I2aHNmU1ZldWhIM2NpTUFkSlNOZ3RyNGVDeUtORVlOLVJNeHJVQUxjUlBTaGhfeGRMX2V3dWI1NjRsMk4xU0xVSHQxRVgzSTNEVDFycVN6MFRDNzExNGhEMUIwQlhsbzR3dWVLVURROF8xdDFyZUcyek4wTDhJZnRCM2V1WXJFYUgwNy1CeWlXTGpQNVN6NFoxMHNCdHpYeVNEWkxjdXk0WQ?oc=5",
+   "source": "Reuters",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "美国"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-10T00:56:48-07:00",
+   "keys": [
+    "1dd0c7399ae19ff7",
+    "2277b5b2b15be468"
+   ]
+  },
+  {
+   "id": "2026-12-09-19f2e263308d63c6",
+   "date": "2026-12-09",
+   "title": "360大模型卫士荣获《人工智能安全运营平台检测证书（增强级）》",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTXJHNDdYQ0gza0U1dS04eDVwa2VGRVRzTlpaMF9vbkM4TExZcUZXcWtSempjODRpYm1fTFdKUVlpTjE2NjNNeV9VRlZfUnI4TjBna1dMNkpfVUpqaWN1amFLT21SRmFvbVhOV3UxWnVGQlVyeFgyWVowWWhwbGV4cw?oc=5",
+   "source": "经济参考报",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-10T00:56:48-07:00",
+   "keys": [
+    "19f2e263308d63c6",
+    "a88f3554e41897cf"
+   ]
+  },
+  {
+   "id": "2026-12-09-d5d49968fc86f7b9",
+   "date": "2026-12-09",
+   "title": "2026年人工智能安全治理与创新应用典型案例发布",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE54dmtoVEJCOHAzemZ0MEQzQUp0bUlaRG94d2s2QWlfdl9yWFphN0VsQjdKaVF3WEg2WmZoQmR6M1AtdHoyX0JlTVZUcVVLQlRhMTl4OUxQUjlUYTA1RFVEbw?oc=5",
+   "source": "光明网",
+   "tier": "",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-10T00:56:48-07:00",
+   "keys": [
+    "a8333568ae9ebc5d",
+    "d5d49968fc86f7b9"
+   ]
+  },
+  {
+   "id": "2026-12-09-bdb41ac7bd202d00",
+   "date": "2026-12-09",
+   "title": "Microsoft urges AI safety laws as oversight risks grow",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQS0h5UzNRQS0xRURDYjVjMUZTbUFVbUJIRTRNeHdDMFZHYjR5Zk1KS1VscnpjMFpOUzYxZ28tSS12aHhaRXJRalVlYkk5Y1QwN0JMUGwycjJ1bk9SRmRQbEpJNkdISTFpZjBOdHBtUUI2dWZJbE0xT1EwRkVHV1otaWFyNS1HTndZbmVMSEtWWGNySTZaMDhLQk8zMA?oc=5",
+   "source": "Hürriyet Daily News",
+   "tier": "",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-10T00:56:48-07:00",
+   "keys": [
+    "bdb41ac7bd202d00",
+    "ef9d03f1c64db8e2"
    ]
   },
   {
@@ -780,6 +896,29 @@
    "keys": [
     "0e1b817961162965",
     "394a70f08bfe9abc"
+   ]
+  },
+  {
+   "id": "2026-12-08-be297908f314bc44",
+   "date": "2026-12-08",
+   "title": "California Lawmakers Unveil Sweeping AI Safety Legislation",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPc2hwMjVSWU5KSHplSnRxdW9wdFlhU1k1MlpqQ19vZnR0VW5IUDRvRWdGVjlBc0tNYXBLX0FxdTktdkZjNW1sd2dEdlJFOFJ3emxNSjBrd0J5eDVlTDNPSUctamw4T0I4OE1xRFZjbk5KR2g1XzE4X1JtbzRQdXFIR3hScU1Uc1VJWlNVZFZVeE5EYXpQVTducnZSMUc1M0YzbTE4Rw?oc=5",
+   "source": "GovTech",
+   "tier": "",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "美国"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-10T00:56:48-07:00",
+   "keys": [
+    "2256f9bb5b9612e8",
+    "be297908f314bc44"
    ]
   },
   {
