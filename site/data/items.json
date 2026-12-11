@@ -1,6 +1,52 @@
 {
- "updated": "2026-12-11T00:14:15-07:00",
+ "updated": "2026-12-11T02:28:15-07:00",
  "items": [
+  {
+   "id": "2026-12-11-b80bd9129285220d",
+   "date": "2026-12-11",
+   "title": "湖北建立网络餐饮“互联网+AI监管”系统-中新网",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE81Mno1YXdyU3owQjFjazN4dzJqQWpwcjZXZ1RUT0Q1MkhycVNic1FuYmlXNU5oY2cyeDd5RG5Uc3hUNzN4YUpFWHlqaWwzSlg0dUttd21fYTNtLUpMQnpFSkpGSkstOGNp?oc=5",
+   "source": "中国新闻网",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-11T02:28:12-07:00",
+   "keys": [
+    "b80bd9129285220d",
+    "d108611c44c9d69f"
+   ]
+  },
+  {
+   "id": "2026-12-11-d77a2f739cdafd61",
+   "date": "2026-12-11",
+   "title": "微软呼吁2027年上半年立法 白宫先开AI安全圆桌",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE00T3JtRXZLS3FMVnptdDc3VVZ6LVZhdGhFS2N2UHZQUHZpOHdDQS1oRkV2SDlqWThhTUt3c1pwWmtObFNLU01CNTlEUnFOZm8xYnBza29BRF93ekl4Mkc4LQ?oc=5",
+   "source": "同花顺",
+   "tier": "",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "美国"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-11T02:28:12-07:00",
+   "keys": [
+    "af5e7fee778fae74",
+    "d77a2f739cdafd61"
+   ]
+  },
   {
    "id": "2026-12-10-588276bd3b6841b7",
    "date": "2026-12-10",
@@ -103,6 +149,75 @@
    ]
   },
   {
+   "id": "2026-12-10-7f387d09f28ba6a4",
+   "date": "2026-12-10",
+   "title": "Burnham aims to win Trump’s support for regulators inside AI labs",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYUpWQV9ubnNnZEQ5NHBWTGlOZHpHMVJVX3IzdFR3Q042Z19wZzBSaHBfVThaRlhXdnZ1a0E0NlBWTUVVY3RNZS1yU2RPc0wwUkZseDZnTHFHSjBhMkMyT2lsQlZCSTQtQVVob0piZTUtd3JBOG5XMm9PSjVlSzdfcHBGZHA?oc=5",
+   "source": "Financial Times",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "美国"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-11T02:28:12-07:00",
+   "keys": [
+    "2e63a6f249b269ac",
+    "7f387d09f28ba6a4"
+   ]
+  },
+  {
+   "id": "2026-12-10-4759dc8960db5ed4",
+   "date": "2026-12-10",
+   "title": "Watch China Elevates Jobs and AI Risks in 2027 Policy Agenda",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWnZ4TVRLNGtoeUVzZFBHcXpYVzlVUjY4ZmFmaVF1d0ZWLXVVaDYzQVhWTU1hSEh3clBfZ3J0YmRxeDJEVjhWVkczRkc4MjBNU2dWUWRhT2RVMU4tZ21uVnNBNl9EUGYtQzJjTFFkeGQ4U25JeVIzZEFuNWpMTXE1bTJPTGZ2VGVZd1hVM0NaM3R6ZHBrdXhqaXpibU9veTlIamd4SjcxcjhEWjFoSUE?oc=5",
+   "source": "Bloomberg.com",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "政策与标准",
+   "regions": [
+    "中国"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-11T02:28:12-07:00",
+   "keys": [
+    "0f17c4c3bb051062",
+    "4759dc8960db5ed4"
+   ]
+  },
+  {
+   "id": "2026-12-10-5a7db65715333580",
+   "date": "2026-12-10",
+   "title": "JPMorgan, Microsoft leaders warn Congress of AI's growing cyberthreat",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOenFhcHpwUjk2OVJEVFZlOUk3VGxfeUdiSzFpWWdScDE2d0h5Z29RNHJrYjM1VVlDVkMyVGNzU2RfcXhDa0F1ZDZVVDdybUFUbG8yX21NNW5URExvTTRNeFh2d0VaYUtweWVCam90dUZBdllaaWhZcGQtYjNxTXZkS3JZR0EzSGs?oc=5",
+   "source": "Axios",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "美国"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-11T02:28:12-07:00",
+   "keys": [
+    "5a7db65715333580",
+    "95ea16c754e14007"
+   ]
+  },
+  {
    "id": "2026-12-10-b0578542279668ee",
    "date": "2026-12-10",
    "title": "合规应用实践获权威认可，易鑫入选“人工智能安全治理典型案例”",
@@ -110,8 +225,13 @@
    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1jUnA5ZXlPY1ZLaDRmUzl6bHdfd012REJpakg4am5HYzdOb05hN0E5NXpsLXNnb2tYLTVneUwwUVkyWmt1QldQRXhmZ1FRYjhSMTBqZ2VvX2s?oc=5",
    "source": "Jiemian.com",
    "tier": "a",
-   "also": [],
-   "coverage": 1,
+   "also": [
+    {
+     "source": "新浪网",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONFRQYkc3Zml3MmJzVnd1Q3R0UURjb2NrZC1ldXVwUUJuQ0NOZ0Rzd0JSOHo5ZVFzQlhZeHM4LXRHMzkwXy1GZ0FxWlJHbk5YX013NjVyb2M1N3Q2ZTF0ZUxBLUd5TkM1Nm5tS093NXN5WXB3RGZwd3BKOS1uN2JOZUVVT0VWNmlNR2FXYkw4QQ?oc=5"
+    }
+   ],
+   "coverage": 2,
    "category": "行业动态",
    "regions": [
     "其他"
@@ -121,6 +241,8 @@
    "addedBy": "auto",
    "createdAt": "2026-12-11T00:14:13-07:00",
    "keys": [
+    "52c7c87107333abb",
+    "837545edeca9f4f5",
     "af50a1b8131193d5",
     "b0578542279668ee"
    ]
@@ -133,8 +255,13 @@
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPd1hQZ0NkZ05lRl9reDgxcjlBM3UwajNwOVhPbHpzM2FnY3oxLUZuU1VWY1d5N3JVbFJUMHJxRV82TnpBMGk2bjgtZkdJeDdfOWZrTDFNZUhkRklZOUZHeDBLS0JCeENlSmdPNVd3azhscGpvR2EtV1BsYjFpekh2RzFFdlZYa1NnRTRLRg?oc=5",
    "source": "21财经",
    "tier": "a",
-   "also": [],
-   "coverage": 1,
+   "also": [
+    {
+     "source": "中华军事",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBleTJrY3lJTTU3T2RYVFo0NmpnN2xzY3g4Nkw1cGdaLUZmRGVMeGRsYkxtenlWb3FRbm9TTW5wUmFranBVNFdVOWRSZ3NDdDdFZUxQdUVvVVR2TlhlZWdTQTFpanBrV3JQdEhqVTRudko?oc=5"
+    }
+   ],
+   "coverage": 2,
    "category": "立法与监管",
    "regions": [
     "美国"
@@ -144,6 +271,8 @@
    "addedBy": "auto",
    "createdAt": "2026-12-11T00:14:13-07:00",
    "keys": [
+    "6b404e8610afc031",
+    "7db89b4a1a237074",
     "87c31f8e475515b8",
     "a72c063e482a7ce3"
    ]
@@ -732,6 +861,29 @@
     "0822462898e5dd40",
     "2411cb83b47354d2",
     "fe65f00afc6e2184"
+   ]
+  },
+  {
+   "id": "2026-12-09-64cfd31247f3184f",
+   "date": "2026-12-09",
+   "title": "IGF 2026 – Main Session: AI Governance: From Principles…",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5TUmlGemhqSG81OXNyd1RFc09rYzZrcTZYdWpwbEgxS2dDa0RfQ1ZlU2FpQVotUEpSa1BmaTlGSWNuZDNBWkhRVlhzaWxfX3VqT0hTTkYwSQ?oc=5",
+   "source": "UN Web TV",
+   "tier": "official",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 2,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-11T02:28:12-07:00",
+   "keys": [
+    "64cfd31247f3184f",
+    "ee8efc307c0aa4e0"
    ]
   },
   {
