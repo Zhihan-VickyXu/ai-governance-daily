@@ -1,6 +1,52 @@
 {
- "updated": "2026-12-12T00:09:58-07:00",
+ "updated": "2026-12-12T02:57:03-07:00",
  "items": [
+  {
+   "id": "2026-12-12-17b4fc9bd110bc7f",
+   "date": "2026-12-12",
+   "title": "Anthropic早期投资人指责AI实验室重利润轻安全，呼吁暂停训练新模型",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1lQ2RiZ29OT29XRnRSS2YxVjFja0NWRmFUTkFzbExvMWY4Xzl6UF9MM3psYllkMHVINzRhMWFkNXhBc1p2LTBmSjZxTzAtdXkwRkVTeWxCUTg?oc=5",
+   "source": "Jiemian.com",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-12T02:57:00-07:00",
+   "keys": [
+    "17b4fc9bd110bc7f",
+    "7fc50a31044f62cd"
+   ]
+  },
+  {
+   "id": "2026-12-12-a96bffa2541d0dc0",
+   "date": "2026-12-12",
+   "title": "Stanford AI Governance Lab Policy Fellows Program 2027 (up to $115,000)",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeXlMLUZua3o3NmNBNGktSGxoWGZ6OXVhQjA3c0wwQkh6ajM4MW9pYldEYzJSemo5TElBZTUtY2YwcUl2bElzYUdGVnFXcFIwRkZfX0xtd3lLS3ZxU0NvOFhEcFpDTk9taFJaY0VGb1FQUEloUGR1SzNGbkhuRldSMTVXRmVVUXY0U05jYi12amQyY0ZQY1IwTzdB?oc=5",
+   "source": "Opportunity Desk",
+   "tier": "",
+   "also": [],
+   "coverage": 1,
+   "category": "政策与标准",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-12T02:57:00-07:00",
+   "keys": [
+    "a96bffa2541d0dc0",
+    "b102505bb2977841"
+   ]
+  },
   {
    "id": "2026-12-11-c0e4b9adb1de27cc",
    "date": "2026-12-11",
@@ -114,6 +160,75 @@
    "keys": [
     "262fc25359b02f9f",
     "67b32a5e08598da9"
+   ]
+  },
+  {
+   "id": "2026-12-11-8acb172e3baae9cc",
+   "date": "2026-12-11",
+   "title": "安全忧虑未阻研发 OpenAI推新模型Astra 6.3",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE40YUJ5bFpid3N6NWF6aUxpVGJHeGdmbVQ4YzRHcUxwQ2wyN1Y1eVNEeVI0T0xrT0oyc0I5WTUtRDMwazkySXpvOG9ucFlvY1FuWUo4WHZPNjVVaV9GTnF6eVJ2MmxXcEU?oc=5",
+   "source": "联合早报",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-12T02:57:00-07:00",
+   "keys": [
+    "2661b9c3abae5df5",
+    "8acb172e3baae9cc"
+   ]
+  },
+  {
+   "id": "2026-12-11-a979cb555cb416e3",
+   "date": "2026-12-11",
+   "title": "White House Reviews $200M Industry-Funded AI Safety Institute Plan Under Super Intelligence Task Force",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcjdsR0txTTVNbjBXdDB0QUl5TmsxSkJ3S2MyR3paWlcwNGlNS2Y5LUNaNWZvdlVfWmw4RTdIaGFyN3E3bG9ydXhneTQ0cEUzNHBYOE9EY0lTMW55Z0ptWTJ6aEZUbzRvZjhjd05kbDhpblhvQ1FvNF9RdGZEYTNqOUtfUGdFYnctZ3AwTVRKakNlVm5tQTRNOXpYcWFaREhxbDh0Y3JMTQ?oc=5",
+   "source": "AI Weekly",
+   "tier": "",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "美国"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-12T02:57:00-07:00",
+   "keys": [
+    "6468e473a066ca89",
+    "a979cb555cb416e3"
+   ]
+  },
+  {
+   "id": "2026-12-11-0950793a77e94565",
+   "date": "2026-12-11",
+   "title": "Poll finds majority back assault weapons ban and AI regulation",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNelV1XzlsOGF6czNjdjVCLVVUM1l0Vk9JLWlBYnBrZS1RQTN4YTlBeEpYRVRrNnN5a3Q1WDc2MnU1bm1GeC0zLWFET3IyZWZ2bkRUaVAwLUdLRjhETkowRG1YQV9PWlNjVS01enBrQUYxUVRQTWFPUHUweU1la1FqNXBjUjBVZmpndWlCbUZR?oc=5",
+   "source": "Ticker News",
+   "tier": "",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-12T02:57:00-07:00",
+   "keys": [
+    "0950793a77e94565",
+    "437255ecc008fd1e"
    ]
   },
   {
