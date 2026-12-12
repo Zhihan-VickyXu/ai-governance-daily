@@ -1,6 +1,675 @@
 {
- "updated": "2026-12-11T02:28:15-07:00",
+ "updated": "2026-12-12T00:09:58-07:00",
  "items": [
+  {
+   "id": "2026-12-11-c0e4b9adb1de27cc",
+   "date": "2026-12-11",
+   "title": "Commission launches challenge on AI-powered cybersecurity",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcmRyNzB2MktETXY1Qkx0X1ZLZzk4TjhpQ2pDcC1HVGhxeFJZNzZwb2R2cEZ2WURMdFdWTjI3U3lscVBza0N4aUdsbmdTQjJXbU5XNDJBS2MxeE5wY0NEQWQ2Rk1BT19xVWNqR3J3dXlLaGdSMGZCU0ZIVHRHUVMwTURFNFRIZjVSSDdSZHpFMUhEYXVDc2hrTEVPUVVsMWJCaWc?oc=5",
+   "source": "Shaping Europe’s digital future",
+   "tier": "official",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 2,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-12T00:09:55-07:00",
+   "keys": [
+    "6435c96636bef526",
+    "c0e4b9adb1de27cc"
+   ]
+  },
+  {
+   "id": "2026-12-11-688924d5279771f4",
+   "date": "2026-12-11",
+   "title": "特朗普签署国家安全总统备忘录，要求利用人工智能强化美国网络安全",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5WcnRzekhMVjEzckpCY25heC1oTXJPTW5DNzJ2Ym95QWZrWFZZcWY2d19lS1I2bU5jcjMwUnBQdDBFdVgxTzlNLTRza0pEajZlSjZz?oc=5",
+   "source": "第一财经",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "美国"
+   ],
+   "importance": 2,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-12T00:09:55-07:00",
+   "keys": [
+    "071cb927315d6f11",
+    "688924d5279771f4"
+   ]
+  },
+  {
+   "id": "2026-12-11-756ba5cdc69a9a1b",
+   "date": "2026-12-11",
+   "title": "Gov. Newsom issues executive order to strengthen AI regulation, including emergency shutoff",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbkcwZ3hSbWJnajk4YVVmNmVydEY1Y00yeWpYSEZUcHV5eHhyNGJPME9XanNabWJUUTd0VkpRSmxxRi12VFN0VGFnMENPMVVINE54cDNFY2ZtbVNWVEJYSzI2RFBOSy1ndTBTYmtDVUxra3daTnlKNU5QRlVxUnZTbWtKcXh5VFU?oc=5",
+   "source": "KCRA",
+   "tier": "",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "其他"
+   ],
+   "importance": 2,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-12T00:09:55-07:00",
+   "keys": [
+    "2648283ce6595bce",
+    "756ba5cdc69a9a1b"
+   ]
+  },
+  {
+   "id": "2026-12-11-a4353f58570d503c",
+   "date": "2026-12-11",
+   "title": "Newsom executive order prepares California for tougher AI safety rules",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNmo1OGNqb3Y1QUxwRDJPX1RqdzN5LVozbHZoMi1aZ0RzZHFwV2RDaWdJQXE5WDEzMmFoR0hfcXJRU2htWjA0Vl9IeEJwc2xxemdCYk9ORmN2SVZza0ttWjBFUVhpWHlaTk1wTEg0ZzVxa2ZZT1RncXdYenZzeFJmaXE2cTJfNlhYc2Q1dVI4Q1E5Qll3SHd3UHZn?oc=5",
+   "source": "StateScoop",
+   "tier": "",
+   "also": [],
+   "coverage": 1,
+   "category": "政策与标准",
+   "regions": [
+    "美国"
+   ],
+   "importance": 2,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-12T00:09:55-07:00",
+   "keys": [
+    "9ba13e448ee433ab",
+    "a4353f58570d503c"
+   ]
+  },
+  {
+   "id": "2026-12-11-67b32a5e08598da9",
+   "date": "2026-12-11",
+   "title": "Something for the Weekend - as US States defy Trump 2.0's Executive Orders, might AI safety have a better chance in 2027?",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMjdYLVZYaHNsM0NLYWRFUDd4TGhKTUpfYkVZSXRKbFNPRDBIVkREWVRTS0pTWWVYcjc5TWFfZFdHN0dlZHZ0YkxFeVhJeWRsS1l5M0ZlRTY2YjN5MU9qbWdZMmQzVDRlbEozS0stQ0ZvdGhoSzVqRnI1TFdsU28xTnhPN2lSbkZwNEVmQUxJNE51a1lkdE5CMk0teVBDMmZDdXhwNDY1S2YwZ1NyTkExTE5rMFhkTXpnQXl4YTFNdw?oc=5",
+   "source": "Diginomica",
+   "tier": "",
+   "also": [],
+   "coverage": 1,
+   "category": "政策与标准",
+   "regions": [
+    "美国"
+   ],
+   "importance": 2,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-12T00:09:55-07:00",
+   "keys": [
+    "262fc25359b02f9f",
+    "67b32a5e08598da9"
+   ]
+  },
+  {
+   "id": "2026-12-11-1d928a629a7d0a89",
+   "date": "2026-12-11",
+   "title": "【周刊提前读】AI突破数学密码 全球安全治理合作时不我待",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1PRnVoOEhzVFFXVVZoUjN6ZmJPVTZ5YXRlMmo4eWtlaTJHX24zQm1rMHNxUml0Y2xTVHBCa2EyMEEzMXpQOW1hX0dhM2tPUHdqbEpZd3FKX1ZDbmdYaWw2RzFuYw?oc=5",
+   "source": "财新数据",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "全球/多边"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-12T00:09:55-07:00",
+   "keys": [
+    "1d928a629a7d0a89",
+    "352397ea9b6c816d"
+   ]
+  },
+  {
+   "id": "2026-12-11-e1d5fa595bac38eb",
+   "date": "2026-12-11",
+   "title": "Microsoft founder Bill Gates on AI regulation, future of philanthropy and Trump Accounts",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQd1cxU0ZCQ19QOHFBQmsyM09ObjZlcDh5MGlWdlpMNkFWWWFnWU50bDhWeXg2V2R6S0pUMllZTmdvOXR5TDUwZDZPcl9lbElhdFNFSE1tU2t5NTRCMklOOGhhUlVpZzhMNldjMU1rQ043T050MVlSNm5HbllRa1kydHE5d0xjSlBZekJZOWk2QS0zOXQ1dmFETjJ5V1dwUXFXanEyWmFtcUQwWDdNblYzTm82UG5BV3pkcEFkNEhxTG43QlV5SVZia0VB?oc=5",
+   "source": "CNBC",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "美国"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-12T00:09:55-07:00",
+   "keys": [
+    "93abbabb60f50cfe",
+    "e1d5fa595bac38eb"
+   ]
+  },
+  {
+   "id": "2026-12-11-346253e7da113647",
+   "date": "2026-12-11",
+   "title": "A broad coalition of 33 advocacy groups is throwing its weight behind the SAFE AI act",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE40Z3V0cW5RRHdfYlQzbmFuNlctMzF4RGdFcm01WGdPMnJpc1lKa09vLTNBTjR6UTFQeERSQl9vOHN5cVhSYVRWXzYtMGhhUUFwMzdHX3hjUlQ0dXBaWS1jRG4xTTdKeHhzWHJxa2hSZWJSeURxQUVHT01uaS1XUQ?oc=5",
+   "source": "Axios",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-12T00:09:55-07:00",
+   "keys": [
+    "0c2152e79daeb804",
+    "346253e7da113647"
+   ]
+  },
+  {
+   "id": "2026-12-11-3d1e9aaa16b44281",
+   "date": "2026-12-11",
+   "title": "Unions, progressive groups press Democrats on AI moratorium",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONmQwalc4c2dsWkJxUnBaWUtKa0wtS0hzUTZSQUJiSVhjV3B4OVpuWVZ3U0F3UTFjWlhNVkFvdDFwSVBUU3dWc0FyMkU1NHlHNEZJbXRULXR5NGpwSW91MU56RzhmOXNWbDYtUDlmWndCdnplYmwwc3VEQW9xUnRFNDJyNjhNQzTSAYwBQVVfeXFMTUxHNEVRMjlQY0V5bHhEdUNOYTZXSkR3QTl4SG95WUdpZ093aDhtTXpOWWJWM0ZJZkhQWWRHZVh0NjJPOTd3WG1weFlVT1FWUnJsZ3o1ZHR5bE51X0RMRUxWMmFTQmdPa2ZzMXNsLVg4dUo2UndUcVd1WXFpNkVDY0hFOVRrRHhuSU9raFY?oc=5",
+   "source": "The Hill",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-12T00:09:55-07:00",
+   "keys": [
+    "3d1e9aaa16b44281",
+    "92e5d8ebadd5b284"
+   ]
+  },
+  {
+   "id": "2026-12-11-1f190523ba9b8eff",
+   "date": "2026-12-11",
+   "title": "State medical boards push for AI oversight",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbG9KV3NPMW1xYnRfdjcxb1BrRUN3SF92cW5TQk5sY0xkQUJLYUhhRXNhbjBaaTZMZmdrbDBBSVlBR1VJQWtoWXl3WWo1cnhyZjdCUU5fbmdRMHhwZVlfV3Y1UGh6bzhXczZZd0lBRW1kT25kNkkxUnEzd0pjZjVBX293?oc=5",
+   "source": "Axios",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-12T00:09:55-07:00",
+   "keys": [
+    "1f190523ba9b8eff",
+    "e9d2df0c467bfdd6"
+   ]
+  },
+  {
+   "id": "2026-12-11-4cdb0d31caa6be3e",
+   "date": "2026-12-11",
+   "title": "闲鱼规范AI相关商品及服务，明确重点治理范围",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBYdkRWX2VuLTVLNUpxaFRFNVAtT0NpZjRydGEtZlYzWjZEb0dyeS1Db2JPYzNVZVJsVEY3SDFLS2ExVmpnOExjUlRtU2pyNkxDektJVk9ZZ08?oc=5",
+   "source": "Jiemian.com",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-12T00:09:55-07:00",
+   "keys": [
+    "4cdb0d31caa6be3e",
+    "c314ced65106a8af"
+   ]
+  },
+  {
+   "id": "2026-12-11-c549e74ed97d4174",
+   "date": "2026-12-11",
+   "title": "[正点财经]聚焦中央经济工作会议 “人工智能+”：发展 治理 就业三线并行",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBOdzczVy05bDVjN24yeUVfaUNLUjZyQ2pQYTJXYXBIdS1KTFBZVWhBTkU0M1NrZ2dSRUstbnNYNkdsX2k2RUdkMWY2c0wtX2FKUTl3b1VyYUZ6RFBGUHlIOVJiZldiUzduZ1FGZUZvcEVoTG84d2c?oc=5",
+   "source": "CCTV节目官网",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-12T00:09:55-07:00",
+   "keys": [
+    "8eb6d9f4e76d9d86",
+    "c549e74ed97d4174"
+   ]
+  },
+  {
+   "id": "2026-12-11-8e50b37b962e1ba6",
+   "date": "2026-12-11",
+   "title": "Jeffries vows aggressive action on AI safety in first 100 days of next Congress",
+   "summary": "House Minority Leader Hakeem Jeffries (D-N.Y.) said Friday that Democrats will move swiftly next year to address public safety concerns surrounding artificial intelligence, vowing aggressive action on AI in the first 100…",
+   "url": "https://thehill.com/homenews/6275524-democrats-plan-ai-legislation/",
+   "source": "The Hill",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "美国"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-12T00:09:55-07:00",
+   "keys": [
+    "016e6e14fa29c644",
+    "8e50b37b962e1ba6"
+   ]
+  },
+  {
+   "id": "2026-12-11-1d9edd0d34eafd06",
+   "date": "2026-12-11",
+   "title": "Anthropic pauses some AI work and warns its technology has gotten riskier",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQjdTdldsT0I1LTFLWkFsLUo5aTdkU0JnMkFEZ0RYYjE1cEdfelJTS0UwU1VhY2ZpclNNb2lQWE82Z09Ldi0xaDFMcm5EdHdUUjhtQXpKMWI3anczemo3QWtqSmQ2ak90MGlGSDFRTmZXUVpsb2daRjZIZFRHc2lsZFgtNDRZZUEzNGpSR0ZUalk2QnFSakliMW16RUtQYkd0NFA3R1Rrbm9jSzlqZnRSRmNPWGotYVhsRmZObjBnOURiZw?oc=5",
+   "source": "The Washington Post",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-12T00:09:55-07:00",
+   "keys": [
+    "1d9edd0d34eafd06",
+    "a12378a6b24a0239"
+   ]
+  },
+  {
+   "id": "2026-12-11-f8d1e14fcc9d6599",
+   "date": "2026-12-11",
+   "title": "Congress Gives Trump Power Over Copyright Office, Stoking A.I. Fears",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNV2x5eFI4by1aa0RuZ0dMeVh5Y2xfR3Jya084d1ZIWDJIVUZRNXQxcHNrb0YtaTlsdDNJZS10T1FqYTlZWWZvaGY5RGZQSWRRblV0TjlhR2d2b013cXFlXzVpdlczTXphakVac2dmN0k3ay1NMUpLQ0hhZnI3Q0gwODVpVkl5WVR3NUhRdGJiU0xCYWNlbkNYOUVXWHdnN25Ga2c?oc=5",
+   "source": "The New York Times",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "美国"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-12T00:09:55-07:00",
+   "keys": [
+    "b52fb2e085b6f0c8",
+    "f8d1e14fcc9d6599"
+   ]
+  },
+  {
+   "id": "2026-12-11-0bcdd6a7f180d371",
+   "date": "2026-12-11",
+   "title": "Anthropic, OpenAI filed replies to EU's questions, Commission spokesperson says",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVzBCYlhMNC1fUzFJYmdfS093cW5QWXhGLUpITEhXMkx2OUttUlQxLW9yd2lfUlhJN1pJeFFCMXZoME5sM21Ib3RHWTN1SFZfOF83T0d2UkNLNHpHMy1scFE1SlRyQTZuQmRzSnpyTzlLcVdfcmU0b3VuQV8zQjV3TTJCa0NKY2RiTGVZMV9sR0k0LU43NUVrSkw2MTZmNFZPTV9NejBfSTRaTU9TYjZnZkhMYkIyQWpmUk95aw?oc=5",
+   "source": "Reuters",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "欧洲"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-12T00:09:55-07:00",
+   "keys": [
+    "0bcdd6a7f180d371",
+    "af99b8c0aaa293ad"
+   ]
+  },
+  {
+   "id": "2026-12-11-31ce2d5e4a788182",
+   "date": "2026-12-11",
+   "title": "White House weighs new industry-backed AI safety group",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbTNSZDdpRmxKOS1rM1pLV1ZuUk5PaW93OThuQW9tcWJyLTV0STVsbnlFSGZZVGt3U01xdzhDM3hqLWNoSDZjTmoxS1pXQ1FiMjc3eFJWMmpud3JScnZoRlZiV1l6THNFUEJESFFxdnNhb0FwQ0ZKNUpUekswV3JiR3BLZXE?oc=5",
+   "source": "Politico",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "美国"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-12T00:09:55-07:00",
+   "keys": [
+    "31ce2d5e4a788182",
+    "a1c83c6858bccc9e"
+   ]
+  },
+  {
+   "id": "2026-12-11-6fa3059872e50406",
+   "date": "2026-12-11",
+   "title": "Newsom sets out new AI safety measures in final days of office",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWlA2M041ckZqUHhONk4yS0JHODlNUWpxTExlMGtaZWVUclBiQ1habmM5U0ZHV2FLT2gzaHFXQW5YWGxKU3Q0VFgyUTVWSzJBMlFublgtNmxYVGZoS1JnZ3p3cUVfemRJV0RoSlRMOUlRX0I5eldJa2s5UmJITnV1ZnlRc21rZw?oc=5",
+   "source": "Politico",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-12T00:09:55-07:00",
+   "keys": [
+    "6fa3059872e50406",
+    "b0f62dd55326b6bb"
+   ]
+  },
+  {
+   "id": "2026-12-11-2efe2295e8c536e2",
+   "date": "2026-12-11",
+   "title": "Bipartisan AI safeguards jammed by Congress",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeVdPeERNcTdlOXU2eGdhWVZUMmdhZWVwaGF0SlBJaEN5U3VTQm1MY0pmTTQzak50Y0VOUm9NYjVLaTBTbEpLbF9uQ2UySXFNaGtBMXNnZ0FINV8tRzBycWI0dmhXa2M2QXU5WHoxQlphYm9wTy1MMmpIbDBTbFVKRktR?oc=5",
+   "source": "Axios",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "美国"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-12T00:09:55-07:00",
+   "keys": [
+    "2efe2295e8c536e2",
+    "814875bed2838fec"
+   ]
+  },
+  {
+   "id": "2026-12-11-7c71099d750c52e1",
+   "date": "2026-12-11",
+   "title": "AI risks need checking before tech is deployed, not after | Letters",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNeW5vNExSd3hYejlSbHlHRklBRmRETm5DVmNzOFBSUFc2Zi0yWncyenQyTDJJaTN2N0RTNUhNYkpweXEzQlhfSDRva1pZZ1ExbVlaeHVsTFBuN1dHNWlqQzJ0SjlKcnlWMHpTUjhpRGFETUt0Q0huUTRmaXlwRXhjRHFNcGNDaXVQSVNwWFVnS0E5bGRZcjllNHIzTm1ZYzlRejVMTkNQbWNCdnM?oc=5",
+   "source": "The Guardian",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-12T00:09:55-07:00",
+   "keys": [
+    "0bbc3d935af4bfe0",
+    "7c71099d750c52e1"
+   ]
+  },
+  {
+   "id": "2026-12-11-02490deaa15560a9",
+   "date": "2026-12-11",
+   "title": "China’s AI sector pushes back on US ‘know your customer’ bill for open models",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTlVOZlBEdnltcjZEX3plUWhLSjU1OWpSV2s0cFI3bXc5VGVEZ2dRVHdaaVc0QlJCczlkOEFET085ZUR1S3lpT0hvQXNKcW5DVWpGNVh5SUVUV0NBSk54MVFZWjRXWHVISUdmQjNrZjhyMTV1bGtVVVMzaVR4b2JYNlpna2wyUmY4dDFlOE9QOGY0V3BDYmltcEgtVFR5ODdUZEhmNmF0bWxTNVAzWVVrbjN4RlpQNEk0cmtBaG1YNDnSAcABQVVfeXFMT3FIRkRDZVdCOTlRMERqTnFBMlFVVU5sRU5tZEhYajFzLUlGYnh6b1JXejgyNEZJWlRQbXpwNlR6RkZ2WUZ3WVVWYkxubWdweVA1OExtdFBjVEozNnVjaE4teHBYZmVwdTZJUWxYMUdGZnNRYTktbGJIemFMaGVZYkFFOUtwb3lQZHJ6R0J1ZjBxQWtxbHNJaFZPTFpQamxmN0Z0c1BiMzVfOHJ3TllncDVJOXBYV1hxX3VUNkJHdkdw?oc=5",
+   "source": "South China Morning Post",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "中国",
+    "美国"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-12T00:09:55-07:00",
+   "keys": [
+    "02490deaa15560a9",
+    "7c1cfcabac8a185b"
+   ]
+  },
+  {
+   "id": "2026-12-11-8f6c2d7a4ddaa1d9",
+   "date": "2026-12-11",
+   "title": "【周刊提前读】AI投资者忽视了什么显而易见的风险",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1lWko3YmJtX2E3bjRDNmpxc0tXZWtkVFc5RWNXX1NwOGlXQ1E3eHFqOTBXTTl3UkpHSjFrdWxaV0tZQnJ0VlpMRDhBOWZnODFhNVo4UTdQTDU2UDhpeFg0X0pqUQ?oc=5",
+   "source": "财新数据",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-12T00:09:55-07:00",
+   "keys": [
+    "70c4f8a2cf291714",
+    "8f6c2d7a4ddaa1d9"
+   ]
+  },
+  {
+   "id": "2026-12-11-204cb72fb866fc9e",
+   "date": "2026-12-11",
+   "title": "【周刊提前读】顶尖AI模型打开潘多拉魔盒 全球金融安全仓促应战",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE82R01XaUF6UlVRSVlUdE1LZXFmdFFGSm5tR1FQdnUtQTFjdzRHX0p3d3FzQ0NTdFBONDkzZk9OblNCa1h6N2N2T21hLUJNWm5lMzhYdm0tZGxrSHpnQ3FlYi03bw?oc=5",
+   "source": "财新数据",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "全球/多边"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-12T00:09:55-07:00",
+   "keys": [
+    "0c4bf0c7f15dd564",
+    "204cb72fb866fc9e"
+   ]
+  },
+  {
+   "id": "2026-12-11-8bc870bb3c3fcee9",
+   "date": "2026-12-11",
+   "title": "Watch Nvidia Tightens Chip Controls, AI Safety Warnings Grow",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSEI5dng2ejhRNEZMVjl5dzFmSXV4RjF4aGhTMUY4SFp1bkVHNHN5OS1Sb3R6M1VtdFZMbmhaeEoyVnNxMUktMTY1MzZGTDNNZzExZF8tc0tUMFp1NC02Zkk2bkxQV0NTM21iZERBckZDanVYanl5TTdqcFJKZDNVek9NX09kOHc?oc=5",
+   "source": "Bloomberg",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-12T00:09:55-07:00",
+   "keys": [
+    "8bc870bb3c3fcee9",
+    "9d23273502a6b01a"
+   ]
+  },
+  {
+   "id": "2026-12-11-e9b84e2a53644fd8",
+   "date": "2026-12-11",
+   "title": "As global AI fears reach fever pitch, China races to recruit safety engineers",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPenpvX3Z0VFBmZ0gxbTRCS0QwXzR5NndidUN6RVdSZWc0RFVSVkVwOUdrRTZkTWw1UGR2UV92OTZZX1pOZFZqZmVJMlQ4QmVoMjI4eG5zU1VVT1FMSjhhel9fZG92ODRabmVEcXlLZlZmcmVZMzZ6Z1FIYTlucjVDbWpWNXVqNWpDcFZkZURNMTRpSFQ5c29qWUpueGkyclZCRU9uMDgxOHF6WXY3V0R1aHYtQU9FaWgyZ0NWOUJR0gG-AUFVX3lxTFBFMTNwN1U1Yy15elItYXNHek40MElvNEJIT1pELXZtSDhDbVNQV1RLdlFaTzYwRFhnMVJJUFdEZVdEamd5eEpLSTB3Ry1IdEJVR1ZmYTlXbDA0MHFVZHlON2pYZmFXZU1JZ0d2OEt4YUhpT1VhbUR6VTBUZHFvTXhSUmV1aktPUkNQbFpPUFF4SzNqXzZzaEtsZzdFeDhyNnptUFZMTEM0MzhXaXBjUUdJSTNobGctUkhuWU5TRlE?oc=5",
+   "source": "South China Morning Post",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "中国",
+    "全球/多边"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-12T00:09:55-07:00",
+   "keys": [
+    "5b12b12d6ee587ea",
+    "e9b84e2a53644fd8"
+   ]
+  },
+  {
+   "id": "2026-12-11-f096436e4b4bb03e",
+   "date": "2026-12-11",
+   "title": "California’s new AI bills have federal implications",
+   "summary": "Transformer Weekly: Lutnick vs Bessent, Anthropic’s risk update, and Microsoft’s warning",
+   "url": "https://www.transformernews.ai/p/california-state-ai-bills-have-federal-sb-27-antrhopic-risk-update-lutnick-bessent-bonta",
+   "source": "Transformer",
+   "tier": "b",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "美国"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-12T00:09:55-07:00",
+   "keys": [
+    "89c4cdc6429137eb",
+    "f096436e4b4bb03e"
+   ]
+  },
+  {
+   "id": "2026-12-11-0a5f87b3c88487b2",
+   "date": "2026-12-11",
+   "title": "Open-Source AI Is Quickly Gaining Ground. Safety Efforts Are Far Behind",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSlIzSEpOVXBkNktJQWhvVThlMklGcHF2SUxiTUFrdnk3S0dOMzZ1N0xzN3VRUkRRR3F2WFZ1dHdWUVVMbS1JeHZFaVVVZ1NTaTlZTldBTFQ5WFdXa3FWRDUxMFlPVnRxYnhIalBqQmZBZnBqdTNoOTlNU0VycVJzbUNscThlYVk2MzlvcEFRRHVVcmpqd2lvSGd2ZGlQSkVETUdkM3Vn?oc=5",
+   "source": "The Information",
+   "tier": "b",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-12T00:09:55-07:00",
+   "keys": [
+    "0a5f87b3c88487b2",
+    "4bc9b334494812c6"
+   ]
+  },
+  {
+   "id": "2026-12-11-733e063115abd4c0",
+   "date": "2026-12-11",
+   "title": "Inside Nvidia’s Pivot to Renting Out Chips & Open-Source AI’s Safety Gap — TITV [Video]",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9rdkpOeFRXZmF2YTNUbkV1MGViRVI4ZEJ5MERCTHFFR1VidG9xRHE0RTdEdlFONXd0M0M0Rk82dm9xX3VSV2NTQlFlZHhJeGdYamRj?oc=5",
+   "source": "The Information",
+   "tier": "b",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-12T00:09:55-07:00",
+   "keys": [
+    "733e063115abd4c0",
+    "f9098dd3c37ffcb4"
+   ]
+  },
+  {
+   "id": "2026-12-11-662ddbe25d20d424",
+   "date": "2026-12-11",
+   "title": "科大讯飞与星盾智能联合方案入选2026人工智能安全治理典型案例",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA2VVdSX0pYX2tZMWdyU05uNmhGZFh2YWFVT2FuV29hREZKWmJzbnN5bGF3T1FzbVdkNDZlR29rX2NFWURWUGtVazRsWGMtX3VtbUhSalgzR1ZLSk9pcWFjU1VB?oc=5",
+   "source": "同花顺",
+   "tier": "",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-12T00:09:55-07:00",
+   "keys": [
+    "662ddbe25d20d424",
+    "ee39bd03c708bb15"
+   ]
+  },
   {
    "id": "2026-12-11-b80bd9129285220d",
    "date": "2026-12-11",
@@ -146,6 +815,144 @@
    "keys": [
     "af52242d7728f54e",
     "bccbe3b8a2bf5f04"
+   ]
+  },
+  {
+   "id": "2026-12-10-8c5535ccc7983b89",
+   "date": "2026-12-10",
+   "title": "AI治理",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUkhMcFd4M2NBdlJMSnBQMkZycVV5VjhOeENqNUFzSk9XODI3ekdnNlEwdmNXNHI0UVd2TDFVNXdweGhPQ0JrMGliUEtJamVZQzRuQzI2Q0JFU2xkMUNHbEx4S1F0Ty1ESzdxanRDTUl1eFhLZ3VveGxMVzFZdDU5dFZteHdDWXhlMndjYkNGVUM?oc=5",
+   "source": "ThePaper.cn",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-12T00:09:55-07:00",
+   "keys": [
+    "33c1e8b2a1903347",
+    "8c5535ccc7983b89"
+   ]
+  },
+  {
+   "id": "2026-12-10-e8f28f1126ccc0ef",
+   "date": "2026-12-10",
+   "title": "Digital ‘twins’ and in-house hardware: law firms jostle in AI arms race",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTXNjV3VYVm94cy1uTGpJV19XaXZjX3UxanNqRWx3TkZDM2ptMkREamNBYnhkM1NkLVp0bXY5bGpmWFdjS1hmM0Y4aWFpSFBmem1kNkN5bVVYeWEyT1UwSDQ1b2dSMVZoaFdka3BId0EtQlJqVS1CeGxMZVJkaHlkU0QxbDE?oc=5",
+   "source": "Financial Times",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-12T00:09:55-07:00",
+   "keys": [
+    "286499112a5f4a38",
+    "e8f28f1126ccc0ef"
+   ]
+  },
+  {
+   "id": "2026-12-10-b6db6108a69f0bb7",
+   "date": "2026-12-10",
+   "title": "AI is top challenge for law firms in 2027, new report says​",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcjN0SnZOSElydWhScGNhaVdiT3BWUFMzOWgxNGZtemo2M0UxekRjSmxfNkpWajdKM1pJaWtRb2ktNFp1R3B1SlQ3UGdCamNiTzJaT2Q0NTQwTVFtN2ViOWFZd283bGo3b2ZqTlgxVkhqYmgxMVdGSXJ1WDB4bVh2TktSeU9Wcl82UnRDVWwtYXd2R3M0TEtfaVlyS0JodDltUlF3M293?oc=5",
+   "source": "Reuters",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-12T00:09:55-07:00",
+   "keys": [
+    "9fa32400777f4c58",
+    "b6db6108a69f0bb7"
+   ]
+  },
+  {
+   "id": "2026-12-10-17dd6a2e68f4da07",
+   "date": "2026-12-10",
+   "title": "河北高阳：AI赋能 护航校园食品安全",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBKX1F6MnpYZzAzSHUyQ0pMZW4xRHlHeVZqeUtmN1F1Q1hrRTIzSEZORTlobTZaN1NjM3IzcGc0LVk0THJlREotWXQtT1hWRkRoTlJBTGRfX3k2RDBnNFAzaGdoeEpjODFhYkE?oc=5",
+   "source": "人民网－河北频道",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-12T00:09:55-07:00",
+   "keys": [
+    "17dd6a2e68f4da07",
+    "78c00d7e4e5b654a"
+   ]
+  },
+  {
+   "id": "2026-12-10-5008024806b43168",
+   "date": "2026-12-10",
+   "title": "Reducing Insider Risk at Frontier AI Labs",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1OYW5SY1hfSTRqMUcxTms5U3lwTnFEMmNNRUZoZ0c0VG9wTTM4Y1NuVkVmTWFvN2E5enZta1BnSmswbmdvWURtZ3VyZTBQN01rMXhONGZJakJIU2k2algtOWdfbkhKSXJP?oc=5",
+   "source": "RAND",
+   "tier": "b",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-12T00:09:55-07:00",
+   "keys": [
+    "5008024806b43168",
+    "c0a90b54da9cf099"
+   ]
+  },
+  {
+   "id": "2026-12-10-74cbe8ea29a287f3",
+   "date": "2026-12-10",
+   "title": "从规则约束到价值内化：AI安全治理的范式革新",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1vTDBWWE0yWjFRUzZnZlEzYTM2VGhlNzNtdThlY0dlNXEzdTV0a3g2Z21oN05zbmNWX0VmaXJrcmE1Q05QTEVaRDY5U25YWnN6a1RoMTdwZE9KQQ?oc=5",
+   "source": "Baidu AI Cloud",
+   "tier": "",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-12T00:09:55-07:00",
+   "keys": [
+    "74cbe8ea29a287f3",
+    "8c2295e18c4b4c50"
    ]
   },
   {
@@ -424,8 +1231,13 @@
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdzA2Q2pEX0ZhQVV6Q1hUenV2cDRUd3lmZXhxV0VkY2xMd2luZURqQS10RnhJYWFVUFY3NGtJX3llSVBLMkhTaHRLeDdieldWdjhQbUwyRU5iOXJZV3QxblJINzVIVnh3U3hCT2NhdkQwXzRPRTdGZmdlZmxyTjJ2Y3FJeUpwQm04ZFB1d19kdWFtY2taSXJHTmd3ajg0bUs4eTZ3dllfQjdQQjNWMzFyRzIwd2d5M2hH?oc=5",
    "source": "Reuters",
    "tier": "a",
-   "also": [],
-   "coverage": 1,
+   "also": [
+    {
+     "source": "The Hill",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdWE2b2Y2RWV1SndEcmhWTDVEcU93R0p0bG5YQnJYdXJHa1k2dHdBZlV6RFVER3BxZEI3djhST1Z3X2hFWU9xWmhnV0UwSmNBWDNOeS1uWUpQRkd5NVdrNk9CVUpJOENiX1hDaEpGek5GbENxM1NoM0p2UlNrVENoMC1idkpMbElEYkZDMXhnRG8zd9IBlwFBVV95cUxOOEpsSS1PTmZfc1oxZVFKaXR3T3pKTk1uV0lTYkNpREEtNlE1YkF2ekhwcGFKVzFGSC1mZWhIdzJWTl9sdVo3QXRQekRSbFpaQ1d4UzE4NXk2UXBXQlZMMTdEdHdKTmxSdkFsUl9TNzVVTVJlY3k1TmtGTEI0WmdIQlZ1UEs5TmpOeFRkVDhfWnJNd3Y5QS1z?oc=5"
+    }
+   ],
+   "coverage": 2,
    "category": "行业动态",
    "regions": [
     "其他"
@@ -435,7 +1247,9 @@
    "addedBy": "auto",
    "createdAt": "2026-12-11T00:14:13-07:00",
    "keys": [
+    "14e5f95b9ed1064b",
     "17d433aeb39e9445",
+    "73168a7b1e093d85",
     "abcd284486595501"
    ]
   },
