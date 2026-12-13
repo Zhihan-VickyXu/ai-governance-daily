@@ -1,6 +1,214 @@
 {
- "updated": "2026-12-12T02:57:03-07:00",
+ "updated": "2026-12-12T22:42:39-07:00",
  "items": [
+  {
+   "id": "2026-12-12-3c89dd59dec0f496",
+   "date": "2026-12-12",
+   "title": "比尔·盖茨警告：AI技术进步正在降低网络攻击门槛，预计明年每周都可能发生相关安全事件",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1jeVRvNk96OWY5ZGY0SEF5a3l1S2RiYUhYQk5QZ2pnSDJrdUpDYVp3VUV1NHdZY1NabGhZalpYQlRJeGFDSUhaR1VNMDJ2MzJTTEIySGNjb2drYWFtRElKSA?oc=5",
+   "source": "ThePaper.cn",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "安全事件",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-12T22:42:35-07:00",
+   "keys": [
+    "0e745f29c96e53cc",
+    "3c89dd59dec0f496"
+   ]
+  },
+  {
+   "id": "2026-12-12-2caa829e4c8c12da",
+   "date": "2026-12-12",
+   "title": "Exclusive | Behind Xi’s Purge of Shanghai Boss: Clashes Over AI Policy",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRUVDVEdtMTZpSVpMdFl2M1ZHNXBrR3lVWFByQVpEbjVLRWZrUGx3VlVoZHJ0Yjh0WC1OZzZndi01Y1FDQ3FVUE04NkIxS0hpQ2VZQkNUb1hlbmMyX2VXQlpPQmpDMEt4cWVlN2FneS1iN240dUpVNVVIOHJibi1Tc2U2UmhMOTVZYk9VREpmaFhkLWNQWXBDTEJMaXgzUQ?oc=5",
+   "source": "WSJ",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "政策与标准",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-12T22:42:35-07:00",
+   "keys": [
+    "2caa829e4c8c12da",
+    "eaf01ce9cdabeb13"
+   ]
+  },
+  {
+   "id": "2026-12-12-5d7ff0fc55d69eed",
+   "date": "2026-12-12",
+   "title": "US-China AI safety talks falter under fresh chip export curbs",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOdC1BYlRJc0dIXzJpNzFfTmNfNC03cUJaTTNMZndCNU1vX3E5aDAwalFhRlctVEJ4MWFoQXN6NEgtaUJpekZlU1lBd1VsbnRoS0FXVTl1YnRWaTVublJESVNFQXFndFU4Tk16NDBuSnUwWG1RYUY1V3hBREltSy0wQjhkNUpqTGtuMV81TGtjc28yVU9WLW9adi1YT3lQaXN2RHJCV3FIZ0NyX1hIeG1RU1dINkVoSlZ1eHQ3TUdXNXhZZkN2TUgtM1N4LXh0VUZRUnc?oc=5",
+   "source": "Nikkei Asia",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "中国",
+    "美国"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-12T22:42:35-07:00",
+   "keys": [
+    "5d7ff0fc55d69eed",
+    "c5fa2aa7e7690354"
+   ]
+  },
+  {
+   "id": "2026-12-12-c3ade43c31373889",
+   "date": "2026-12-12",
+   "title": "最新封面报道之三｜AI安全焦虑",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1RUjlYMTE1Qm55bTluR2FlRDh5YU84TElrVnU4eEFtT3pZbF9WS0JGYktYVFlHNk9LQ3JIczI1NWQteVlHT2tkcUljR0d3QjdrSG8wc3NJelBPMTVnS3cyRQ?oc=5",
+   "source": "财新周刊",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-12T22:42:35-07:00",
+   "keys": [
+    "c3ade43c31373889",
+    "f3ab93d71c94677b"
+   ]
+  },
+  {
+   "id": "2026-12-12-5f831c846e89aa61",
+   "date": "2026-12-12",
+   "title": "2027年全球风险展望报告：AI生成的虚假信息增加危机管理难度",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9zLU1HMi1tbUNaODBNN3NoSVhBcFdTemxjanZRRVJOWU5FcWxLN1d4SXRKN0hUV2lpTDVnSmwxUUJiOXdhQnk3cGJiMGpTT21vZWZvU192bHNUdlZka00xRg?oc=5",
+   "source": "ThePaper.cn",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "全球/多边"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-12T22:42:35-07:00",
+   "keys": [
+    "5f831c846e89aa61",
+    "83a2ccf1ef852464"
+   ]
+  },
+  {
+   "id": "2026-12-12-aae495a75424039f",
+   "date": "2026-12-12",
+   "title": "Police Turn to A.I., Seeking More Tools to Help Solve Gun Crime",
+   "summary": "Some local agencies are using an artificial intelligence program to rapidly trace bullets from crime scenes, raising questions about the potential and limits of A.I. in gathering leads.",
+   "url": "https://www.nytimes.com/2026/12/12/us/politics/ai-gun-crime-revelen-police.html",
+   "source": "New York Times",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "政策与标准",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-12T22:42:35-07:00",
+   "keys": [
+    "7d5165d42aee138e",
+    "aae495a75424039f"
+   ]
+  },
+  {
+   "id": "2026-12-12-b5bed7877fb188f1",
+   "date": "2026-12-12",
+   "title": "AI Security Risks Have Created a ‘Closing Window of Peril’",
+   "summary": "Former CISA chief Jen Easterly sits down with WIRED to reveal how she’s thinking about this moment of hacks, outages, and fear.",
+   "url": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
+   "source": "Wired",
+   "tier": "b",
+   "also": [],
+   "coverage": 1,
+   "category": "安全事件",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-12T22:42:35-07:00",
+   "keys": [
+    "44f0f8f173a4dfbe",
+    "b5bed7877fb188f1"
+   ]
+  },
+  {
+   "id": "2026-12-12-4900814924fa87fb",
+   "date": "2026-12-12",
+   "title": "AI Standards Announces Multi-Cloud AI Governance Platform for Enterprise Systems",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZFFWcDBQV2NsMXNWd0JDekVJQTBlcjdYTkpoV2VWSnZzYUcwQ2hwRWJLY2FicEt4cEVXZ3VEalNuajBVbXNBWHNFclluN2E5TWM1MzFpenZfcDNUUE5DemNFWWFBeUdJSFB6T0g0WkdYSktqN3FfTVN5cnU2T0hvbFJickpiNVp4M2tSZEJoZlVDZXdiXzJEbzZ0RHpWTkFCajNTM0g0V3dQNEVHN0ZxVXlQYkN6QzBtVHRsdG5ac1BTZjVDeTViLXB0UTY?oc=5",
+   "source": "USA Today",
+   "tier": "",
+   "also": [],
+   "coverage": 1,
+   "category": "政策与标准",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-12T22:42:35-07:00",
+   "keys": [
+    "4900814924fa87fb",
+    "7f9b4f3420b0ba6d"
+   ]
+  },
+  {
+   "id": "2026-12-12-f4eba2e04b875d93",
+   "date": "2026-12-12",
+   "title": "OpenAI、Anthropic前安全团队成员呼吁立法，以约束前沿AI研发",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5nNlJfYzJEcVhsSzhOMWdPLXdmOWpyYW91RkxuTFN6ZVBzbHpIc0RLVjg0OFBIM1RNc1ZaaHA3RS1welZqQmEyWEtuZHI?oc=5",
+   "source": "凤凰网科技",
+   "tier": "",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-12T22:42:35-07:00",
+   "keys": [
+    "99a56c0a79fd7fb9",
+    "f4eba2e04b875d93"
+   ]
+  },
   {
    "id": "2026-12-12-17b4fc9bd110bc7f",
    "date": "2026-12-12",
@@ -45,6 +253,29 @@
    "keys": [
     "a96bffa2541d0dc0",
     "b102505bb2977841"
+   ]
+  },
+  {
+   "id": "2026-12-11-9a78a115ba8d326b",
+   "date": "2026-12-11",
+   "title": "ICYMI: “Support mounts for SAFE AI Act”",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUVl6UWtLTkgtXzR3cldzZ2xuaVVINFhmZ2N0ZUJCVVNlV19qS0J2VGtyczdNTHc3YzMzN1JuSzd5aEtzQlFMZEY1WkZBLTROdnRMZ1Ric0RodFZISnZXeFF6ZU9icXhGQnZ4N21wS3M5MHNwYmx6bWpGVjQ3YUdPVXRyUEx5RVdUZUxWY053?oc=5",
+   "source": "Jacobs, Sara (.gov)",
+   "tier": "official",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "其他"
+   ],
+   "importance": 2,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-12T22:42:35-07:00",
+   "keys": [
+    "9802613ff3e843b9",
+    "9a78a115ba8d326b"
    ]
   },
   {
@@ -124,8 +355,13 @@
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNmo1OGNqb3Y1QUxwRDJPX1RqdzN5LVozbHZoMi1aZ0RzZHFwV2RDaWdJQXE5WDEzMmFoR0hfcXJRU2htWjA0Vl9IeEJwc2xxemdCYk9ORmN2SVZza0ttWjBFUVhpWHlaTk1wTEg0ZzVxa2ZZT1RncXdYenZzeFJmaXE2cTJfNlhYc2Q1dVI4Q1E5Qll3SHd3UHZn?oc=5",
    "source": "StateScoop",
    "tier": "",
-   "also": [],
-   "coverage": 1,
+   "also": [
+    {
+     "source": "MLex",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPeG8yTVBLY1B6dHpmdmJITkVGNWJYUHF6ZndoNjVOQVo4OUVyeS1CSDhwdTA4SXlDb2JFOUlYX1lvaTdndFhBbjF0OWlSZ2RXTGhKcWNrcUdlT0lMMFF2R1o1eTQ3WmJJZmg4T2lRT0VfWGpYb1hwYUNuM3NVZ19Yb2lUTG1uVll0dXN0VDE0UWlzcE13MmdxbGFsSUxZY0JkUVBZZEpCQWFQaWEyWkxndkxyS1hqVHRzXzd1ajhpNNIBWkFVX3lxTE5jMXgwRUJlUHlfTDVjV05KRHhJQ213aXBuNXZVcFh0VzlDSGQzRUJMOExJY0FCZ1kzS0V1Wi1iSktVVDdEZEVHalhNbmcwbDNNMFQyZjNpOVJEQQ?oc=5"
+    }
+   ],
+   "coverage": 2,
    "category": "政策与标准",
    "regions": [
     "美国"
@@ -135,6 +371,8 @@
    "addedBy": "auto",
    "createdAt": "2026-12-12T00:09:55-07:00",
    "keys": [
+    "04e7ff3987a1bfc3",
+    "116caa63738674f1",
     "9ba13e448ee433ab",
     "a4353f58570d503c"
    ]
@@ -163,6 +401,65 @@
    ]
   },
   {
+   "id": "2026-12-11-a979cb555cb416e3",
+   "date": "2026-12-11",
+   "title": "White House Reviews $200M Industry-Funded AI Safety Institute Plan Under Super Intelligence Task Force",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcjdsR0txTTVNbjBXdDB0QUl5TmsxSkJ3S2MyR3paWlcwNGlNS2Y5LUNaNWZvdlVfWmw4RTdIaGFyN3E3bG9ydXhneTQ0cEUzNHBYOE9EY0lTMW55Z0ptWTJ6aEZUbzRvZjhjd05kbDhpblhvQ1FvNF9RdGZEYTNqOUtfUGdFYnctZ3AwTVRKakNlVm5tQTRNOXpYcWFaREhxbDh0Y3JMTQ?oc=5",
+   "source": "AI Weekly",
+   "tier": "",
+   "also": [
+    {
+     "source": "CASRAI",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQ0tXRXRXQmt1ay1UZmpQRm1wT05raXExTFNkQlJZWG9jcW5ybHFnb2VxTE41NWNEUmxxbVcwbmtESFZOTGFFU0tGcGd3OFRJR0pyTFVhMFdRRm5GanpNODV6R0NEWk9BUUctS1pVTjhSWGtITEhpc3Y2OUpCRmRlYnh1dEtDbERaWXA0?oc=5"
+    },
+    {
+     "source": "MLQ.ai",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOd1Y4NEppZVBiM3BKc0laSk8xaGtVcEpVU1dMZ05LZ3FrMWIzdFY4OTJoTlIxZm9FUWYwY0ZSRWJjUzlSd01mT2V3YjQwbmJ1b2RJeEFuMlBTS0haS3lXZTJVYVl0MEtwWGY0ZGxHM2ZRSk1iNElpQ1BBMWJONWphMGh0azIzZ3dCc3RyaEFFbmJvRlJONGc?oc=5"
+    }
+   ],
+   "coverage": 3,
+   "category": "行业动态",
+   "regions": [
+    "美国"
+   ],
+   "importance": 2,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-12T02:57:00-07:00",
+   "keys": [
+    "572cfdbe9954b789",
+    "61ac273d9079e2a7",
+    "6468e473a066ca89",
+    "888c9de8d1a5ae78",
+    "a979cb555cb416e3",
+    "b39618fddddb163d"
+   ]
+  },
+  {
+   "id": "2026-12-11-0db222df8dbd1bfe",
+   "date": "2026-12-11",
+   "title": "Virginia governor, legislators propose AI safety rules, emergency powers",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQdmRMLTExMzFUZzBOMGM2WDdWQXN3YmR3SGE5ek1qLVVOSUR4YTlLNVZTMDJ4Q0xVNFBiTC1GR185NE80NUtTOTluRjRta2lsazFaWVlTOTg0Sk5aTEdRLW5zdGEzRUxUVnVwUmM3eDVFYlBMSFVlNHB2amdGRENfdV9SZVN6dlFpaUp6d204RFE1d3d0dngyM3hwSUkwNWlBckVRNEdIODdHdGNLVnEyelFXZHNOcThROVVXbmZ5bENqRFlrRS1rTWc4Qlh5UzVfV0Zr0gFaQVVfeXFMT0Y2aEFKck1aVnR6dmtzRE84T1FnLXJtTzhTMGFwR3dBSTZMUW9JSE9pM1RvdDVEQ29qZUN4VndOMnNGclZSX1NUb212Q0FvYmJzcnVwV1pCOFJR?oc=5",
+   "source": "MLex",
+   "tier": "",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-12T22:42:35-07:00",
+   "keys": [
+    "06486dc6ba0a2af4",
+    "0db222df8dbd1bfe"
+   ]
+  },
+  {
    "id": "2026-12-11-8acb172e3baae9cc",
    "date": "2026-12-11",
    "title": "安全忧虑未阻研发 OpenAI推新模型Astra 6.3",
@@ -183,29 +480,6 @@
    "keys": [
     "2661b9c3abae5df5",
     "8acb172e3baae9cc"
-   ]
-  },
-  {
-   "id": "2026-12-11-a979cb555cb416e3",
-   "date": "2026-12-11",
-   "title": "White House Reviews $200M Industry-Funded AI Safety Institute Plan Under Super Intelligence Task Force",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcjdsR0txTTVNbjBXdDB0QUl5TmsxSkJ3S2MyR3paWlcwNGlNS2Y5LUNaNWZvdlVfWmw4RTdIaGFyN3E3bG9ydXhneTQ0cEUzNHBYOE9EY0lTMW55Z0ptWTJ6aEZUbzRvZjhjd05kbDhpblhvQ1FvNF9RdGZEYTNqOUtfUGdFYnctZ3AwTVRKakNlVm5tQTRNOXpYcWFaREhxbDh0Y3JMTQ?oc=5",
-   "source": "AI Weekly",
-   "tier": "",
-   "also": [],
-   "coverage": 1,
-   "category": "行业动态",
-   "regions": [
-    "美国"
-   ],
-   "importance": 1,
-   "lang": "en",
-   "addedBy": "auto",
-   "createdAt": "2026-12-12T02:57:00-07:00",
-   "keys": [
-    "6468e473a066ca89",
-    "a979cb555cb416e3"
    ]
   },
   {
@@ -608,8 +882,13 @@
    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1lWko3YmJtX2E3bjRDNmpxc0tXZWtkVFc5RWNXX1NwOGlXQ1E3eHFqOTBXTTl3UkpHSjFrdWxaV0tZQnJ0VlpMRDhBOWZnODFhNVo4UTdQTDU2UDhpeFg0X0pqUQ?oc=5",
    "source": "财新数据",
    "tier": "a",
-   "also": [],
-   "coverage": 1,
+   "also": [
+    {
+     "source": "财新周刊",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5EVHVScllIbk9pTW5ZOUkxSFdSM0FPM2J0aTQtQmpQR3ppSjdXbF9TdFlLSGk5dWFNS0FCczJOWGlSV0ZyNzdfSG5PbnFjQTh1QkNzUGJMSnNBUnViN2Z1UQ?oc=5"
+    }
+   ],
+   "coverage": 2,
    "category": "行业动态",
    "regions": [
     "其他"
@@ -619,8 +898,10 @@
    "addedBy": "auto",
    "createdAt": "2026-12-12T00:09:55-07:00",
    "keys": [
+    "306e734347743159",
     "70c4f8a2cf291714",
-    "8f6c2d7a4ddaa1d9"
+    "8f6c2d7a4ddaa1d9",
+    "e326cf193de3b4c5"
    ]
   },
   {
