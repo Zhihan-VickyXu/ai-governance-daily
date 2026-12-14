@@ -1,6 +1,476 @@
 {
- "updated": "2026-12-13T00:46:36-07:00",
+ "updated": "2026-12-13T22:13:17-07:00",
  "items": [
+  {
+   "id": "2026-12-13-7330a85a6cea644b",
+   "date": "2026-12-13",
+   "title": "Demonstrators at Key Biscayne Bridge Park protest against tech billionaires at G20 summit, urge AI regulation",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE12dVFkaWpqQkJxbEdjYXppdmpOMDJUV3FaM1l6QVpoaEZlZVFGU0dzaHdFdkg4YkNLYUVJdUh0SGJ2aEdHV1FwS1FyWDdXWVp4Qldlc19Ka1pfWElxSjAtM2MtdnJ6YlZ6VzNwalQ5RUY5anhRTWFUM2p6X2lQdw?oc=5",
+   "source": "WSVN",
+   "tier": "",
+   "also": [],
+   "coverage": 1,
+   "category": "国际治理",
+   "regions": [
+    "全球/多边"
+   ],
+   "importance": 2,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-13T22:13:14-07:00",
+   "keys": [
+    "7330a85a6cea644b",
+    "e689175a72359b28"
+   ]
+  },
+  {
+   "id": "2026-12-13-1e3599d80f76c2bb",
+   "date": "2026-12-13",
+   "title": "Japan's top financial regulator to use 'AI inspector' for oversight",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOdU5NQjNxM1JnVlRrQmtzQXY0Z1d3c0tPQkh5eHp1QVdVNTZFQ0ZsaGJCcU9JSUtmWnN1M25rM3UyZjJ5QlN1RVQxaEZKRVM1cFRJYXB5aWIzOWd6YnpaeVFDM00xeGM3Z0RPLWNFRHBHYjJtRktFOHpXR0pYbXh6aENWUW9qRGlyYUdJSFRVNFFtaVktcXo1ZnlOQ3BNSTdobmxKRV93T0xLSVQ3RUdsVFBuS1ZJNEE3MlFvdDBYV2tiY3lCMjNwLVFnbEhwUQ?oc=5",
+   "source": "Nikkei Asia",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-13T22:13:14-07:00",
+   "keys": [
+    "1e3599d80f76c2bb",
+    "b23b448f2e01e648"
+   ]
+  },
+  {
+   "id": "2026-12-13-6d1ce2f66761cfc4",
+   "date": "2026-12-13",
+   "title": "[共同关注]全球网络安全事件频发 专家解读：AI推高网络攻击风险",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9zNHFOaVNHUGlJUmh6MmV3cm9POEZiNTZNbVp3WVk3NE9LVHIwbHY4bEN4WHN3bEFJYjVYVVBOcWdvWndRSDBmdHdHZzRCakYwZDlvNnRjckpGUExyU0VpWE8tbVBEbEw3Qy1iT0pIUXpuVW9YalE?oc=5",
+   "source": "CCTV节目官网",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "安全事件",
+   "regions": [
+    "全球/多边"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-13T22:13:14-07:00",
+   "keys": [
+    "2fff5cb6fb3e9cf1",
+    "6d1ce2f66761cfc4"
+   ]
+  },
+  {
+   "id": "2026-12-13-9b668c3a5e9fc06e",
+   "date": "2026-12-13",
+   "title": "寻找AI监管最大公约数，英国拟借G20说服特朗普接受“嵌入式”评估",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE05dHdYYUc5a19RZU8wbG81UlV1ekc1UFprbEg2M08yZzNWcDB2dElUUGlGaDRKb2JCZUZDTTlzcE1LY3hFcW93RW5tbEthZF9f?oc=5",
+   "source": "第一财经",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "国际治理",
+   "regions": [
+    "美国",
+    "欧洲"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-13T22:13:14-07:00",
+   "keys": [
+    "777154c33212fe97",
+    "9b668c3a5e9fc06e"
+   ]
+  },
+  {
+   "id": "2026-12-13-b750e294ed9ec63c",
+   "date": "2026-12-13",
+   "title": "Calls to regulate AI build globally",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbW03N25ORFoyT1JyT0k1NGtYMGJWYkpRRGVBYjc0WEh2MDhkUmdqRW1JLXhwVGtOX2VMYjhJQldscnJCTmNyVlRmY3k4cVlNZGtoQ2VnWENWVnhZVkxPZjR4UktlT0VrU1RTY3FEbkhmbFpVX0tRdWFZMVlOenVJNFNmbU4?oc=5",
+   "source": "Semafor",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "全球/多边"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-13T22:13:14-07:00",
+   "keys": [
+    "8578c22404573977",
+    "b750e294ed9ec63c"
+   ]
+  },
+  {
+   "id": "2026-12-13-5ec7c744400d8afa",
+   "date": "2026-12-13",
+   "title": "以文明交流互鉴推动人工智能全球治理（论点撷萃）",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5OWWtxbTJSV1NBZ3VfRVlBUzhCYmJ4ZjgxT3VLakprNG4xX3RSRHVkU3NYakY3b0p5ZDc5cFZweFZTNFAtWFQ3c3Y5M2xWbWloRUgwdHNFSzVZNFprdS1fcFpmSTlQUG5JSTdadGRxWkU4WjZSMFpOdC1MUm1LQnM?oc=5",
+   "source": "人民日报",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "国际治理",
+   "regions": [
+    "全球/多边"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-13T22:13:14-07:00",
+   "keys": [
+    "5ec7c744400d8afa",
+    "667022d829f1d718"
+   ]
+  },
+  {
+   "id": "2026-12-13-6c33e8136155f66e",
+   "date": "2026-12-13",
+   "title": "Shanghai Party Chief’s Handling of AI Policy Played Role in His Downfall",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTFhiVUFnTGc5Y1g0YTBvVTBoUUFJWmZNbHljWnE2cDFSMHNsN2ZkUWxISTVsYk5tdUJ6Uzl0UEVCOEFWYVhSYjZESWRJRlZNUzBHaW1RaHBlT3p0ZFlxanpFTFMxY21XLUZtLWN3NTlXanZicWhnV29HQm9BTnFYRWQ1ZXM0eTh6OERNZ1pNWFQzY2xCU0V4d21kUUhjRUxQV2dxXzc0STZPMjhwR3c?oc=5",
+   "source": "WSJ",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "政策与标准",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-13T22:13:14-07:00",
+   "keys": [
+    "6c33e8136155f66e",
+    "a0c2fc5956a6bdfd"
+   ]
+  },
+  {
+   "id": "2026-12-13-b6a8724485b07cf7",
+   "date": "2026-12-13",
+   "title": "Microsoft President Calls on Congress to Move Faster on AI Rules",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZ3UybWVjbnNkQ1o3WW9tRTV5X1FyZnRQZ3hPZkRaY3MtRWtLZ0VRdW9OM1pZZnJNNWtyVWVsVTNEd0NiRFVLdGtrMkFYZFF1MzhLclpVM1hHZ0pIbDNseUxuZ0ZlLWZ6OGV2aW9jQ0Y3VjhlaXhMX3FhVFJOMEZrd1VsTGtxM0gxYzhXYWM0dGdNdEJUS0FwZ1NGajVWYWpXZUlDNHlEbi1WMFBicEtPeHhnOVNuZw?oc=5",
+   "source": "Bloomberg.com",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "美国"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-13T22:13:14-07:00",
+   "keys": [
+    "41adba6ccf37f30b",
+    "b6a8724485b07cf7"
+   ]
+  },
+  {
+   "id": "2026-12-13-b0686970a34d3bf6",
+   "date": "2026-12-13",
+   "title": "从知识生产到伦理责任：台州学院探讨人工智能时代的人文反思",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1IQmtFVEV4U3RPd2d2c0MyWDU1cU94bVVrSFpSeFdIMHVxVmFWbGJxVlhuVzRZNUVScXNnS3dHc3JqenlnYWxiNFhlbG9pRlByOTZqc3Rwd1RxSjBxdVpobg?oc=5",
+   "source": "ThePaper.cn",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-13T22:13:14-07:00",
+   "keys": [
+    "5820981281e868ac",
+    "b0686970a34d3bf6"
+   ]
+  },
+  {
+   "id": "2026-12-13-32c12c9b52fdcffc",
+   "date": "2026-12-13",
+   "title": "兴业证券王涵：未来AI竞争，取决于谁能提供更安全低碳的电力",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ZZlF0Yy00anE5UjdqZ1puMm00R2xJLUJGUkFQVlUycTVHNjhKemY0ZjczcjZrbmc5RzhLaXgwQWg4UmpJSkYtXzlMWDVpd2dJVUZwRk1GOEY2ZW9qNFVIYg?oc=5",
+   "source": "ThePaper.cn",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-13T22:13:14-07:00",
+   "keys": [
+    "32c12c9b52fdcffc",
+    "b4a4ec2b1097dae7"
+   ]
+  },
+  {
+   "id": "2026-12-13-0834a74947518f98",
+   "date": "2026-12-13",
+   "title": "多国网络攻击事件频发 AI安全引关注",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOT2k2enRGY0ExWlZfYi1HbUZQMFFnSXdBTFZ5WEVqSTVwSzktSmhTdzExQmZ0a2FOLVdfUkpDWDVGMVA0OE9CcXV1MnlVZlhPZEFraFRLVHRtWjhieWZlWi1fajJsOEJnU21xLW01cnZwdEFyc3BpallkeDU5SmNneg?oc=5",
+   "source": "经济参考报",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "安全事件",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-13T22:13:14-07:00",
+   "keys": [
+    "0834a74947518f98",
+    "d64aa8ed5d4cdfa8"
+   ]
+  },
+  {
+   "id": "2026-12-13-4e3613f8903121ac",
+   "date": "2026-12-13",
+   "title": "微软总裁呼吁国会加快推进人工智能监管立法-36氪",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5tOWlKdTFrUWd4djVxQ2pyNWJ5SndUT1Q4cjlfcUNwanRxbmN5R0c1d1dBcUpmSWZrWVNROVBFRzc4Tk1OWG5oMjJuMlJZdDkxa1c2VE9McFU?oc=5",
+   "source": "36kr",
+   "tier": "b",
+   "also": [
+    {
+     "source": "DoNews",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0wWDU5QWRMS1VtREZmMFhSMjJzN2o0Y3hyLVRXUjFzc21zdllsaU5Tb3ZkcFNEejNXSkEtNjJHSnBpLVM0Y01jd1daVThfQjYxai1ka3l4ZDJ4RTJuTWc?oc=5"
+    }
+   ],
+   "coverage": 2,
+   "category": "立法与监管",
+   "regions": [
+    "美国"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-13T22:13:14-07:00",
+   "keys": [
+    "4e3613f8903121ac",
+    "6e6e0f1ec7210b25",
+    "ae0d43c2d696cc69",
+    "cf7ed5ffc9ee71e6"
+   ]
+  },
+  {
+   "id": "2026-12-13-4d73f01163f63e6e",
+   "date": "2026-12-13",
+   "title": "Claude users’ biggest request is AI safety",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbUlXckxIYUo1SmJvb1FYaWZPUkFNaWo4U3J2YXlBWHBZcEE4VHZjcGNqTGkydmJIRHQyaURlZThTT1ZZcUhFMGlMNm5OSVcwUk9XSW5wMUR6d0ItN1Awa1kzWnhLcWV4Rk9KVFNLdm93d1NRTlUzUFhnODVMWnRpVjdR?oc=5",
+   "source": "TechCrunch",
+   "tier": "b",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-13T22:13:14-07:00",
+   "keys": [
+    "4d73f01163f63e6e",
+    "e8ea9d4c187c98e1"
+   ]
+  },
+  {
+   "id": "2026-12-13-455af9cbd0f992de",
+   "date": "2026-12-13",
+   "title": "微软总裁警告AI安全面临“完美风暴”：呼吁国会加快立法监管",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1Hbi1feEdpYmNoYzF3ZDdJUGh1dC1Xa2EzenJlU0Jza2tTT3NZaTdsWFVLb1VkQUJ0S2ZmMDFyelVQM3FaTXFpeFRfcC0?oc=5",
+   "source": "凤凰网科技",
+   "tier": "",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "美国"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-13T22:13:14-07:00",
+   "keys": [
+    "455af9cbd0f992de",
+    "4b0541be5620563e"
+   ]
+  },
+  {
+   "id": "2026-12-13-16155fa65e506e21",
+   "date": "2026-12-13",
+   "title": "美股讯号 | 微软呼吁加快人工智能监管立法，科技股回暖 ｜#美股资讯# #微软# #行业竞争#",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWWtyTkdwSEZfQU1qZ3E0MEJNRXFIV1dxUDNvd19BbkdvRENzOEIwMlE5LUdTZXVXcEp5N19tMGtFWmt3TF9ZZ2VTRURvWXN0aV9Wa1BzeUNOckhXcTBqWXJMVTh4Y1NkUVQ4UTVUM3lWTGpvWGV3YTBrN0VTZTNwaVdjcGp5TXFheDM0Rw?oc=5",
+   "source": "Sohu",
+   "tier": "",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-13T22:13:14-07:00",
+   "keys": [
+    "16155fa65e506e21",
+    "8965149346761523",
+    "c07f7af491a95c30",
+    "c5dc42dfb1f2431a"
+   ]
+  },
+  {
+   "id": "2026-12-13-0517332440123ba6",
+   "date": "2026-12-13",
+   "title": "“绞杀”开源模型？微软总裁呼吁美国新一届国会“加速AI监管立法”",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBWekxyemUxSTlaNUdSS29KT2tGSXBCZ29yUkVxMlRZWXBJTDRSSTlHU3RqODl6QXNYRFNfdGxTTVNXNmZ3S1gtQ3Y2VXF1cFJRamg5cGlR?oc=5",
+   "source": "QQ News",
+   "tier": "",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "美国"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-13T22:13:14-07:00",
+   "keys": [
+    "0517332440123ba6",
+    "d4e220d9f4f4e25c"
+   ]
+  },
+  {
+   "id": "2026-12-13-40e23aca4eb9b064",
+   "date": "2026-12-13",
+   "title": "Calls to deepen AI safety cooperation, governance",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Ea3ZMamZYVWg3dXc4dk1jVHlmdnhZWE8xazNqOUZreEpLMjRRLVNpdXU2SkNDWDBobDBtbmtxS2kxY2I5ellDSm5YZFlMNmpNTXFSSXFaVXdQUk9saWhFdlR1dGk5WGkyUGJ4UkpLWWlsa1hWR2U4alNjYllDdw?oc=5",
+   "source": "China Daily",
+   "tier": "",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-13T22:13:14-07:00",
+   "keys": [
+    "40e23aca4eb9b064",
+    "91c5886ca3a6c321"
+   ]
+  },
+  {
+   "id": "2026-12-13-6ffac20e93da7f7b",
+   "date": "2026-12-13",
+   "title": "Darktrace warns of AI governance gaps in retail cyber risk",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQclZrLVFvV1cwZ0JmU2x6X0VzM3loVjdLXzFFWGRVUTZmd1RZMjEwLUxENENaYy1fcGRhVGx2TVVZc2UzT1VIS2tRS0M3WXZTQldSY0hjZUVRVVJ2NlR5c2xWWGhvMDhLZUpNVlZfYktGS1dJX2RZOHFQa3pIVDJUNWhwMVY0ZXdmUW42RzFEdHhOSnRUaHVWVg?oc=5",
+   "source": "SecurityBrief Australia",
+   "tier": "",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-13T22:13:14-07:00",
+   "keys": [
+    "241117b340112177",
+    "6ffac20e93da7f7b"
+   ]
+  },
+  {
+   "id": "2026-12-13-1ef84b206f54bf7e",
+   "date": "2026-12-13",
+   "title": "Why India Needs A Robust AI Governance Framework",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeU45ajZnTlh4dWJlRDVOS0haWU1LQ1psSDVSUFAtTUF6RXUxVWowU3Y2WkZHZGJCaWV1bExoS2dQS2tOQ2lmZkw2cFFnZ1AxSXM5eFNTX1dmbUJKWHJBSDFUUVhic3VsR2ZjUFBjRTZtWFp5aW93X2J3QklMNXRGbHlDd0FJeTJ2LWJpdDNQUEFGR2hWb1VaeG10XzJRRGgteEJ0M3ZfNHdtNzRsR2ViMGRn0gG0AUFVX3lxTE9hZ28yYUZfbEh0WkRCMFJKemNJUi1pbjI4blpKYUo5WVZxWVczOTk5NThWQnZqSWJaaUlsLUtIQ0dMUzZtNXViTG8yMllvSzRlVUJfUF9vcy1ZMkxGTG1lMHN5SGE1SURHY3otOEVPQUwweUVIVWtTV2duVG1tTVoxMTVSc3VTLUZTTUxlTWJKTldSekxnZl9PeTVMeUlVVGV1LVpTYXFLak5yQmlaYzZrazJLcw?oc=5",
+   "source": "Rediff.com",
+   "tier": "",
+   "also": [],
+   "coverage": 1,
+   "category": "政策与标准",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-13T22:13:14-07:00",
+   "keys": [
+    "1ef84b206f54bf7e",
+    "dbb8346268ff77d7"
+   ]
+  },
+  {
+   "id": "2026-12-12-78624d4c7dbc1ac5",
+   "date": "2026-12-12",
+   "title": "AI行业治理竞赛：Anthropic股权捐赠与谷歌开源RSI框架的双重信号",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9NSjlIMUVzakF0NDhVVVI1SzFBcXA4dkFNb1R1aUV2djRJMEkyc1VHam1FMmFNZ1JVc2RiMGw2RFFtYmJ5ZWtWRFpqT29QTE1pVFExZmFJWHd6LW41U0Zv?oc=5",
+   "source": "CSDN",
+   "tier": "",
+   "also": [],
+   "coverage": 1,
+   "category": "政策与标准",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-13T22:13:14-07:00",
+   "keys": [
+    "78624d4c7dbc1ac5",
+    "d2aafb96fb71a6b4"
+   ]
+  },
   {
    "id": "2026-12-12-0e3b11f067a2269e",
    "date": "2026-12-12",
