@@ -1,6 +1,716 @@
 {
- "updated": "2026-12-14T01:16:47-07:00",
+ "updated": "2026-12-15T04:34:13-07:00",
  "items": [
+  {
+   "id": "2026-12-15-ed03e5428b1489bc",
+   "date": "2026-12-15",
+   "title": "G20 summit opens with leaders split on AI governance, trade and Ukraine",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUkV6QVI0N1hVaVhGeGE3dlFtTjF1TVZUZjNobDNSWGsxVm5DeUNyWC0wMGJhOXhHZ3ZzcFI0TEZYTXVFY0k1QmFrYUoxWTd0dFRiczM1ekVjQld4eUFfNUs3YTZZUE5Db0pFUmdQRzh2SHBmMjdHZ2Vaa3FrSEg1S2paZExkbnBoR3FOZnBfbm1nMGFGbFBBbFNrQjdFNkw0bUE?oc=5",
+   "source": "AP News",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "国际治理",
+   "regions": [
+    "全球/多边"
+   ],
+   "importance": 2,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-15T04:34:10-07:00",
+   "keys": [
+    "751459a9316e7966",
+    "ed03e5428b1489bc"
+   ]
+  },
+  {
+   "id": "2026-12-15-7f01fbe973345b1b",
+   "date": "2026-12-15",
+   "title": "Trump-Xi meeting, regulation of AI in focus on final day of G20 summit",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTzBQeS0xa2I5bGVDZTgwbEpMOENnQldVMkRDR1pWUDZGZ3lXdVg4d2lMdjh0Q19vR0tXMVlGT0duQWFzNWNKS3Z0cmZUWGFRRkhYbnU2YmZmeUNzLXp3UzFDQmJSRmJQSFozSllDc0FKRjFVVDlGd1lYN0F0NmVkc3JMaExBNi1qLXBBenZNSW5RUk1yR01aWklZWFMxNHY5X1hIVElyUUpPM1Z0ZjJia3NKVVXSAboBQVVfeXFMTmJ1cVlwRDBlRkZxb1VmNG1QTHBKaUc4N25OZ21ITVJCcmZlZGJFU0hDZVptcDd3T09KYV9CdWpWMXVNejItMEFCck5KNTBxQ1YxVlN1Tkd3QWdIMUFoS1pzemNMaWpOWXFBMWxxejRET2xPR2I4TUxNUHFfUU1wU0ZBbDhLOS1UNlBmY2E5MlpobVNuLWxIVmkwekFrWGFtRXBOVFVOVE9nVm5pSUwtRkZjUWNWN1RBYUl3?oc=5",
+   "source": "Al Jazeera",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "国际治理",
+   "regions": [
+    "美国",
+    "全球/多边"
+   ],
+   "importance": 2,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-15T04:34:10-07:00",
+   "keys": [
+    "7f01fbe973345b1b",
+    "f339f1baeabf81b6"
+   ]
+  },
+  {
+   "id": "2026-12-15-7f7c0a6c0df6807e",
+   "date": "2026-12-15",
+   "title": "Dangerous AI incident could be weeks away, warns PM",
+   "summary": "Andy Burnham made the comments after meeting AI bosses on the sidelines of the G20 summit in Miami.",
+   "url": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "安全事件",
+   "regions": [
+    "全球/多边"
+   ],
+   "importance": 2,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-15T04:34:10-07:00",
+   "keys": [
+    "7f7c0a6c0df6807e",
+    "81db1b762d449313",
+    "896d7ba737de03c1",
+    "cfb6977dc8d0dcbe"
+   ]
+  },
+  {
+   "id": "2026-12-15-abf3b0cedb4a659d",
+   "date": "2026-12-15",
+   "title": "英国竞争监管机构要求Meta向第三方AI助手开放WhatsApp",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBGVnhWZnlEVnc2Sl92Y2ZFQmFZRHFCcDNyZ3NReGtPLXlYd0VFUmFOYnA2SVFLYnBjcmN2aXZmSnBxV1BQU01MSDRUNjlqVUdTMi15SmVR?oc=5",
+   "source": "Jiemian.com",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "欧洲"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-15T04:34:10-07:00",
+   "keys": [
+    "9b2c079ca8ee2b09",
+    "abf3b0cedb4a659d"
+   ]
+  },
+  {
+   "id": "2026-12-15-74baeeed6c5f5f37",
+   "date": "2026-12-15",
+   "title": "British competition watchdog orders Meta to allow rival AI agents to operate on WhatsApp",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONEQ2X2VGQzl5S1NJajNsaElNUU1mRTVsWTc5NWQyY25hUVM1ZVBlQkxnRUF6cGhaZnB6QnNVUEtNQ1o0UVZ1RWI5UFlqUFJjaElmS015NFBQX3BDREUtbjFWRkVrWTIyTVBPb1g5UW41UXh0OEl6eXFKSHZ5TFdpUjI1ZEpVQ3ZhVF9zVy0taGR6dzh6TmFPeUZXTW5ob2hZNnBUb3NwTGttU1BIblc5TS1lMDg3YTdJWndRYk9SMA?oc=5",
+   "source": "Reuters",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "欧洲"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-15T04:34:10-07:00",
+   "keys": [
+    "685ea6096a78e5de",
+    "74baeeed6c5f5f37"
+   ]
+  },
+  {
+   "id": "2026-12-14-ff8a9df68aff19ff",
+   "date": "2026-12-14",
+   "title": "Mounting evidence shows AI is harming children's rights and safety, independent scientific panel finds",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQVG15UjN3R2tUWElKRzROSWQxVllvS3VfWUtRS0RQOEdoR1hHQ0IzQkFERU9iLXBlOUM5NGhiMTdfa0J0cTBwWDFYXzZmWnk4MXZWT0RfbEtubklkSkd5MzZIdGdJZ05oRXlIWjNycHVUd08tUzVyWEh0dkRINGFMMGN4MVpUNG8wSGw0NjZSUzJwOFM5cUpWY2VSVHNOZzEtMnJ4cWtjblFRU0NuTE1PcjhXT2FEV3FiUUZ6cXBWTDJaMXFIOEJTS3VUbXJTSW1JM2paNlluRU55TXhjZlJFMzRVanlNZjJHcW55UjlfMA?oc=5",
+   "source": "Welcome to the United Nations",
+   "tier": "official",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 2,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-15T04:34:10-07:00",
+   "keys": [
+    "693d37f3b43a53ba",
+    "ff8a9df68aff19ff"
+   ]
+  },
+  {
+   "id": "2026-12-14-9bf068fe79f03386",
+   "date": "2026-12-14",
+   "title": "G20多国领袖吁监管AI 英国拟促中美达成安全协议",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBxZXdFakg1VjRFc1VtZXBaRklNSG9FLWxsRUc1UFNhbFdDRVhCX2VPU2l5cUtGQVFxUjMxc3dFVGdkcXd0blg1VmJscU9pVFAwQXhqc2w0TUNUWWRkWnZEMFpBSS1reE82ZExR?oc=5",
+   "source": "联合早报",
+   "tier": "a",
+   "also": [
+    {
+     "source": "www.chinapress.com.my",
+     "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxNLU5WaW15b2xiVEQ1U1ByakV1bmwyeE53cGU3TWMweUdEUWpJTDVsSVd1TENaYnd6T1gzUFZvakNOU3B0a1B6SWlnNVpkVmxYcWpTamhMdUFHcm1wZllvelZySGdRMVVEVGxIRGxZSXBfN2FyNUlMTzVDUG9lTV9HUVZuVGpTS2Zjd1NMc2NqdkYtWmJDbVR5YjhUZlMwVzNlVW5CSzNTN2tlY1gwZWVoc0ZLUmRlcS1sczZ0cFE4Ymd4SmtmUWVaNkpYR2VRNkszMDFuOHNTN0tlbHc4bGRPSHV6Nl9sV08yM3FZbExKOVZFc0h3eTJMNlRGUzRoOVRlMG5qQ0FJaHlad2Z4UlRpbWx3VTFwMm5wWk4wbkdScDF2YUZoMExRM0pQRGItN3ZSVFZYNXhzTUxsdURiWXVyUmI4MUItS0VQSjRSaEhUR2tEZGFHc3c?oc=5"
+    }
+   ],
+   "coverage": 2,
+   "category": "国际治理",
+   "regions": [
+    "欧洲",
+    "全球/多边"
+   ],
+   "importance": 2,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-15T04:34:10-07:00",
+   "keys": [
+    "0fe1a5db5f00998c",
+    "19656029175c6976",
+    "9bf068fe79f03386",
+    "a783e46fd04177f1"
+   ]
+  },
+  {
+   "id": "2026-12-14-be500349a366eae9",
+   "date": "2026-12-14",
+   "title": "‘It was abuse’: Paris Hilton leads charge against pornographic deepfakes",
+   "summary": "The 45-year-old has recently joined lawmakers on Capitol Hill to urge Congress to pass bipartisan Defiance Act More than two decades after a former boyfriend leaked an intimate video of her online without her consent, Pa…",
+   "url": "https://www.theguardian.com/lifeandstyle/2026/dec/14/paris-hilton-sexually-explicit-deepfakes",
+   "source": "The Guardian",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "美国"
+   ],
+   "importance": 2,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-15T04:34:10-07:00",
+   "keys": [
+    "be500349a366eae9",
+    "d5585df4198fe4f0"
+   ]
+  },
+  {
+   "id": "2026-12-14-839e7261ff7090ef",
+   "date": "2026-12-14",
+   "title": "【G20峰会】卡尼呼吁控制开支 加强AI安全监管应对挑战",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBEWWJVRHlqc096cHVvdXY2VXNsUWc5TGkzUnF5S3pLT1VBMnRmUE54ZXFkZXdXaWxwNTFmVUo2dFJMbmFPa29Ja0VYTHFRN2Ew?oc=5",
+   "source": "VanPeople",
+   "tier": "",
+   "also": [],
+   "coverage": 1,
+   "category": "国际治理",
+   "regions": [
+    "全球/多边"
+   ],
+   "importance": 2,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-15T04:34:10-07:00",
+   "keys": [
+    "2319fca630b06799",
+    "839e7261ff7090ef"
+   ]
+  },
+  {
+   "id": "2026-12-14-e1c8f92caef26cc0",
+   "date": "2026-12-14",
+   "title": "Microsoft president joins growing calls for AI regulation",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWFJYU3J4WWVrUnNEMkRxNDA3Z0ZQeU8wX0NWTzVRMDV3cWt6WmhwUXpYWERvS1JHUGRzdF9TUnREWHM1dlBmdlpqbnZBQkJ6cUdLSEszVVJ4NWNNeEM3NXkxT1Y1dE9PeWtnQ2dpVEZuMUllNG5uN0xxUlBvbVRoQm03VmNSZDRaMWNBWC1QbG9EdmZlZkluYkRJc3c2X0F6Qnc?oc=5",
+   "source": "Semafor",
+   "tier": "a",
+   "also": [
+    {
+     "source": "NBC News",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZWRHRHgzOHp1c2pRYnlVSjVfM1N5Yl9tTW1acXVjcmNjOTV3dEJrY0NzWTNyM3VhSlp6NHRIRUVEZV9UYXBKYno4VnFBdkllT0NHYThqaTg0S3ludG9RQUtDUlBlQzRfamlNSGtiWElhTkJDMXlUajFUZVg1NWJWMVpBV0hBZjB6a1ZwRkZhYlNaQzRpSkpzeFloZDdFRzNpYTJjdlBRX2hhMW8?oc=5"
+    }
+   ],
+   "coverage": 2,
+   "category": "立法与监管",
+   "regions": [
+    "美国"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-15T04:34:10-07:00",
+   "keys": [
+    "a9f97a6a5e031b61",
+    "d184b1d789bbec5b",
+    "e1c8f92caef26cc0",
+    "e63ecd7780e74adb"
+   ]
+  },
+  {
+   "id": "2026-12-14-fae10a03b7160e34",
+   "date": "2026-12-14",
+   "title": "Lina Khan on the Right Way to Regulate AI",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYUg4aE9fdUhPLVpaNnBmaExiRlNndi03dTEzM1ltNmVYc1dCRzBFVkJ4VHJidHAyZi1fYkdQemtFYkxveUNBQjNOLUZfajFXdnEwZWdXYTFhWDZnaVRrblRlQkZQUktndm5QUjRFblFRaVc1NlE3ZkVOYXlhd2V4aUJjbndkNWQ1R0tFUEx4R1N2bDFLbFZn?oc=5",
+   "source": "Bloomberg.com",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-15T04:34:10-07:00",
+   "keys": [
+    "a3c45dee1407e6dd",
+    "fae10a03b7160e34"
+   ]
+  },
+  {
+   "id": "2026-12-14-238fe0ba5ba65e97",
+   "date": "2026-12-14",
+   "title": "AI regulation and Putin’s virtual appearance divide G20 leaders",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSkN0TnNoZWVJZkR5ZzRDVk5HYTRsOUFGV25sRGNScUw2TzZTS2ZlWHhxYzVES1psbDRuNUV5ei1FYVBHY3JCWTNNZUdZX2pRaFYwcFJFX1ZPLXFXZFk2VW1qNlozZXZHaXN4RDFaaVNxZ2EtWkRuc2xWY3Y3dVdIeTBaYXpZSnBBTUpRYmpZWlZybkpSM3pBQW5rdzVwR0xrVmRKekxDSjdjeUNuUkN6UTBpV2hILUdJQTQyb2FNU1lMUUhi?oc=5",
+   "source": "Euronews.com",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "国际治理",
+   "regions": [
+    "全球/多边"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-15T04:34:10-07:00",
+   "keys": [
+    "238fe0ba5ba65e97",
+    "98faa5777bca95db"
+   ]
+  },
+  {
+   "id": "2026-12-14-b82f3ad7e0b92439",
+   "date": "2026-12-14",
+   "title": "Watch Global AI Regulation Is ‘Inevitable,’ Says Ireland’s PM",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWXlaS1l3eTdMRmZ4ME9DV3oxZHpubEFHQW1nZkRKa1MzelRHQ1VIUTVSMjJsbVZWSmFLcXg0aTUyMlN4enNQWGJ4Y2w4OEhWcFU2X2x6RlB6SWktRDlQclZUanAwLUpkb202dXY0bHhWTDdyYVN3aUZMQWlYd3FDeVdtZnc1dUtKY01aenJDOFh1QWZjN0Q5VGZ5dGdEeGtYbVY0YjZHcUd0aXM?oc=5",
+   "source": "Bloomberg",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "全球/多边"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-15T04:34:10-07:00",
+   "keys": [
+    "a37b5c7534920cdc",
+    "b82f3ad7e0b92439"
+   ]
+  },
+  {
+   "id": "2026-12-14-48b2c315715f9baf",
+   "date": "2026-12-14",
+   "title": "GOP senator introduces bill to ban AI chip exports, investments in Chinese AI",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQd0hTSzNTQmNSNUZvMXI5d2Y1SmlPZ25MaUNDM2g0bEEyRXVvLUtBQXZ4NTJKRm9MQ0xiMHBSdWduSHByRWNxMndkandxanBRUGplRW5mdGxjUmZFVnUyTFJVdE4xUEEzTjV1Q0xwUlJJdmFnTjl6NWtkRVRsSVkzWU9uckhpS0YzYV9HMTJoTTljTTjSAZgBQVVfeXFMTnlob09WTnBGeV95VGpUWUJrcjhKZGY0OTZSdlZVLXE4R011RDEyLVpHMUdpb1lfRVdzbHBJZHZpbWdOU3F1a2QzNm5ST0ZOV0sxZ3RfbVI1dVJnU2VCb1lWb3A2YkJ6Ym1zYzNwWVJPaE8xODA4alhselNuWGZ1UTdGTjA4X1kteHlFemZyTlNLS3pVbmJlajI?oc=5",
+   "source": "The Hill",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "中国"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-15T04:34:10-07:00",
+   "keys": [
+    "3508f1fef2a36b08",
+    "48b2c315715f9baf"
+   ]
+  },
+  {
+   "id": "2026-12-14-78f653a21efa1d74",
+   "date": "2026-12-14",
+   "title": "Europe Looks to China’s Xi to Manage Global AI Risks Together",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZ2w4ejdMUkxtQktET2ZMdjdZbDcyYTBVY0ZpNm5OVHZNSmdYQlRPa1VZd3RpeTN0ZmdHbkdoTTlyRHFYOWZZblp3X1h4NEhYaGpwNzBFY1hfRmpxQ1JfaVVfZURwUEpDN3dyVWNWU20xMDg4eHBMZTR3RlpNQmhKbDFieDh3U3F1b1llQlhUQ2c2ZzF6Z2FSSGVKclVSUWdyakM4ODlhUGtkRU5GMGNPNWEySVY?oc=5",
+   "source": "Bloomberg.com",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "中国",
+    "欧洲"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-15T04:34:10-07:00",
+   "keys": [
+    "78f653a21efa1d74",
+    "ba8428d6084a3ccf"
+   ]
+  },
+  {
+   "id": "2026-12-14-3a88e1d11909b691",
+   "date": "2026-12-14",
+   "title": "Worried About the AI Boom’s Risky Financing? Fix the Tax Code",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOOXd0RThEOTZIemc3LXVmb0NrWFR3OHc2SVZ2RzlCb0xwcU9JU0VyOWFReVhuSWNsSFZyU0t6alR3c1hPeHY5elJLckJsQ0w2VjBSZmJCWWtkcEo1Z0ZESUs3SV9qUGNka2JLempCcGxmVHZQdlRkaUoySGdHYWhiaHdwM2ZfOTZyOWVzdzgtRWZRQzUzTW5OMXE1UjFZejlaNnVtUzQxUVdFZ3VaVk1oOEppd0lVaHR4VV9RYkdIbFNBZVU?oc=5",
+   "source": "Bloomberg",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-15T04:34:10-07:00",
+   "keys": [
+    "3a88e1d11909b691",
+    "e695511857a1f334"
+   ]
+  },
+  {
+   "id": "2026-12-14-0ad5a7da3cd13208",
+   "date": "2026-12-14",
+   "title": "Cloudflare Signs $8.6 Billion Computing Deal With Top AI Lab",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPX0VaX19hZGVIVXBaX0tTV192d1hCS1BUM0lsSVVMWXNwM0V1LWs5RldLaG1jNlpXQ3lKNVVKNHI4ZVZLeHkwcVlzYm1iaDYwamVlRTFVeXh6RjRYSlpvOFUyQ2dMTVdXVEVaSE1rUElqV1NOQjhpakRWcUJaRk9tYllHSk9MbzdnVUJTdWhxcXJyUkcxVlp3Z1dDdFJGRFE5dk1RUWpHdi1QWkFVLVNiSmZB?oc=5",
+   "source": "Bloomberg.com",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-15T04:34:10-07:00",
+   "keys": [
+    "0ad5a7da3cd13208",
+    "4ea257f22248721c"
+   ]
+  },
+  {
+   "id": "2026-12-14-af74c4af4b20cc68",
+   "date": "2026-12-14",
+   "title": "\"You're my favorite 11-year-old buddy\": New study exposes AI's child safety gap",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1QRnItUUhic2VjeVQwblVWazFoRTVPamNablFlUzktM3U3eDFxZ29icnFIUVltZjE4aV9VMmxBLUs1dm9pTGlUa3JjempSa0VkUVpYanhBXzBHTWNlal81UV9jUzB3RjJjd1N5aUdDQklkT1NzcjRNN2RB?oc=5",
+   "source": "Axios",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "安全研究",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-15T04:34:10-07:00",
+   "keys": [
+    "6e1565cf6fa0460c",
+    "af74c4af4b20cc68"
+   ]
+  },
+  {
+   "id": "2026-12-14-cf7afd2aae14d8ff",
+   "date": "2026-12-14",
+   "title": "Exclusive: OpenAI plans new Texas data centers on land owned by billionaire fracking family",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaGNCdGF6eF92MGdKUmZRQ2ltMlpoV2J6N2ZIdmJncHU4MlFjcGM3c3gtZUlxTnQ1WTc0NWVsTThudHRhNG40OW9VMXdvNFN6X09zcmNhOXFnRDJ4TW1oOElWbzlFWFRMTDZKaXc0TXpVWTlnci1KVDZCVHphdnZfWldDREJPQ3k0TExta3d0V1p0djhrc0xCRkZYbDh3NHJqNFdZdHJ2S1liYkpwU2lWVHY2X3RwX3h0UGRSVjRFcGo?oc=5",
+   "source": "Semafor",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-15T04:34:10-07:00",
+   "keys": [
+    "a90d758c43377525",
+    "cf7afd2aae14d8ff"
+   ]
+  },
+  {
+   "id": "2026-12-14-7fd55ec0f7a39782",
+   "date": "2026-12-14",
+   "title": "Anthropic CEO阿莫迪：AI能破解现有加密，但下一代模型可以创造更安全的密码",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1iZnoxV0hBZlNhVC1CcDJuQXBKSEk1UFR6cE50N2tGbm1kaU5lQkVJVDhQaEZvRklMSVBsQmZ4NmRPc0lHaHVucEJTeDZzSWdzaTVLLVA2QVNhVXphRWhNcg?oc=5",
+   "source": "ThePaper.cn",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-15T04:34:10-07:00",
+   "keys": [
+    "7fd55ec0f7a39782",
+    "9b195792504dafd2"
+   ]
+  },
+  {
+   "id": "2026-12-14-7c82c86bddc28e9a",
+   "date": "2026-12-14",
+   "title": "人工智能安全评测联合实验室在安徽揭牌",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1jZXhzOEl2ei1SRmFLelk5VzRLeUhCNzh4MmtmOHAtUURfcjFxQVZ5MkkwblR0c0VMUGczUG5iUlFGcFNpVjFBVXVYRnhuM1ZQUUNldkppMkxibF9fTm1VSFU1TW9vcWFPUVE?oc=5",
+   "source": "中国新闻网",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "安全研究",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-15T04:34:10-07:00",
+   "keys": [
+    "7c82c86bddc28e9a",
+    "8ff008ef8eba775e"
+   ]
+  },
+  {
+   "id": "2026-12-14-6be9c394e0220aaf",
+   "date": "2026-12-14",
+   "title": "Senators Introduce Bipartisan Bill to Regulate Advanced AI",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPOWtndk12bFhIRmJYa1pyT2QwTzJ5ODVaVS1jaGg3VVE0QUtJd1ExRFpDSVRValhYNks4MEV0czRta1M2aFBwMzFsTktSaTZUNUZod0lXaXhrX1lvNDBhRHVaeGN0eDUyeDNZMVdsa3FPakV1V2hUeERzb1FVb2p3NTNsaFU5LXQ2SlBnZERUb2wwR0NHLXN4VXFBeXY?oc=5",
+   "source": "The Information",
+   "tier": "b",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-15T04:34:10-07:00",
+   "keys": [
+    "4be9b3ed6b605a50",
+    "6be9c394e0220aaf"
+   ]
+  },
+  {
+   "id": "2026-12-14-5d1d360e21e594dd",
+   "date": "2026-12-14",
+   "title": "US House subcommittee hearing foreshadows 2027 policy debates on major AI, cybersecurity needs",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOLS1OSHJRaDZkVU5JX0tzaWV5T0Faa0dMN1lqNGZZSlJWQmFVS0pNZDhYQ3hEMVo5X3Jkb0NnNFNnYkRBNGh3R2gtYXUxU1A0S2dVMDZUVXdqZVVzWUNzMjVUa1pfWEZNTWg4bHhnakUwQkxUY01TNEhMX2owU3dHOUxIV1d1aXJQZHFIaFBFZTlyNDVtVFpXaU43UV9ZT2JhYUZCUE9lTWpJUmM0NFJFX1NDaTVGSkJW?oc=5",
+   "source": "IAPP",
+   "tier": "b",
+   "also": [],
+   "coverage": 1,
+   "category": "政策与标准",
+   "regions": [
+    "美国"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-15T04:34:10-07:00",
+   "keys": [
+    "5d1d360e21e594dd",
+    "b6cdf689f1ec6ee2"
+   ]
+  },
+  {
+   "id": "2026-12-14-4c8c41c189d59500",
+   "date": "2026-12-14",
+   "title": "SCOPE: LLM-Driven Scenario Simulation for AI Impact Assessment",
+   "summary": "AI Impact Assessment (AIIA) has become central to trustworthy AI governance, yet remains difficult to operationalize at scale.",
+   "url": "https://arxiv.org/abs/2612.21973v1",
+   "source": "arXiv",
+   "tier": "b",
+   "also": [],
+   "coverage": 1,
+   "category": "安全研究",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-15T04:34:10-07:00",
+   "keys": [
+    "4c8c41c189d59500",
+    "f048087609ef5101"
+   ]
+  },
+  {
+   "id": "2026-12-14-31de8a0f8733c6ce",
+   "date": "2026-12-14",
+   "title": "Anthropic拒绝向英国议会提交完整AI安全报告-36氪",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1MeUFHR0pzOGlTVjlpeEdNQ0Z6cWJ6NF9EcXppT1Zrd2ZYNzVCNi1Bbk9vWC1GQi1wQXRES3dCZEZHOTNFbHViSENfYnZBUVJOOG4wNUZ0c3k?oc=5",
+   "source": "36Kr",
+   "tier": "b",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "欧洲"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-15T04:34:10-07:00",
+   "keys": [
+    "31de8a0f8733c6ce",
+    "776d9ea6e9b79d0b"
+   ]
+  },
+  {
+   "id": "2026-12-14-1f6d4b449a184f30",
+   "date": "2026-12-14",
+   "title": "密码破译、模型成精、操控人类，聊聊AI安全与人机共存的未来",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBWQVBDbG0xOTBodFhVM0lUd1ljcXJua012ZGYxRFhZRHBOTVhVUENYcEp4cXRhOGh0ZUVDbFFtTl84OXdQSXhtV0NuY1hvZw?oc=5",
+   "source": "36Kr",
+   "tier": "b",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-15T04:34:10-07:00",
+   "keys": [
+    "1f6d4b449a184f30",
+    "ef6e74bbf5b32172"
+   ]
+  },
+  {
+   "id": "2026-12-14-33586f8c7f930120",
+   "date": "2026-12-14",
+   "title": "Saviynt predicts AI governance & agent oversight surge",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZXpYYUoxeWpPbWdkUUtJLTUtSFJFY2FsMHJuVW9ENDlqQ2V1VVVrMEo3c3M0MzB2RFI0cEVLMEdtT2dPSlZDNElZY1ZnNmpBTDROWWxDeUFVTDVzVFM0eHpmNU1OTXZJLUUxVVJYaFMzUWpZd1EwdXNxYTBuaTM4NVlqZ05UMEtXMFNObThISmk?oc=5",
+   "source": "SecurityBrief Australia",
+   "tier": "",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-15T04:34:10-07:00",
+   "keys": [
+    "33586f8c7f930120",
+    "c3f91b653c077760"
+   ]
+  },
+  {
+   "id": "2026-12-14-0f2c17ccd5acbcf2",
+   "date": "2026-12-14",
+   "title": "UK seeks global AI regulation pact. Burnham warns of risk of major incident within weeks",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOTmFlQjlvUjVweWQzUzZWczB4RXd1TW5yN18tZkUteEVkT2VqOE9Pb0h5SHFQLUpXTko2VGRuamxTTmt0eEFPa1o5VGxtV2tZb0U5Wjd6WVRNUXZhTnY0VTd6SUUtakJKS0MwYTVHMk01eEcwWTRYMlBWQWZKdklkWTVuMVNmWmhhQkNQQ3lpSlhLMlhJTzNsSmhmQ3FXSjlHbkk2Skh2Z3NzM2E4SEFqVllFM3ZOaUZqRW5kSTJ5cUhQZE5BdEVFaFV4N2tLTzA?oc=5",
+   "source": "Plataforma Media",
+   "tier": "",
+   "also": [],
+   "coverage": 1,
+   "category": "安全事件",
+   "regions": [
+    "欧洲",
+    "全球/多边"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-15T04:34:10-07:00",
+   "keys": [
+    "0f2c17ccd5acbcf2",
+    "99eab54d43ad4df4"
+   ]
+  },
+  {
+   "id": "2026-12-13-b4c5833353e4777a",
+   "date": "2026-12-13",
+   "title": "广州3万家餐饮服务单位接入“互联网+AI监管”平台",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBOSkM3a3A1dm9EUUhOWXkwNkJFbl9Zb3ZQcEZUbnZBZU83WVlBa0lsMjdOWHRvTmlydi0tLXczMFFUZG1fYVZ6UmJZQklOb1UtLVpFb1NEQm5BU2NaREktNmVjVnNEUmgwU2QyV2Jpbjk3cHFr?oc=5",
+   "source": "广州市人民政府",
+   "tier": "official",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "其他"
+   ],
+   "importance": 2,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-15T04:34:10-07:00",
+   "keys": [
+    "625bb0970cc82c8c",
+    "b4c5833353e4777a"
+   ]
+  },
+  {
+   "id": "2026-12-13-f115cb81436a05b4",
+   "date": "2026-12-13",
+   "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+   "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+   "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+   "source": "OpenAI",
+   "tier": "official",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 2,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-15T04:34:10-07:00",
+   "keys": [
+    "30a3f80ddde1d592",
+    "f115cb81436a05b4"
+   ]
+  },
   {
    "id": "2026-12-13-7330a85a6cea644b",
    "date": "2026-12-13",
@@ -22,6 +732,94 @@
    "keys": [
     "7330a85a6cea644b",
     "e689175a72359b28"
+   ]
+  },
+  {
+   "id": "2026-12-13-4e3613f8903121ac",
+   "date": "2026-12-13",
+   "title": "微软总裁呼吁国会加快推进人工智能监管立法-36氪",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5tOWlKdTFrUWd4djVxQ2pyNWJ5SndUT1Q4cjlfcUNwanRxbmN5R0c1d1dBcUpmSWZrWVNROVBFRzc4Tk1OWG5oMjJuMlJZdDkxa1c2VE9McFU?oc=5",
+   "source": "36kr",
+   "tier": "b",
+   "also": [
+    {
+     "source": "DoNews",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0wWDU5QWRMS1VtREZmMFhSMjJzN2o0Y3hyLVRXUjFzc21zdllsaU5Tb3ZkcFNEejNXSkEtNjJHSnBpLVM0Y01jd1daVThfQjYxai1ka3l4ZDJ4RTJuTWc?oc=5"
+    },
+    {
+     "source": "IDNFinancials",
+     "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxNakhxVUZSTjNwMEkzNXFKOFRzWENKQVpZUWczYV9VNHJhTHVTa3lQRmVNbUFIb0VNcFBBOHhFTVZmTXE3cll2RlpDZXlWNjJCNHFtRUdjRnhadEFmV0Rpa2ltYzJFVnFOVkZUMmNSWmZsS2ZqTzl0TFU2X0RBUXdRb0wyenV6cHh3QndpNTlTQUhnMDZ1OTFTdF9TazZ1Q3VDVmM0UkZxXzRDN2tkejZJeFUwY3g2LWUzSElWZXloa29ha3lISjlabHBudGVZSWRlYmwzTWtfTlhBZU1meWlCd2l5UVR4NklHWVZIejltaHl1NnB3VUVYZWhzbDVGMldVT0tsRnVhRWY1X2tlZ0I4eTBHODFKQjBHbTJIQWZpZ1lsNUlKM0JvQ0JCeDU4eVktZHU1UVpNcTJweUdVYk1UZXJDTW9uRDA?oc=5"
+    },
+    {
+     "source": "remio",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRl9naGM3NkcxdnZDaldGaHc2WEI4YWVJUnZQa0h2SERNUHB3bXFxazJlSWdYenZnenVBTENmaGNDOEdhMS1KT3lQSXdaODB2ajRnaEhMMUZnVHR2T01qTzVVdTdqR1RGa3F0bXk1UVN3TmNpaWlQTElKTnVvUmdNYVVaOEQ?oc=5"
+    }
+   ],
+   "coverage": 4,
+   "category": "立法与监管",
+   "regions": [
+    "美国"
+   ],
+   "importance": 2,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-13T22:13:14-07:00",
+   "keys": [
+    "4dbcdc87d0d3fa7b",
+    "4e3613f8903121ac",
+    "5bbaf7f9a1f87cf7",
+    "6e6e0f1ec7210b25",
+    "ae0d43c2d696cc69",
+    "cdc8f46b27fb0db6",
+    "cf7ed5ffc9ee71e6",
+    "dc3bac326a59a9e0"
+   ]
+  },
+  {
+   "id": "2026-12-13-1ebaf3439d285ba8",
+   "date": "2026-12-13",
+   "title": "Anthropic CEO Says None of Its Models Are Too Risky to Release",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVVpWd1RKZjRrNl9RMjVVbm1vMlJhSFJiTnZ4dGthVE5IM1JKWEE2QXQ5TWR2dHVHZ2NTcGVENklCTjJGWmNTVWZ1TGFfeWVPX0JCbzVJVXI5VGlaVUJfNW96MnNQZUtQUlQ3bUk3Wmh0M1BQbkh0YkJyS0M1b2dDbEhiSUNRN19xX1ByelJBWkxvM0psZ0I2bVlzS2t4SUZpZnR2S0dfUENLdHRkLUZsSWRsTQ?oc=5",
+   "source": "Bloomberg.com",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-15T04:34:10-07:00",
+   "keys": [
+    "1ebaf3439d285ba8",
+    "4b6865f8061fb160"
+   ]
+  },
+  {
+   "id": "2026-12-13-44ed1859d903b986",
+   "date": "2026-12-13",
+   "title": "Anthropic CEO：AI灭绝人类的风险远低于10%，这件事取决于人类一连串的抉择",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5NcGJnSGt4UHk3S2pIOTFiSGN1cWNhbVd5NkZlOUUtaUFBdEFxR3pPem9fNDAtOGV2ZkRHYWRZbWFSMTZ4MkdHLXNacXdaNE5aM01tMTl1ZWp3UE5oREh3RA?oc=5",
+   "source": "ThePaper.cn",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-15T04:34:10-07:00",
+   "keys": [
+    "29823c61c57a0a87",
+    "44ed1859d903b986"
    ]
   },
   {
@@ -486,36 +1284,6 @@
    ]
   },
   {
-   "id": "2026-12-13-4e3613f8903121ac",
-   "date": "2026-12-13",
-   "title": "微软总裁呼吁国会加快推进人工智能监管立法-36氪",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5tOWlKdTFrUWd4djVxQ2pyNWJ5SndUT1Q4cjlfcUNwanRxbmN5R0c1d1dBcUpmSWZrWVNROVBFRzc4Tk1OWG5oMjJuMlJZdDkxa1c2VE9McFU?oc=5",
-   "source": "36kr",
-   "tier": "b",
-   "also": [
-    {
-     "source": "DoNews",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0wWDU5QWRMS1VtREZmMFhSMjJzN2o0Y3hyLVRXUjFzc21zdllsaU5Tb3ZkcFNEejNXSkEtNjJHSnBpLVM0Y01jd1daVThfQjYxai1ka3l4ZDJ4RTJuTWc?oc=5"
-    }
-   ],
-   "coverage": 2,
-   "category": "立法与监管",
-   "regions": [
-    "美国"
-   ],
-   "importance": 1,
-   "lang": "zh",
-   "addedBy": "auto",
-   "createdAt": "2026-12-13T22:13:14-07:00",
-   "keys": [
-    "4e3613f8903121ac",
-    "6e6e0f1ec7210b25",
-    "ae0d43c2d696cc69",
-    "cf7ed5ffc9ee71e6"
-   ]
-  },
-  {
    "id": "2026-12-13-4d73f01163f63e6e",
    "date": "2026-12-13",
    "title": "Claude users’ biggest request is AI safety",
@@ -676,6 +1444,52 @@
    "keys": [
     "1ef84b206f54bf7e",
     "dbb8346268ff77d7"
+   ]
+  },
+  {
+   "id": "2026-12-12-7f0d7827f35a3c67",
+   "date": "2026-12-12",
+   "title": "AI Agent Governance with Formal Verification",
+   "summary": "Institutions deploying AI agents built on large language models (LLMs) need assurance that their rules are followed.",
+   "url": "https://arxiv.org/abs/2612.19882v1",
+   "source": "arXiv",
+   "tier": "b",
+   "also": [],
+   "coverage": 1,
+   "category": "安全研究",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-15T04:34:10-07:00",
+   "keys": [
+    "7f0d7827f35a3c67",
+    "febbea0fc511746d"
+   ]
+  },
+  {
+   "id": "2026-12-12-5435bb639bc3bb24",
+   "date": "2026-12-12",
+   "title": "Aspirational Safety: Appraising OpenAI's Safety Case for Frontier AI Training",
+   "summary": "Frontier AI safety cases are moving from sketches to practice. A safety case is a structured, evidence-based argument that a system is acceptably safe for a defined application and environment.",
+   "url": "https://arxiv.org/abs/2612.20208v1",
+   "source": "arXiv",
+   "tier": "b",
+   "also": [],
+   "coverage": 1,
+   "category": "安全研究",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-15T04:34:10-07:00",
+   "keys": [
+    "5435bb639bc3bb24",
+    "cc1b302315919cb5"
    ]
   },
   {
@@ -1157,6 +1971,29 @@
     "888c9de8d1a5ae78",
     "a979cb555cb416e3",
     "b39618fddddb163d"
+   ]
+  },
+  {
+   "id": "2026-12-11-454229fa1f4c15e0",
+   "date": "2026-12-11",
+   "title": "Keep in mind: Can LLMs imagine object relations without speaking?",
+   "summary": "Humans can imagine relations among objects without verbalizing them, our working memory can hold three to four objects without verbal support.",
+   "url": "https://arxiv.org/abs/2612.19642v1",
+   "source": "arXiv",
+   "tier": "b",
+   "also": [],
+   "coverage": 1,
+   "category": "安全研究",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-15T04:34:10-07:00",
+   "keys": [
+    "06d98bac584542cf",
+    "454229fa1f4c15e0"
    ]
   },
   {
