@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T04:34:13-07:00",
+ "updated": "2026-12-15T07:26:18-07:00",
  "items": [
   {
    "id": "2026-12-15-ed03e5428b1489bc",
@@ -71,6 +71,175 @@
     "81db1b762d449313",
     "896d7ba737de03c1",
     "cfb6977dc8d0dcbe"
+   ]
+  },
+  {
+   "id": "2026-12-15-1cf9e2227879a575",
+   "date": "2026-12-15",
+   "title": "OpenAI拟推动设立美国联邦及国际人工智能监管机构",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE52bjl3ektONHlvLTZVREFDMFpESUpWSGR6WTVkamtNc19yN2JSTjRLUXhDME5DMEJrX195X0MyLV9sMW5paVdDekV6cWlVY0FmOUhVTUJhUVA?oc=5",
+   "source": "Jiemian.com",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "国际治理",
+   "regions": [
+    "美国",
+    "全球/多边"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-15T07:26:15-07:00",
+   "keys": [
+    "1700e41cd3888fb0",
+    "1cf9e2227879a575"
+   ]
+  },
+  {
+   "id": "2026-12-15-949696f423bcf97d",
+   "date": "2026-12-15",
+   "title": "AI regulation set to dominate Trump-Xi meeting",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdXdOM2lBb2ZlYVRZcVlIRTJlT1RqSUJPb1E3TTVqNFZILVZ2VG94aU12NlFtd0E5YzNRRjFfcmtnUmI1dzE4RHVrVGw4ME93WWpSNy1XcDNoUHh1ZjVpUkdPZndHMlplalpBX0tQT0J5S3ExakhVUFpaQ3JoUGhmOC1QWGlIaHZVcm9rUjFVcHZaR1k?oc=5",
+   "source": "Semafor",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "美国"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-15T07:26:15-07:00",
+   "keys": [
+    "949696f423bcf97d",
+    "d7072ea40a1998b8"
+   ]
+  },
+  {
+   "id": "2026-12-15-bad1840eeda83621",
+   "date": "2026-12-15",
+   "title": "英监管机构下令Meta允许其他AI代理使用WhatsApp",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAtRzg2VTBjUnNBdTZveFd4VTlXU0pzeEVZTmtObmVmWERqU1JmRHhfQUt5LWM1N2V1VWFRRWhLbFVmZlRiOFJoY21fdFc4RDJpbURYMnVPZXZHWXRISnBOYzZJTzJWQ1ZPN0dv?oc=5",
+   "source": "联合早报",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-15T07:26:15-07:00",
+   "keys": [
+    "bad1840eeda83621",
+    "f09c343ac73ca5fd"
+   ]
+  },
+  {
+   "id": "2026-12-15-3c62d154b030437e",
+   "date": "2026-12-15",
+   "title": "AI时代个人资料外泄风险叠加数字身份安全如何保障？",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBMQzRGTTJraVNkUFl3Z0l1dkVjOEc0WWVUaGlkY1FIQjlFWllCLUU2UkVTSFRPRGdWckUzMEdjZDgyYlZ3eWpxS2ZySDZZZUI3SHFHbk1WcHZnd1RWUDZIREZ2cnc?oc=5",
+   "source": "财新",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-15T07:26:15-07:00",
+   "keys": [
+    "3c62d154b030437e",
+    "94d0dc9d6490c628"
+   ]
+  },
+  {
+   "id": "2026-12-15-7639ad8ad80b7d25",
+   "date": "2026-12-15",
+   "title": "COMMENTARY: Spiking cyber defense costs risk eating AI's lunch",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPX3JoZWZpSTFlbVJiUEpwZHN1ZnhPbDBRRmRGM3M2Qzh2a2hZeGpwX1RPVTJlVlRiS3F6Ti1Pbi10NlU1T3B5eGprNEpyQUFzQmpMLXUwNWRYM252NzF0eW5XaGFQV0FjSXF1SlhheHI2RElTQTJxWVFJckhHUEthWTg1SDNKQWo1MUVtZHR0RDB0SFoxMDF0UUhLd2picXdkeERpX3Bybk5hSHNPNkhFcDkxNnJIZjYwV2c?oc=5",
+   "source": "Reuters",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-15T07:26:15-07:00",
+   "keys": [
+    "7639ad8ad80b7d25",
+    "bd92d7d453127842"
+   ]
+  },
+  {
+   "id": "2026-12-15-fe777e181d999196",
+   "date": "2026-12-15",
+   "title": "OpenAI提议成立AI联邦专责机构 推动全球安全监管",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxPMHdUdFRDS1lTWmd2RnVKbUVPaXRUMFBTRVlmZTFBR0RtdjlSdFpRaDhyQTlaY0ZScmEzc0FxUFJFNlY2LTRvcXY2dGtHSE1Ea1E2VkY3c1BzSG9OcllZdmJKVGlURGxybjNpVDRmaURKSlhER2FOQnJsWFEyNkprWWlXTWtQNlZoY1c1TXEtdFB3bVd6UDd3TFduUnUzMWhxc2x0V1lsS2JxSXpsUEJFR2VBWVRESlV6ZVRLZUZzVy1JMHBMMEdGUnBTQUgxb01RZ0dlWldFMlc5dzAxS2JOaE5obTZqTWctQzkwUG5qUkVLZFVTanN1bXlpWlFrYnpDUUJKOHpGLVJOOXg5alkxeTIxeE13R0laM1c4OGZUVzYxSmZ0ZjE5TWtWdlYzbXVMZzlyek1zWURkLUw3VnN4djU5NA?oc=5",
+   "source": "KLSE Screener",
+   "tier": "",
+   "also": [
+    {
+     "source": "e南洋",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE14VzJYODBaMlBQd2w4eUVHYUFqTm5XNkw5c2pjdUJvQ2VNS2VhNnlUU3dCN1RTWFJ3UEVfVWk5a0VxMDVJSVE3RHdoSU5nT3lKNWFvS05qOC1EVnhsd08yY0gzUQ?oc=5"
+    }
+   ],
+   "coverage": 2,
+   "category": "立法与监管",
+   "regions": [
+    "全球/多边"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-15T07:26:15-07:00",
+   "keys": [
+    "2c5b99d521f75b86",
+    "660065eb5bd07921",
+    "c2f14ffe4b5a9eda",
+    "fe777e181d999196"
+   ]
+  },
+  {
+   "id": "2026-12-15-5e3a44929c439e0f",
+   "date": "2026-12-15",
+   "title": "Gartner Finds Only 41% of Organizations Have a Formal AI Governance Framework",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOalE4c1ZVZWlGMFFHcmtFUGdpdU8tM1NZbkxjV0x4V0RuekZTbm1ISVBwcWdHNnY5OFM3OERJVlZES3h3Vnp0VHNqbktiNjJWRzFRbnpDdDRkam1vd2xIUXlpLWVLN0w3TC1rekEyN1RDR1hmaGhpa1oxMzdna1QtMm1NV0tpVE5BWTF4c180aUtVM0VPREpvQ29OM1RKLUhJYW1QR0haTjVoNUN5RUg0?oc=5",
+   "source": "CDO Magazine",
+   "tier": "",
+   "also": [],
+   "coverage": 1,
+   "category": "政策与标准",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-15T07:26:15-07:00",
+   "keys": [
+    "3838677ce07c16bf",
+    "5e3a44929c439e0f"
    ]
   },
   {
@@ -217,6 +386,52 @@
    "keys": [
     "2319fca630b06799",
     "839e7261ff7090ef"
+   ]
+  },
+  {
+   "id": "2026-12-14-27a8dd96d45a592b",
+   "date": "2026-12-14",
+   "title": "China law firm blames lawyer’s exhaustion death on AI-fuelled client harassment",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQRHoteUpwTGpoUGtqVC1DZjB6Ny1xRXpCWHFIVEZ3M0J0MEJDTVRnYVBQWkJLeDkxN1JTbVh6U0tBZUZsc3RSOGIyZ3hVcmVpeEpNOFNiRThWU0FQZjFPU3VrdWtlc0hKN2R6ZGI2S054bS12WWNGWEtEUWhFTW9SdWstVXZSbm1sQW1RN2xIOWZJWU42cHRsRWNieF9kLWl4V1YwZS00VlBDeE5UUEM3Y0xlOG40Z0RfY0RRSy1XNHhWY0xuVUlKWlM3Ylh4Y3JzQmhoWkdDUnI1azlJNFdwNmx6WmRRNFJXdlYwcmN4OA?oc=5",
+   "source": "South China Morning Post",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "中国"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-15T07:26:15-07:00",
+   "keys": [
+    "27a8dd96d45a592b",
+    "b6b2df0d14b4d4a4"
+   ]
+  },
+  {
+   "id": "2026-12-14-a9ce6b9cebe226a4",
+   "date": "2026-12-14",
+   "title": "新石器发布行业首个L4无人车安全智能体\"玄武\"，升级规模化安全运营体系",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5YcVBNLXlxVzJCeDZZekpOc3hPTUNDVlVjRS0wLTFVWlpHamFsVWZWZFJhbnFYdFhNYmtrZlM0eEdOa0RSYk1FalhhV3FHV3JYcDNpcmFLb0w?oc=5",
+   "source": "Jiemian.com",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-15T07:26:15-07:00",
+   "keys": [
+    "99c6055d0f55e707",
+    "a9ce6b9cebe226a4"
    ]
   },
   {
