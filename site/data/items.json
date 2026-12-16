@@ -1,6 +1,53 @@
 {
- "updated": "2026-12-16T00:04:50-07:00",
+ "updated": "2026-12-16T01:50:57-07:00",
  "items": [
+  {
+   "id": "2026-12-16-9dad030681add1e9",
+   "date": "2026-12-16",
+   "title": "Argentina’s Milei rejects AI regulation at G20, backs Trump’s stance",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZ1BUTjRsTkZITGFORmhPV2pmeHFNbXRfMkYwVW1NQzZ1ZkhEVkNmMEVtZVdvM1l4c2djTGpzenh4TUZZeTZSQkd3Nm96Zmxvc0JWQXk2VHVBb2N5UE04NmdKNGozbEVUbWxrZ01Pb0tVYmpKMUtHTXhjby1rRzdmcHdfZWtIaF8zak1iOWNRTGpMSUhtT2FCclN6VXEwRXBJMEgza2dZclBqdWhvaS1UenlSeTVvODV00gG-AUFVX3lxTE54OTVwOHFjQ3pYT1MzNUdrYjFRZTRGMzdEWmJkNHFjT3V2OWl2dTVzQ2xPSnhRMzJoV0oxa1M3VUsydjk2U25zZlRvLUV1N1doVFZrWHBreXVWenh3aHJDcjBETUtKQzhnSFdYYWhXcDUtU1VKb1h1MElCX3dfdWt6S3M5bzBaQmFBZEFCSUNuS0c5bk9mcnIxcjBFT2ZveXB0eVpzdXlGLUVjSkVNRXpTT3ZwS1hDN1pTQ0JGWkE?oc=5",
+   "source": "Al Jazeera",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "国际治理",
+   "regions": [
+    "美国",
+    "全球/多边"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-16T01:50:54-07:00",
+   "keys": [
+    "9dad030681add1e9",
+    "b6e824e33bd2d6d5"
+   ]
+  },
+  {
+   "id": "2026-12-16-d91b02037ee40902",
+   "date": "2026-12-16",
+   "title": "Data Systems flags AI governance, regulatory changes and cybersecurity as key priorities for enterprise AI in 2027",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOa2RyOFBMVTlWRXBDRWx5cktPNWF3bXkzTjl5T1VUdzhyak5maWc0bmxlNmRFQXlJRXF6dlZWVWZGREtfVjVzTTgzLVlxY3o5VmpWTXJsQVM2Qm8wZjBHN3hGR3J5RDRfX0VjYlQta2xoRTUwUVA1UUViTG5RMHY4b05sZThzVEZTblRaanpYalVnQ1VWblR0Ym93dl94YjdqN0E?oc=5",
+   "source": "digitimes",
+   "tier": "",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-16T01:50:54-07:00",
+   "keys": [
+    "51f1be7cd2570705",
+    "d91b02037ee40902"
+   ]
+  },
   {
    "id": "2026-12-15-19b620a18569b4ac",
    "date": "2026-12-15",
@@ -45,6 +92,29 @@
    "keys": [
     "38946cde24bdd019",
     "d2d40178acf60a8a"
+   ]
+  },
+  {
+   "id": "2026-12-15-1633779f6c0cff84",
+   "date": "2026-12-15",
+   "title": "全球互联网论坛在内罗毕召开，联合国呼吁建立包容性的人工智能治理机制",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9rdWg3ZDItTFFtTG1ndFVVZUxyc05BWnVibktrT1hkVUtKZU4yNGJMdzhWYldFUFlXS2NLMFZOVjN1UjM2bHZ0dFRaTnlLbnM0VTR6MkpwRQ?oc=5",
+   "source": "UN News",
+   "tier": "official",
+   "also": [],
+   "coverage": 1,
+   "category": "国际治理",
+   "regions": [
+    "全球/多边"
+   ],
+   "importance": 2,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-16T01:50:54-07:00",
+   "keys": [
+    "1633779f6c0cff84",
+    "e2bc34e42195dea6"
    ]
   },
   {
@@ -317,6 +387,76 @@
     "81db1b762d449313",
     "896d7ba737de03c1",
     "cfb6977dc8d0dcbe"
+   ]
+  },
+  {
+   "id": "2026-12-15-269e2a4c663ff719",
+   "date": "2026-12-15",
+   "title": "Newshour | Europe's biggest AI player calls for global regulation",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5zZ2dhMm5rN3I3YjNFMWpGcFZwRDNLWWhrd2QtNWxVbnNyS3RsYmlUdFhtZE1WTzVaU2tIZXU5OE5TWVhWWkRZbUJFRms2eDVDalFTTjZhLVcwUQ?oc=5",
+   "source": "BBC",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "欧洲",
+    "全球/多边"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-16T01:50:54-07:00",
+   "keys": [
+    "269e2a4c663ff719",
+    "6d415d0bbe0f8088"
+   ]
+  },
+  {
+   "id": "2026-12-15-15b4108ad5345504",
+   "date": "2026-12-15",
+   "title": "北京备案生成式人工智能大模型超300款",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5JOGFtUm5wUHd2MWUzM2RScGtIOVQtdFY5N21LR2w1OVdmbjYzdW1xSzBEUW1ZajhlLVhIWHR3Tk9Ebk0tRkJZRjItcEE1OVFjdzI3enVvNC1vbENXaUNYZzRMOVpFWENoVVlfY0FB?oc=5",
+   "source": "人民网",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "中国"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-16T01:50:54-07:00",
+   "keys": [
+    "15b4108ad5345504",
+    "ae013ae0d065b346"
+   ]
+  },
+  {
+   "id": "2026-12-15-b535c4be27bac7ab",
+   "date": "2026-12-15",
+   "title": "生成式AI内容安全治理：从技术漏洞到法律追责的全球实践",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ZQkliRktDR1Q2YUhaUFQxS2ZJY0QtRHVVMmRLS3RuQlNBdmEwbHFXaF9fODBGYVJ2MHpycTZ6WHh3TGl6SEF4RS0xRm42dmZPS0UxNXFtUVBuUEE?oc=5",
+   "source": "Baidu AI Cloud",
+   "tier": "",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "全球/多边"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-16T01:50:54-07:00",
+   "keys": [
+    "1ad8ed0d97e1c8f8",
+    "b535c4be27bac7ab"
    ]
   },
   {
