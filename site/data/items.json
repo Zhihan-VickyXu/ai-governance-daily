@@ -1,6 +1,780 @@
 {
- "updated": "2026-12-16T01:50:57-07:00",
+ "updated": "2026-12-16T15:17:44-07:00",
  "items": [
+  {
+   "id": "2026-12-16-54498bf77c515a4a",
+   "date": "2026-12-16",
+   "title": "人权高专：必须加强人工智能监管 确保人权和人类控制",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9IV2g4T2Rsa0RpOXZlRzdUV3A0RnVwREJVSDRjUmthRTZCR3NpcjAwbk04bjlqWVlUNUsyT1V0LWhBNjBnZXg3a1V2LWwybXpIWEdfWjMzUQ?oc=5",
+   "source": "UN News",
+   "tier": "official",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "其他"
+   ],
+   "importance": 2,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-16T15:17:41-07:00",
+   "keys": [
+    "54498bf77c515a4a",
+    "5473e0e5a999ee1b"
+   ]
+  },
+  {
+   "id": "2026-12-16-7a0d021f55d30526",
+   "date": "2026-12-16",
+   "title": "FTC Will Require Google to Pay Record $1 Billion to Settle Charges it Violated Children’s Privacy Law by Turning its Gemini Service on by Default for Children",
+   "summary": "Order blocks Google from requiring children to interact with a Gemini-powered chatbot to access Google Search Google will pay a record $1 billion to settle Federal Trade Commission charges that the company turned its sup…",
+   "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law",
+   "source": "美国 FTC",
+   "tier": "official",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "美国"
+   ],
+   "importance": 2,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-16T15:17:41-07:00",
+   "keys": [
+    "6b5748768e037112",
+    "7a0d021f55d30526"
+   ]
+  },
+  {
+   "id": "2026-12-16-5ce28a9b0f0f3e1b",
+   "date": "2026-12-16",
+   "title": "UN rights chief urges enforceable global rules as AI agents risk ‘covering their tracks’",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9JdF8tTkR1WmI0MzBEOUt6N0otYzhVVVByM3lkRU9TTEQ2Y2VvRWVTOEtzWllkYTZVQWN6dlctT3JDSEtWeC1rc3VWZWRhV1o0VEw3OGRPQQ?oc=5",
+   "source": "UN News",
+   "tier": "official",
+   "also": [],
+   "coverage": 1,
+   "category": "国际治理",
+   "regions": [
+    "全球/多边"
+   ],
+   "importance": 2,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-16T15:17:41-07:00",
+   "keys": [
+    "5ce28a9b0f0f3e1b",
+    "a87db90c38d2d561"
+   ]
+  },
+  {
+   "id": "2026-12-16-6da9077a67c7ee48",
+   "date": "2026-12-16",
+   "title": "Four US states sue American, Chinese AI giants, demand independent safety oversight",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQkZnZHJZUnFxT1hHbVRoQ3NDQTEwUlRpakhackRZM3lOcXdCYkZrOXJHMEduX1JLM2Q1dlJkLUJfcC12cjFDNUZqRFFfVXFUWlJoM1FIcmxudXBQeXlhWENHb2NJRHFVZWhWRlVDdHYyRnZab0drMTJKRTBrXzRITzl3UGphRmU3ZnZjY19Hb1FZNGZfTmxVVGIzYnctaWgwQXZ1azY3ZnBGcXltTFpGajdvWWlLQll0ZHBfclFSWnd6dw?oc=5",
+   "source": "Reuters",
+   "tier": "a",
+   "also": [
+    {
+     "source": "The Guardian",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQelBtdlN6WlhBNW43OWdiOHF1OFJoT0J5LWlkVUVkVzc0WTRFdm92T2REUmFobmJ1bFdKaWUwdnNmYXFYWG5KTGlickMwQTJWcVVEd2VvdGhZY3ItWnFEb3B4N01RcjZGQVRNTHpwT1NkSXdOWngzWGZ6bGdJaG1ZYm5hVXY?oc=5"
+    }
+   ],
+   "coverage": 2,
+   "category": "行业动态",
+   "regions": [
+    "中国",
+    "美国"
+   ],
+   "importance": 2,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-16T15:17:41-07:00",
+   "keys": [
+    "6da9077a67c7ee48",
+    "8314dbffcfe5675c",
+    "d6f06362aa10ef2c",
+    "f412b18de8aab1be"
+   ]
+  },
+  {
+   "id": "2026-12-16-c03471079b5ddd64",
+   "date": "2026-12-16",
+   "title": "House Democrats unveil an ‘AI Bill of Rights’",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQelZ5cXNFbDlCRWFVbXBOY3hFSzdDMm5WTDRvUkswSGwxdUVRa2JpdFl0ZWh1ZkpBNVh6OEM2YlhSSk9HeTBVaC1IMnE1WXJKYXQ5ZWs2LWN0RlF1bWltc2xnUzN3MC1JVXFIT0lhSVZDZkxRVTBXTzJiT3hIRlVKOFZEV0wzMzNIOG1vME5PRDUtbEV3cDBB?oc=5",
+   "source": "The Washington Post",
+   "tier": "a",
+   "also": [
+    {
+     "source": "The Information",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNczFUYThyd1ljbTBoeXlUeFY3QnZZNXExdGdJaFNJZmZDSGtwWUhSZ05nYjhYVHJ1Yjd0aUNPbjh5ZmF5aDZ6Yy0zbzRPWWtFaVJKenpPRXZjY1ByeHRjeEVXdjBFTXAxUXRGVTFneUZTeUNJbEFGZXZSLWZMY2dJYjl0S20tZw?oc=5"
+    }
+   ],
+   "coverage": 2,
+   "category": "立法与监管",
+   "regions": [
+    "其他"
+   ],
+   "importance": 2,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-16T15:17:41-07:00",
+   "keys": [
+    "2b49260e8c98fe65",
+    "53c7a6885fb2cebb",
+    "c03471079b5ddd64",
+    "d037ad4812a94bc7"
+   ]
+  },
+  {
+   "id": "2026-12-16-7ad44bd4ff8a5177",
+   "date": "2026-12-16",
+   "title": "美国五州起诉中美AI巨头 要求叫停高风险研发",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBZSk5UbkI3TnV3d2Z5QnpiUzloamlmeGtzalplQlQyNTB2WDBQNjZNa1pRM0w5OUtSY2Jld3ZkdU9udUtwWTlQVUVidWpMd19WbHY2N2JlLWU5Zkh1SzdWcjBtX09ERTA?oc=5",
+   "source": "联合早报",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "美国"
+   ],
+   "importance": 2,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-16T15:17:41-07:00",
+   "keys": [
+    "1d4a530074867043",
+    "7ad44bd4ff8a5177"
+   ]
+  },
+  {
+   "id": "2026-12-16-920cbd63d24b3696",
+   "date": "2026-12-16",
+   "title": "US Justice Department breached as part of AI-powered hacking wave",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdTViOXJyaUdoaDhEN0tyYms1SXBKLVJVZldlWTBkM05TdkhrWURnVFJ3Z0YtWXRyWERQVmxyY1lyZFItaXo2N2tyODRZRWthNURMWF94WW4ySTVIMkE3NEhiWnk3Zk15M0VsdnQ4Qi1KeEZxMVBaZjJKelFaUTBkWlFHRUI2eXZGNkhjRmN0WEZJU051UnBxUGt2YXlCeFVSbXJMR3hfSWl2UklPX0xPZw?oc=5",
+   "source": "Reuters",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "安全事件",
+   "regions": [
+    "美国"
+   ],
+   "importance": 2,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-16T15:17:41-07:00",
+   "keys": [
+    "2ba245fc2d4b7ddc",
+    "920cbd63d24b3696"
+   ]
+  },
+  {
+   "id": "2026-12-16-314106936ba98828",
+   "date": "2026-12-16",
+   "title": "白士泮：新加坡人工智能代理金融的监管与治理",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1oMXppVkQxaGtRaEdFdVRoeWJDdm1vLXhuTzA0dmZrUmNUcVM2bEtPZ0JIR2o1cXhQZkVBRWtxZHFKVDdFSDVBVTlXSUVPUGlHT3g0emhMYUZSalMxZFlHYWdSR1pqcHBB?oc=5",
+   "source": "联合早报",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-16T15:17:41-07:00",
+   "keys": [
+    "311b8cbf2d23a909",
+    "314106936ba98828"
+   ]
+  },
+  {
+   "id": "2026-12-16-d91a8857f789e2ff",
+   "date": "2026-12-16",
+   "title": "Exclusive / Jeffries set to release framework for Democratic AI legislation",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZ3RNenM4V0Q4V01QSUtiQ1lNcEVWdFR6bUJ3T0RZZTZ5UzZZMl9FcG5WQVozMUdyZU5DZzlfelhhRDY4TFR0OUhhZUxDTG1mT2RnSjh6bV9ESGlwTmduWXhKeEV0Z1lTZkFHMFJBMmxnNUUyNDFPVXJERF8xVFhSdTAyUU9PXzUzT1FhQlhXTkhJano2dmwtUUJsZzYwVHczU1k1SVA4YnVIYkpxRWl3SFJSdlNMNVE1?oc=5",
+   "source": "Semafor",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-16T15:17:41-07:00",
+   "keys": [
+    "a483745f407a06ed",
+    "d91a8857f789e2ff"
+   ]
+  },
+  {
+   "id": "2026-12-16-25a1f7061ad80dd7",
+   "date": "2026-12-16",
+   "title": "House Democrats release principles for regulating AI",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWDZ6LUE2UUJ5R05tYlctUi1RR0hIclRwTXFCN2VDc205YzYxc054a2hVV2EwaGduNVJlQmtNc0l4MG5iemYtd2h3QXU0MS1NaEtSQlVsakRoLWpHRHlPTGFWRTZGV3dOTTlnZVI3UW4xM0VvWEgzSFhhQndUVm5tZWp3TVVOR2lCYVNFcjZvVXJlakttczN2MDJ0UnBBdVdZVWlKMw?oc=5",
+   "source": "Politico",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-16T15:17:41-07:00",
+   "keys": [
+    "25a1f7061ad80dd7",
+    "97b9b0c0e40d3384"
+   ]
+  },
+  {
+   "id": "2026-12-16-7c8cee5ade6e444a",
+   "date": "2026-12-16",
+   "title": "US states seek moratorium on AI development without safeguards",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNzNoOTY3WS1EQXVqYUFuTDBjckFaUk5vWmg3OVYtT0xfQlExN3lkcHFYaUNZN0NQek1RSnZJSEJEa29zYjM1V3ZNR3U5SW9Vc0ZvdXZaYkE3U2RKTFRjSGZGdkhnNHhPOHVSTXRVN2hXWm9sd043N2dNWEtqX1dHcTJrOHBmRHJLbl9fNWd6dllIM3NVMFE4UDJPczBwUC1kZ05fOUZoa9IBrAFBVV95cUxPaXNVRTgtQ3BPVkRteGVFMDQzd2x4TWhoQVlRRzhYN0VnNEtfbkt2bmItRFgzUUlmYTYySHFjTjg3ZldaWnNEOXZQRXZ4NnIyMW5zWnRJbEl2SDJmeFZ1VFdhV0w1dk1mQVlXbTFUb0RlNU81YTFIRG5rS1Ffc0VTTE1qU0hPckJwRTNJY083bkZUX1I2VzZVdll4ZE5XVHliSVBSWDhBREZjY0lD?oc=5",
+   "source": "Al Jazeera",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "美国"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-16T15:17:41-07:00",
+   "keys": [
+    "7c8cee5ade6e444a",
+    "8321dbbd48e0f3a5"
+   ]
+  },
+  {
+   "id": "2026-12-16-b9d5485e0ee716a2",
+   "date": "2026-12-16",
+   "title": "上海市新增12款已完成备案的生成式人工智能服务",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9yUjU3WVQzOWRNUGpod0E4LU5mNU90RzllLWNXSTk1X1JPSTVnNEl0eXVGTnpvZ09qMEFUWGFzTU9sRzJGWEM1NXNkcmNiQTR4ZDRj?oc=5",
+   "source": "第一财经",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "中国"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-16T15:17:41-07:00",
+   "keys": [
+    "978d6116d3905c88",
+    "b9d5485e0ee716a2"
+   ]
+  },
+  {
+   "id": "2026-12-16-9a264c36c6a889ab",
+   "date": "2026-12-16",
+   "title": "AI & Tech Brief: AI regulation on the horizon",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOa1lrelZjckJ6LXJUY296bWtSeDM2ZS1JNnd2SFBNYjRxZW9DU3pRWVUwVU5YajRYZjNCSzlSVmc2dW84WTZEYVpsRTdwQWJiTHRpNUJDX09XbERVa0gzU0JRZnN2RkNUZkhyXzBOb0JzTjdOWjJwWUVRa2dUTjgxMTFiYjc2WkpRWU5tbWJMcHo0cUI4THR3TWZjQkZuWkRWQTZEY045LUlyMktX?oc=5",
+   "source": "The Washington Post",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-16T15:17:41-07:00",
+   "keys": [
+    "7b85a2494a877329",
+    "9a264c36c6a889ab"
+   ]
+  },
+  {
+   "id": "2026-12-16-fd57c170cd917d89",
+   "date": "2026-12-16",
+   "title": "Jeffries lays out 'AI Bill of Rights' as Democrats jockey over technology's jurisdiction",
+   "summary": "House Minority Leader Hakeem Jeffries (D-N.Y.) and a group of House lawmakers on Tuesday laid out Democrats' priorities for artificial intelligence policy in the next Congress, though questions remain over which panels w…",
+   "url": "https://thehill.com/policy/technology/6285210-democrats-unveil-ai-bill-rights/",
+   "source": "The Hill",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "美国"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-16T15:17:41-07:00",
+   "keys": [
+    "cd92a6a2fc686f5b",
+    "fd57c170cd917d89"
+   ]
+  },
+  {
+   "id": "2026-12-16-0d621601fb785787",
+   "date": "2026-12-16",
+   "title": "Four states sue AI companies to require safety measures before release of ‘high-risk’ models",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQam04emFTQWljRFZ3MUg1dkVlWlVoX0poVzk2OVBhUmJJM2dEb0Rla0QwUGhrSlJ6Q3l3OUItbXFYYktOQm1lV1RORU81eU9mbmJ3TU53YXVjczF2bFJINmhCZ0xad2kwa1FPRnVkS2xaUHQ4Z09BMHpCdHd3ODcyQVA1WjFCRkQ4V3h3Wm1SU196Nm1tWUJkbURIaTc3OUxPWWpaS3V5cHlmZjg?oc=5",
+   "source": "AP News",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-16T15:17:41-07:00",
+   "keys": [
+    "0d621601fb785787",
+    "9e6010f50a9fa9b4"
+   ]
+  },
+  {
+   "id": "2026-12-16-4d6c471e3101862b",
+   "date": "2026-12-16",
+   "title": "美国四州检察长起诉OpenAI等AI巨头，要求暂停高风险模型开发",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA0Mmt1NThNMDJlM0FDS0lUUXFmbW1kLU5za3ViZW5qejJrdzU1Q3NFSm4xM3JZTVdoV3BUWng2WVNEX1d3TXNwM1NyWkpnN2hVUnhkLWVOYi1ZTDY1SWhDbw?oc=5",
+   "source": "ThePaper.cn",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "美国"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-16T15:17:41-07:00",
+   "keys": [
+    "33305e1f436bc71a",
+    "4d6c471e3101862b"
+   ]
+  },
+  {
+   "id": "2026-12-16-c5591e5114a34f09",
+   "date": "2026-12-16",
+   "title": "Google to pay $1bn and allow US schools to turn off AI mode as part of FTC deal",
+   "summary": "Company to allow schools to use a version of Google Search without Gemini after accusations it forced AI on students Google has agreed to pay $1bn to settle claims brought by the US’s main trade regulator, which accused…",
+   "url": "https://www.theguardian.com/technology/2026/dec/16/google-ai-settlement-schools",
+   "source": "The Guardian",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "美国"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-16T15:17:41-07:00",
+   "keys": [
+    "925ccc39d1f44aad",
+    "c5591e5114a34f09"
+   ]
+  },
+  {
+   "id": "2026-12-16-e4c82698a52129af",
+   "date": "2026-12-16",
+   "title": "Google Agrees to Pay $1 Billion and Let Students Search Online Without A.I.",
+   "summary": "Google agreed to allow students to use its search tools without its artificial intelligence features, part of a settlement with the Federal Trade Commission.",
+   "url": "https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html",
+   "source": "New York Times",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "美国"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-16T15:17:41-07:00",
+   "keys": [
+    "e4c82698a52129af",
+    "eb41689ed0f88436"
+   ]
+  },
+  {
+   "id": "2026-12-16-010fba2e2a4d8036",
+   "date": "2026-12-16",
+   "title": "‘A Wake-Up Call’: The Jarring A.I. Safety Campaign That Has Parents Talking",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMVB4Y2VsR0ZrSWx6eWVlYmgxWmhhNFoyV0ZZY2lmUHJqT3BGcXN0U3ZHdTVOMDl2QTlFSlVOVE9Halpidy1zckp3R1BicGFLWEdzcjFYVTQwQzllNFV2ZDNmdWRkVnJ3V3dmX2tWYWtTajVrYjl4LUVZbmV1WnFoTEl2NWRNMlpjY053X2tJakVWY1hpMmY4SVFLby1ydw?oc=5",
+   "source": "The New York Times",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-16T15:17:41-07:00",
+   "keys": [
+    "010fba2e2a4d8036",
+    "381dba89706e7177"
+   ]
+  },
+  {
+   "id": "2026-12-16-f7c804ed8f957f4f",
+   "date": "2026-12-16",
+   "title": "Incoming House Speaker Jeffries backs mandatory AI safety tests",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOX3JEa0ZUb01kcm9hNjNLRVV0QnFkR0ZEMFotQjQ0U2tVcUowek5rU3BwaU9aWGZTNHBrUTdVdFFDX3ppY2lRSGNQd0thQjhFd3E5OEczaUN1SjNQbU05dXgtUW56WlI5ZXQ2RUJsSEE0aVdCRUVvOU9CeVZfNy15RXByTlRMV1ZiSVlBdGV5dTA1UmlEaDdyaEItMW4zQWtsZXB1RmQxOHQ?oc=5",
+   "source": "Reuters",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-16T15:17:41-07:00",
+   "keys": [
+    "1dd2fe2b39019622",
+    "f7c804ed8f957f4f"
+   ]
+  },
+  {
+   "id": "2026-12-16-f6a32111f0ca06e5",
+   "date": "2026-12-16",
+   "title": "EXCLUSIVE: Google to pay $1 billion, let schools opt out of AI mode in FTC settlement",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMTFXUjJ6Rk5iaE5mZURmWVdrNnZDMm14XzB1UDVwak11YUM2cXFpd1RiQ2tVMGNsay1VdThYSks0RU1xeWx2TVVGakxrQmhaQVFiNklfa1kyV1pXUWhVQmhmNVh0R1VoeVVUSDRSU3Nmb2I4aXg0WFA0c19KenVlMmZnOUtFN1g1VURBdFVudkV3cWdoeHFjVzZPLTdLdDVXMHBxaUxDQ1QwZjZK?oc=5",
+   "source": "Reuters",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-16T15:17:41-07:00",
+   "keys": [
+    "93340e19a78eacdc",
+    "f6a32111f0ca06e5"
+   ]
+  },
+  {
+   "id": "2026-12-16-a02da01f74a18933",
+   "date": "2026-12-16",
+   "title": "Anthropic, Arm Partner on Standard for AI to Operate Devices",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOa3gwYkVscUQ4YzNiYXNQZXlzaFVjMm40YXV4M2hOY3lkbnpsUWdCcEVZeHdld1B5T2ViM1dPNU1lQk84ZTlMVmxNSThBRlVDdEhSal9JeUY1ZEN4SU5DRGlWQzRJZGVlaFNzZXhNMHU5N2tXdmJiYzlleEh0TFhUZkkya0JsZGpoNFZVNFNBR3JVaXB2ZEJVZElrd1NmTk95cHdEeUYyTkZaWnNnWVJV?oc=5",
+   "source": "Bloomberg",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "政策与标准",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-16T15:17:41-07:00",
+   "keys": [
+    "122b64888f9d29ea",
+    "a02da01f74a18933"
+   ]
+  },
+  {
+   "id": "2026-12-16-8c2fcf83ba2bba95",
+   "date": "2026-12-16",
+   "title": "Exclusive: Sen. Mark Warner plans a 60-day \"AI sprint\" as new Senate Intel chair",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNjE0WjRmY3FTNlc0SV92ZDRDWndzZVgza2F5Z3Myemx2QlJYLWJjV0lXWkliZmVybG1waGRiTW1kcWJqZUNuVWIwTjk1MzJuNjdrZWpjWlFrTG9DcWhSOUZmSzZLU0IyTXBtSFVuRVdMOF9CWnpMRWxvazlpZFJBWnhKUQ?oc=5",
+   "source": "Axios",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "美国"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-16T15:17:41-07:00",
+   "keys": [
+    "2c6d07f65675cd50",
+    "8c2fcf83ba2bba95"
+   ]
+  },
+  {
+   "id": "2026-12-16-ac90c780dc25f12a",
+   "date": "2026-12-16",
+   "title": "Anthropic携手Arm开发软件标准 助力AI智能体远程操控实体设备",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9PY1p1a0tNN3RybEU3R0MzTjVRNDhfVU1WU1RJLUpkTFBuN2VGc2ROMm93RzJiRTNwVnV3WDR3Z2tYNnUzLVNIdmd4dkRXMG00cEhZ?oc=5",
+   "source": "第一财经",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "政策与标准",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-16T15:17:41-07:00",
+   "keys": [
+    "ac90c780dc25f12a",
+    "e2bfb32a6ff4e6e1"
+   ]
+  },
+  {
+   "id": "2026-12-16-1d2599077fc1f77d",
+   "date": "2026-12-16",
+   "title": "Dozens of House lawmakers push for joint AI committee with Senate",
+   "summary": "Dozens of House Democrats are pushing Speaker-designate Hakeem Jeffries (D-N.Y.) to support a Joint Select Committee on AI, a proposal that is floating between the House and Senate and dividing some lawmakers.",
+   "url": "https://thehill.com/policy/technology/6285363-house-democrats-push-ai-committee/",
+   "source": "The Hill",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "美国"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-16T15:17:41-07:00",
+   "keys": [
+    "1d2599077fc1f77d",
+    "ae03f0f25338826a"
+   ]
+  },
+  {
+   "id": "2026-12-16-10199658fde43634",
+   "date": "2026-12-16",
+   "title": "U.S. States Seek to Force Anthropic and Others to Cede Safety Oversight to Independent Evaluators",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPQW5XRFNHZndsVFcwUEpZNElSOHhpNVVpOEV2T1F1cm85cGFVRkN1Ni16cENsNUM5VnFHV0dnUG1KaDBsRFlfWEtDQ2NfYUEyUnRtMzJTc3NhZ3lYWVh2MTljREFlb245X1N2WHdfZHpjMktkWXlyWWRYUDRfVDh2MDR4OFkydWJjc3MwX1ZMS3VaV1c0VDg2RUw2djRWZ21oMjBTZ1AzTmZTcndNbzUwaVNqNXUzbGcwbEV0MUtYT3ptLVJDdE1Xbw?oc=5",
+   "source": "The Information",
+   "tier": "b",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "美国"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-16T15:17:41-07:00",
+   "keys": [
+    "10199658fde43634",
+    "bca5863217800491"
+   ]
+  },
+  {
+   "id": "2026-12-16-94b78c1204b72769",
+   "date": "2026-12-16",
+   "title": "Building Credible AI Safety Evaluation and Auditing: Workshop Summary Report",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMkFFelUyVWpvWHM3bHcxZ0JjTXMxZ3VycXhBTXNGQjlPN2ZFX0t0dy1OZTdsbk9WQWV4UlBPVUNxOV80OVpod2k2SXNJVjAxUWRZengtNGVvUENMMFc1QlBrZEpTS2QwYjNtUVI3eUVlT0tlWXhSZThoa2hWT0xfTWx3ZGhfVHZlYnNzQURTVVFLQVkwdmY3Y0FXdDZ2RVRSeW9fN3pmSmpmSkU?oc=5",
+   "source": "Stanford HAI",
+   "tier": "b",
+   "also": [],
+   "coverage": 1,
+   "category": "安全研究",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-16T15:17:41-07:00",
+   "keys": [
+    "94b78c1204b72769",
+    "b5bc87a01397a94e"
+   ]
+  },
+  {
+   "id": "2026-12-16-bdc75307424f7d0c",
+   "date": "2026-12-16",
+   "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
+   "summary": "FTC gets Google to cave to parents’ demands on AI search in schools.",
+   "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+   "source": "Ars Technica",
+   "tier": "b",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-16T15:17:41-07:00",
+   "keys": [
+    "46b9f3270f04e9ec",
+    "bdc75307424f7d0c"
+   ]
+  },
+  {
+   "id": "2026-12-16-783a973f006bdbad",
+   "date": "2026-12-16",
+   "title": "Lutnick’s AI Gatekeeping Faces Senate Scrutiny This Week",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNTJvM2FaQlFjQ0tGak5URmg4NUk4ZXVYdlk4XzNJbkREYUJuOGtIMzhxeEVDM0wteXRjV1ZhQ1NfTHZtcmNMN1o4M2dFbEFYNlhyTUEwbGk5YTBPMllsa2hzNHRPZWxmbzRPOHluaHNvLVFVXzZmbnFtWUhRT3Aya3I4dlpSd1FfS3ZwZmNUd2liNHJE?oc=5",
+   "source": "The Information",
+   "tier": "b",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "美国"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-16T15:17:41-07:00",
+   "keys": [
+    "783a973f006bdbad",
+    "953f318edfc9c27a"
+   ]
+  },
+  {
+   "id": "2026-12-16-400d1fbe97e70516",
+   "date": "2026-12-16",
+   "title": "AISN #88: CAIS 2026 Year in Review",
+   "summary": "Welcome to the AI Safety Newsletter by the Center for AI Safety. We discuss developments in AI and AI safety.",
+   "url": "https://newsletter.safe.ai/p/aisn-88-cais-2026-year-in-review",
+   "source": "AI Safety Newsletter (CAIS)",
+   "tier": "b",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-16T15:17:41-07:00",
+   "keys": [
+    "033ef8246fa8a1e5",
+    "400d1fbe97e70516"
+   ]
+  },
+  {
+   "id": "2026-12-16-c395f95c86089f78",
+   "date": "2026-12-16",
+   "title": "报道：美国议员剔除AI监管立法草案，建议设立类似FDA的独立机构监管AI行业",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5jU2VIZlJTRTRuM21WTFI4Yy1DczJsU1FPTVNCVFNaWmpuLVpBbmQ2TlVIS0V1T09jNjZqYlNheTRrMzJOUFoybVA3Zw?oc=5",
+   "source": "手机新浪网",
+   "tier": "",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "美国"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-16T15:17:41-07:00",
+   "keys": [
+    "c395f95c86089f78",
+    "f99fd98d94021dbf"
+   ]
+  },
+  {
+   "id": "2026-12-16-62dba329035004de",
+   "date": "2026-12-16",
+   "title": "WA lands commissioner urges action on AI safety, seeks data center moratorium",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE11Wk0wX3dqX2dmVTUtMGRxX1N2REtQUUNRQTYwZDBJNTA1aVQtc1dMRFRkb1FzaHhNaUVBZWNjU0EwdWFfamloMWNvT0tvN3k4SWhTNmRkTldBQXVkR3BHeUpHTHdsR0lxVHV2eWRBQi1WUVky?oc=5",
+   "source": "MyNorthwest.com",
+   "tier": "",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-16T15:17:41-07:00",
+   "keys": [
+    "62dba329035004de",
+    "d0e272f81fd83e00"
+   ]
+  },
+  {
+   "id": "2026-12-16-5046426a52093d33",
+   "date": "2026-12-16",
+   "title": "Rep Rob Menendez Introduces Legislation to Create First-of-its-kind Independent AI Safety Commission",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNzFhUHhjZ3ltdWUtOXViemtBMzhlTWpQbUdaUnF5VUhKYXVDRGNwYzM5c3ZRTGY1Ul82Zm9ZYk52OHFWM2tLWGpwZlJ1QjN5X0piZlFMUzNnMzV6SVc5Umc0NDVOMXh4cGtDQy1WRVRjeDNrMEVNN05icGFCWlhNZWFkd3lUVzgwdVJJcFk0a3Z5TEo2OG9PdjZpRVZka0JnREZjenBIRF9NSGowdjJ2SEQ0dUgxLWM?oc=5",
+   "source": "Benton Institute for Broadband & Society",
+   "tier": "",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-16T15:17:41-07:00",
+   "keys": [
+    "5046426a52093d33",
+    "db84170669650b8c"
+   ]
+  },
   {
    "id": "2026-12-16-9dad030681add1e9",
    "date": "2026-12-16",
@@ -387,6 +1161,54 @@
     "81db1b762d449313",
     "896d7ba737de03c1",
     "cfb6977dc8d0dcbe"
+   ]
+  },
+  {
+   "id": "2026-12-15-40ef11f3b2dcd0b6",
+   "date": "2026-12-15",
+   "title": "[正点财经]OpenAI提议美国设立联邦AI监管机构 强化模型安全审查",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBFV1VOblR2ZHlZd08yMVBHUW9qU0lLcHRISDEydy04c0NSclRpbHpqZFdQNTk5bHJKQnAxVUNkSnFBUTNNWndRalpVR1NOMVpDSGJfQ0ZITGV2cExBR2dya3ZPUnRRclNMNS1QOXBXSTlwTS02TUE?oc=5",
+   "source": "CCTV节目官网",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "美国"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-16T15:17:41-07:00",
+   "keys": [
+    "40ef11f3b2dcd0b6",
+    "4f6af2f7feccf9d3",
+    "58662fb6c59d4896",
+    "9982704002ed7279"
+   ]
+  },
+  {
+   "id": "2026-12-15-2a52d542565fcef6",
+   "date": "2026-12-15",
+   "title": "2026年，Agent安全正在成为AI规模化落地的“第一命题”",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBLaHo1UFdOanhjaUNhbXJhZjlWU2FmRWVBMXd1X1V2c3JzSWZRUXNmWDVzYzB4eExVa0x6YkpyMzAteTB3Zk5TdmRMQ0RDdmtQbzJ4MXVDRVY?oc=5",
+   "source": "Jiemian.com",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-16T15:17:41-07:00",
+   "keys": [
+    "2a52d542565fcef6",
+    "f387205803870a02"
    ]
   },
   {
