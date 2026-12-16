@@ -1,6 +1,252 @@
 {
- "updated": "2026-12-15T07:26:18-07:00",
+ "updated": "2026-12-16T00:04:50-07:00",
  "items": [
+  {
+   "id": "2026-12-15-19b620a18569b4ac",
+   "date": "2026-12-15",
+   "title": "Rep. Obernolte’s Bipartisan CREATE AI Act Passes House - Representative Jay Obernolte",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNlNUYkJJdVJqUDNZZ2syOWNMem9FTmNQbXFSV2lPcm9qamNXTzJNZ0tjejBfXzJ3bG5NdlpqeE5QZUE4VnlELUdIVzFnWTFLWG85dElDcVFsWktDZmdQSFVxMW1jQTlsd3YwSFp4a3ZaU1JOVkktVkJEbmxNWG5NZ3h1YzlwdndrV19pM2tXV1ZhenNJUGN6LTg1eHZqTXU0Mk1n?oc=5",
+   "source": "Representative Jay Obernolte | (.gov)",
+   "tier": "official",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "其他"
+   ],
+   "importance": 3,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-16T00:04:47-07:00",
+   "keys": [
+    "19b620a18569b4ac",
+    "c14d59f5e4564851"
+   ]
+  },
+  {
+   "id": "2026-12-15-38946cde24bdd019",
+   "date": "2026-12-15",
+   "title": "Be ‘clear-eyed’ about AI risks, embrace opportunities: General Assembly President",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1xTzNUUkx6cjN5MndSY2IzdTlmU05HcWd4QlJ2YzczZGlBUlpVNjNfQ1ZwVDk3ZlByZmxvenY5ODU2bzNCYU92UlloOG43bU9EazZydTBVZw?oc=5",
+   "source": "UN News",
+   "tier": "official",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 3,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-16T00:04:47-07:00",
+   "keys": [
+    "38946cde24bdd019",
+    "d2d40178acf60a8a"
+   ]
+  },
+  {
+   "id": "2026-12-15-a40777cb77b7ef88",
+   "date": "2026-12-15",
+   "title": "How Meesho lets AI clear low-risk pull requests",
+   "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+   "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+   "source": "OpenAI",
+   "tier": "official",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 2,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-16T00:04:47-07:00",
+   "keys": [
+    "5d73ad21daaf9f60",
+    "a40777cb77b7ef88"
+   ]
+  },
+  {
+   "id": "2026-12-15-67d1de5b69ca6823",
+   "date": "2026-12-15",
+   "title": "Policy principles for embedding independent evaluators in frontier AI companies",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9OUVhEeENQSkExVFVNajBZVGFBSHNEbEZwMzFpZ2trSVRrOTkzTG5hbFFyVFBLcFY3UEVGWDZ4RGVoMXpBNXktQmlqelVPVzJnQ0pTbGo5SzJlWVpwTWI1eEdZektMam8wLTJKeDZCSk1OMXdaQ2k4?oc=5",
+   "source": "Anthropic",
+   "tier": "official",
+   "also": [],
+   "coverage": 1,
+   "category": "政策与标准",
+   "regions": [
+    "其他"
+   ],
+   "importance": 2,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-16T00:04:47-07:00",
+   "keys": [
+    "67d1de5b69ca6823",
+    "7cef73bdc631918f"
+   ]
+  },
+  {
+   "id": "2026-12-15-579c0c062faab980",
+   "date": "2026-12-15",
+   "title": "【专题报道】“安全不能等待”：聚焦人工智能安全 三大科技巨头在联合国发声",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE53NTlZQWZrY3FmV3BhUlFZT2RjM2FtQmszZXlidW9IYzB1SDlPazgyNlNRWlFNT1FaN3pzYkRxX1lTUWFVbmtpaWQ1X3lCZnpwRXZoZlF2VQ?oc=5",
+   "source": "UN News",
+   "tier": "official",
+   "also": [],
+   "coverage": 1,
+   "category": "国际治理",
+   "regions": [
+    "全球/多边"
+   ],
+   "importance": 2,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-16T00:04:47-07:00",
+   "keys": [
+    "579c0c062faab980",
+    "81091a1caefdbda4"
+   ]
+  },
+  {
+   "id": "2026-12-15-0c360a86a62cda16",
+   "date": "2026-12-15",
+   "title": "Trump says he’s open to AI guardrail talks but rejects establishing broad global regulation",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPa2ttQ1Q5RUNQOWI0cXRXcXh6RURzY19zSTlNLVpBVmdRUV9wSmZleW5Sc1BsR1ZMQUphZmVYMVd6RWFpOEFRRHMzNnBGczZhTlFxWHdaVFZuaWctZUpEMjJKaWpXYjRjeFFwbm9Jejl5Rm44OFhQOUl0LUh2ZERKMS1pMTg1c2RJSk1pM2ZyaHNvNFl4?oc=5",
+   "source": "AP News",
+   "tier": "a",
+   "also": [
+    {
+     "source": "Politico",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdDZuV051OFJFeDZadnMwLVZzcUJUaUFBVjlrcURqUW1yNzhxb0JGTWlMdDNVbC1KcU1xTnBGM3JtTkViVVROQmNLc2xON3pKR1BiWGk3dEVsdmIzTzJXcGtvcUxjbzNKaXlrOUsyRWN2U0ltUGtvZ0ZnbkczaUxPaFowamFCbmZFTUk0QWdINjBuYUo3Z2pPaHhB?oc=5"
+    }
+   ],
+   "coverage": 2,
+   "category": "立法与监管",
+   "regions": [
+    "美国",
+    "全球/多边"
+   ],
+   "importance": 2,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-16T00:04:47-07:00",
+   "keys": [
+    "0c360a86a62cda16",
+    "11726b5c6ebcaa23",
+    "3ab8ad79b458f6e9",
+    "f7586495be61b8d8"
+   ]
+  },
+  {
+   "id": "2026-12-15-689e9ef76994bbbf",
+   "date": "2026-12-15",
+   "title": "“全球治理之友小组”强调人工智能应服务于人类福祉",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBWQWZuT2hBbUgwbHJfaHRsbU51MHNoOHhTcDYyejNGemhMLWNWY2hiRk02MG4wM0hZVWtPSWFsSGxsUmZmZV9KYVNQa2I2VWtHWlF0aGVkN3k?oc=5",
+   "source": "Jiemian.com",
+   "tier": "a",
+   "also": [
+    {
+     "source": "人民网",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1pU3U0S0g2bWN5Z2VLYzFQVWxaTGtOMDk4MlRhcTRUbmRWaUFzZDZHbnEtZFg4dUhHdGdhWFJlWHlabUxKU25pb0k4dUo1WlF6SlZ2eE5JRVZzSkJLUGlJZWttX1ZJVTBmS0xJ?oc=5"
+    }
+   ],
+   "coverage": 2,
+   "category": "国际治理",
+   "regions": [
+    "全球/多边"
+   ],
+   "importance": 2,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-16T00:04:47-07:00",
+   "keys": [
+    "689e9ef76994bbbf",
+    "8dd15c25f203f723",
+    "ae9d3cbf487f6fde",
+    "d8d5d780b9bbc7fe"
+   ]
+  },
+  {
+   "id": "2026-12-15-f70a9e9c2f7b44b4",
+   "date": "2026-12-15",
+   "title": "OpenAI提议美国成立联邦AI监管机构：最强大AI系统须通过安全审查才能继续发展",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0tQWxHVFdCSVZxczhmOHhTVmpsSmFvS1BTaWxWcFBLd0txN3lCV29UaEp0b2I5WExJMVloa0VNSkxDYnhrMDdMNV9MbnNHeUpiSVlyOF8teUR0Y3V2YWtfRA?oc=5",
+   "source": "ThePaper.cn",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "美国"
+   ],
+   "importance": 2,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-16T00:04:47-07:00",
+   "keys": [
+    "1e86726e444ddc1e",
+    "f70a9e9c2f7b44b4"
+   ]
+  },
+  {
+   "id": "2026-12-15-5683ca7ead704bd1",
+   "date": "2026-12-15",
+   "title": "World leaders weigh in on AI risks as Beijing and Washington pitch AI governance initiative at G20 summit",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVHUzaXE5UzRrNTVOaHY1b0xCTWVpNHlaRjQ2dVJlU3hvaHh2STB6bTdLaXNLazNzY0plSWNHQmcyazVnSk9YYkxybkVwMVc5N3Zpc1cxRjRiMTg5bllWRlZWSXdITF9qMGE0Vm8xNHFlLUVoQ0V1WUt4Z1RRc3BvRTllVGJ5c2d6NzV1RS1DZng1OVV0SjFnY3owU2tBU184cEJKLWQzV1BGRU5FM09HdEd2N1ZCdW9acHZpVmloemoyaHhXeDZXMjYxNnZDa1U?oc=5",
+   "source": "South China Morning Post",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "国际治理",
+   "regions": [
+    "中国",
+    "全球/多边"
+   ],
+   "importance": 2,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-16T00:04:47-07:00",
+   "keys": [
+    "53cf25bfc7e3b326",
+    "5683ca7ead704bd1"
+   ]
+  },
+  {
+   "id": "2026-12-15-0d9d63aa39484736",
+   "date": "2026-12-15",
+   "title": "G20峰会落幕：俄乌战争、黄仁勋、高市早苗对华表态与AI监管等六大看点",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5nYy1hTm1tcUp3YjItMDA3Tk1QLWhtRFM0Qkdfa1c3bEVTR0gweHNRTlVUYW5LOHJ3N0ROenh5WERTUGJRWENVSWVJSEJXRGs3R2Z2d0FmdTROQ0dQSW9pY2tYbFhYSWPSAWxBVV95cUxOZlZLcmZWSG9zM01CX2xEeC1QODF2bnBxMGtqTGRldG5vZGNObWZwLTlUQ0xERDEteU9SWkVYSHFOWEZ3QVIyTk5FNUt5eEN3RWNpNWE3ZWtUMzl0RFRWNnBsLWNvZzM2cFViRFQ?oc=5",
+   "source": "BBC",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "国际治理",
+   "regions": [
+    "全球/多边"
+   ],
+   "importance": 2,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-16T00:04:47-07:00",
+   "keys": [
+    "0d9d63aa39484736",
+    "e69bdb7cef51669f"
+   ]
+  },
   {
    "id": "2026-12-15-ed03e5428b1489bc",
    "date": "2026-12-15",
@@ -71,6 +317,543 @@
     "81db1b762d449313",
     "896d7ba737de03c1",
     "cfb6977dc8d0dcbe"
+   ]
+  },
+  {
+   "id": "2026-12-15-2e25acbb9a8ca261",
+   "date": "2026-12-15",
+   "title": "Trump rejects calls for global AI regulatory body",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRUc5MHlpdEJMdjN2RHpoSDhJcTNQQVN2czV5ZEk5Sm1EMHNoWkJkZ1YzMWl4bFRzTEJNazBvTmQ4TTI5b3B3Y0NJUVppRjA1Q1lEUWFUcHNzV3N4cWQ3a2FIVW5KQ1RaY2g3Uy05Ni1reWxEMkRvQ3Q1cWVSRG13Wjczb0ZXbVdudWYwWGJkWE5MOGRtR25Z?oc=5",
+   "source": "Semafor",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "美国",
+    "全球/多边"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-16T00:04:47-07:00",
+   "keys": [
+    "2e25acbb9a8ca261",
+    "9c331a15bc5714ed"
+   ]
+  },
+  {
+   "id": "2026-12-15-27723743f82a4a4c",
+   "date": "2026-12-15",
+   "title": "Anthropic呼吁决策者立法，要求前沿AI公司嵌入独立评估机构",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1Eak51UnVkUHd6UVJNcC1KV1hDZE1idVdNaTRqQ01yUWhWaGZheUhDaXhXX29lSUg4QXQ0d2tibVhHa2ZPaTMzZV9weDBlMXp3VXB3ZGRxcVE?oc=5",
+   "source": "Jiemian.com",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-16T00:04:47-07:00",
+   "keys": [
+    "27723743f82a4a4c",
+    "3474f7f92c4b060b"
+   ]
+  },
+  {
+   "id": "2026-12-15-0b9addece8f7e4ca",
+   "date": "2026-12-15",
+   "title": "OpenAI’s leaders are pushing for a new federal agency to regulate AI tech",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPODlrZF9hTHl0ZGJPSGVaR2lmaWZMU3U3OHpfZmcxdVRSbXFJLTMtQjNHLVM0dDlBTWRxUVFiQ0hGLThHX1pBS3k4UVBQcUNUX0x5cVZPUU9vcFg1VTlCczQ0c1VSR2FyMmxvOE9sZGNBSWs3TmJXM01BVWJDbHJ5Q2ozdHpQNkZ2MWlLYU5rS2dBZUdMSE8tSEZmaw?oc=5",
+   "source": "AP News",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "美国"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-16T00:04:47-07:00",
+   "keys": [
+    "0b9addece8f7e4ca",
+    "144f69424eebd967"
+   ]
+  },
+  {
+   "id": "2026-12-15-86d190512d599715",
+   "date": "2026-12-15",
+   "title": "深圳推进“人工智能+城市治理”常态化运行",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE53ODFVNTJ6ZlBhRVAzSG1ESUNaZXBCcVphVmhaQ2Z2Qy04MTNpRnRqQl9iOGl2dTlpS1Judk1qVTdheU5nNmZPdXJ5NTJjUXhyM2JnQ3hUOVdfOWJ6T1YxOA?oc=5",
+   "source": "ThePaper.cn",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "中国"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-16T00:04:47-07:00",
+   "keys": [
+    "86d190512d599715",
+    "975fcabcf0e60302"
+   ]
+  },
+  {
+   "id": "2026-12-15-fa11106a284f0eba",
+   "date": "2026-12-15",
+   "title": "OpenAI's Altman, Brockman try to shape DC's AI regulation push",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE40S2g1SXdxX0xjalc5bXNNdU84dFVvbnk3WUp2eUlMWlRnMF9jenNURHRJUWxnaDRKYkhQMS1Hb2gxcnlOempKRnhiN204RWh4b2ptbVYwa2tjQU5laHo1MUZ4a044Uy1LVzNsUVFXekpJbW5mSkM5djZGOHFqYWfSAYQBQVVfeXFMUHZLNkxZeERpbHJlYTRrOEdjQ0dIREpQZTNBWGh5cTBIZzdNNjRjVUhjVjRyU0JlYmRVM0hJeGZRWnEwdEVHWi1ZN2ROSnZVVUZZQ1NFaGNWb1g1RlhzWElTVXFuYV9TVkJlNjMwLXdxaDBxVXJVVFZ6bVZRN09WSFh4TXB2?oc=5",
+   "source": "CNBC",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-16T00:04:47-07:00",
+   "keys": [
+    "3d5bbd77f7492c4b",
+    "fa11106a284f0eba"
+   ]
+  },
+  {
+   "id": "2026-12-15-adaed0e971f63aae",
+   "date": "2026-12-15",
+   "title": "Watch US, China AI Regulation Should be Done for 'Global Good,' Says Stephanie Murphy",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQc3RGbUdzY0FndjVZbjVHY1RiUUV3Vm1scjU0NkhsTDM1YmpnOTlaSTRiSWtmaFFhbUJjQzZmanl0Wl9LanZGX1ljZExqSmdrN19LWUNhTTFRZFQ2dmN0NEJYb1ljZ01wNDlHSFNrOHJfbnVrRDVDRmw3cExEVnNTbnkwczRvNlJHVE0zR1g2Q056ald1TnRxNURKNnp6RjMyU1pYMThYc2hqQQ?oc=5",
+   "source": "Bloomberg",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "中国",
+    "美国"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-16T00:04:47-07:00",
+   "keys": [
+    "adaed0e971f63aae",
+    "eb4788d9598d8a83"
+   ]
+  },
+  {
+   "id": "2026-12-15-6ad1b19c4ab148c6",
+   "date": "2026-12-15",
+   "title": "市场监管总局：围绕AI、具身智能、量子科技等领域研究评价体系",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSENBek95azRpX3RiRG82ZFBUcFk5cVMwMHdxTFA2emx0ZXhPWENncGJiQmtIdGt0TWM5X0pCWFBaUkZBR01TNkY4c04yV1RfZFQ1SXo1OXRfbGZKcldYTlU4X01MMnViWkNDaTRIbVhuamZiZ0E2SGF4c2xVS29RMWxtX1QzeTFYSEVvSQ?oc=5",
+   "source": "21财经",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-16T00:04:47-07:00",
+   "keys": [
+    "6ad1b19c4ab148c6",
+    "9509905f681a8728"
+   ]
+  },
+  {
+   "id": "2026-12-15-19d217d283222b24",
+   "date": "2026-12-15",
+   "title": "Trump, Xi to Discuss AI Safety as G20 Leaders Warn of Risks",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPc1ljRkJqWjZVc1RkWVEyZllMS2FyakphV0hoUnRZTFJXUXdCUHlaRkdDMTRNTFkzYm45d1ZtdjVkRlVmRG0yeU13SmhDY254MUIwLWRsWVpEMm15NXIxc0RTQkRsc3NOaDhibnN2S1pjRkNPR0p3Y1c5SG9PLWJGTnVzQjRUdUpQT0xPV3JaRDM3akdXWER5V0lPS0FMSEEzMlpRODBZQ0lpdzlvaGpkYzFjdw?oc=5",
+   "source": "Bloomberg",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "国际治理",
+   "regions": [
+    "美国",
+    "全球/多边"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-16T00:04:47-07:00",
+   "keys": [
+    "19d217d283222b24",
+    "5d1936f1ba0bc615",
+    "a0bbd801ce4d01e0",
+    "a896f677aad4b011"
+   ]
+  },
+  {
+   "id": "2026-12-15-b6fdf8b81137e5ec",
+   "date": "2026-12-15",
+   "title": "Senate Democrats unveil bill to tax AI data centers",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQmZPNm5GRE9NRTlvV1Y3Nkd5RjNKT25HV2hPdDJFM19DUTAxSmlUR0NFTmpLWFZXeVFVaFNvcHhCQXR6XzdaemtRYmZyRkxBQ3lheVV0QVY4ZS1uaEpNdERSMjhHR3lNLXpvUEQ3YW1UdmdldkItRnpqSWZQc1pzdlhwLW1LMGPSAYwBQVVfeXFMUEZfaEFYZ0hRX1lJS1V0SmVKRVVmd1RwaXd3eWVWV3FJZzBuSEczUGlGQkRlYzJyY3FoTUZLTVZWcDVsZ2ZoTGQ0eWVUOXBldXRhWDdTcjc5cHRwamljV2kyVmsxZ0lYbEtZSWFFSW1CalQ3U3RBaC1IcFpWa2t3cVB0ZTBFaXM2eEYyaFM?oc=5",
+   "source": "The Hill",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "美国"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-16T00:04:47-07:00",
+   "keys": [
+    "37242829a0d32753",
+    "b6fdf8b81137e5ec"
+   ]
+  },
+  {
+   "id": "2026-12-15-ffcf036dee653f00",
+   "date": "2026-12-15",
+   "title": "UN report warns of AI safety risk to children’s safety",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZGE2R29pZWtCcGMxbkF3QUtadGh6Vkhodi01VkQ2NEdCNFdLOFN6V18xWHFQVlkzUGNYQTkwZU5NTjZBS3BFRlNraFI4QjEtRVNKd1ZuWHJNOG5ybzF4UkpHQzRGN2VGRUNudnpVbTQ5TmhlbFh2a3JwWHo2aXk4SkgzNTgtRWJDclY3eHpYckozMWtEdWRnNGVYTEsxclVHeXJkNkVOSlfSAa4BQVVfeXFMTzVwYUhEZUZDVVZMLTRQYlZ2dWlfT050MUFaUUNnakpTdUpQV09ZYlZvTF9FTE5FMm5vNjVvZ1VQb3JUTmtHVWQ5cllKXzMxVmxPVmZvcTloX1gzWm15c2tXOGhVOGpod1JmMHNnMnlhQnBTT2pHQWVqdHFFV0diRjBMZU5lY2Q1b2xKUjF3RnJEd2liRV8wOTVXMHFwZmdzUU93QVVETDlJaDgyUldn?oc=5",
+   "source": "Al Jazeera",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "国际治理",
+   "regions": [
+    "全球/多边"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-16T00:04:47-07:00",
+   "keys": [
+    "4e2ca59a901d56f0",
+    "ffcf036dee653f00"
+   ]
+  },
+  {
+   "id": "2026-12-15-503d47709b4193a7",
+   "date": "2026-12-15",
+   "title": "Carney Urges G20 Leaders to Create a Global AI Watchdog",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYl9OTEZEV3p0OGxKaUc3REozb2o0Wnhtbk9iZEd0UVIyUTFPZFdHWGhsNnB0YlVpeGx4VUlxQ3RRVE1XM0l2YXpmWW1PMEU1Ykp3a3JJYjBfZjQ4WlZhSV9fcjZaYlgzRFdONlNkaGdvUV9SR1BPRnppVmRISk90TENlQ01Pb2FNNFJxQlFaMmNqTWRSNWE4RzRDYTBWSWRVV2tVeHFxQTNCdw?oc=5",
+   "source": "Bloomberg",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "国际治理",
+   "regions": [
+    "全球/多边"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-16T00:04:47-07:00",
+   "keys": [
+    "503d47709b4193a7",
+    "cecf9469ba720c45"
+   ]
+  },
+  {
+   "id": "2026-12-15-71af18b27b0f56e2",
+   "date": "2026-12-15",
+   "title": "N.Y. Times strikes AI deal with Google as it fights copyright battles in court",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSXY3ejBsUVlCLWttdlEzdlhzU3d5VTdOZUZTdTFJcHVsREpxakk5bU9LOWdrenlGMkZWOFFoSVlaVkNjVUtoeWZTSHJsaFdMRXlBTF80SUVSdjUxVFBFQWhnTThzd2QtclpUaEFFVGtJQnlrd2JqS3dQVlpTWFhOWDFwQTlyTjVOa21DY1c2cVhkN0F6U1laNmRaNzRSTk5nZTJLZGMxbi12dUNqNjRBMkRBN3l2d1k?oc=5",
+   "source": "The Washington Post",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-16T00:04:47-07:00",
+   "keys": [
+    "130949d1d154b386",
+    "71af18b27b0f56e2"
+   ]
+  },
+  {
+   "id": "2026-12-15-10ae5e928f629841",
+   "date": "2026-12-15",
+   "title": "To boost AI capacity, Pentagon requests $50 billion for computing power",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNThyLXN3WndhZDMwX3NVLTBKaUhreGpvNDYwWUpiQ3pLX2o1V2w0R01OclFueVI0akVFNFQzR19wY3Foa294YmRmUnp6MkxiMk5wb0ZGMEZKREcwYVUwekdXYktSMHdBQzlIbk9fNzFwckdSMm5GUERpTDdWWEsxQXZxR0NGc1NuYkRNTzF3SXh4WlF0d1F0WGQ1WnQtM28xVXdnU3U1aU9udHJ0bnBxUm42Ti1IaTA0aElPb1FEYXE?oc=5",
+   "source": "The Washington Post",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-16T00:04:47-07:00",
+   "keys": [
+    "10ae5e928f629841",
+    "874e14e4fe4fba0d"
+   ]
+  },
+  {
+   "id": "2026-12-15-84d68660951b9af4",
+   "date": "2026-12-15",
+   "title": "Altman wants safety rules to follow AI models from the start",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQb3J2ZEItdVFyODlwNDl3SVdJWFk5bHVvTWFxc1FTSTZJeFJFOVJXNkF1VjkyM0c0Vi03NFJrd2pSMU9LQUMwSURBVG11M0R2WFYwZEpKLUxPd2hUNHlWTi1ZQ2F2RW5YZ0lMMEdQekFwb08tdXA2WnU0NjFrelZyOEM5WUJnbkRTd0wxZ0tSUEZZOVBrMk1WVG1EMTlZeDlOUFduZm5MbzRTWEdyVW5DWU1SN3dTT212eUJJXw?oc=5",
+   "source": "Politico",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-16T00:04:47-07:00",
+   "keys": [
+    "680fb7c40a4c8d70",
+    "84d68660951b9af4"
+   ]
+  },
+  {
+   "id": "2026-12-15-f0b5acfff1cf4224",
+   "date": "2026-12-15",
+   "title": "Trump rejects AI restrictions ‘to protect brilliant geniuses’ as UK seeks international safety pact",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNT3RndzdqNGl0TC05X2ktbWsyZUlqdUhMMW1kd3pPVDREbXg2VnlrY1B5Uzh6NWlwN3NYYjhTcXVWNjFERVk1ZHVHc1dza3VqUEY5MC1kc2R2NG12NXNXZS1URlBoWGN1MXg1d0RHRjl5dndoNldUVnVlLTZFcXJqN2ZBYTNhQkhSTXl3MnBoYkhUM2gxNnN6V19PUzJPYWJEWTJLN3JR?oc=5",
+   "source": "The Guardian",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "国际治理",
+   "regions": [
+    "美国",
+    "欧洲"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-16T00:04:47-07:00",
+   "keys": [
+    "10213c3fbd6ef00c",
+    "f0b5acfff1cf4224"
+   ]
+  },
+  {
+   "id": "2026-12-15-b8b75dddd6dde5cb",
+   "date": "2026-12-15",
+   "title": "澳调查网袭是否涉犯罪集团 阿尔巴尼斯促设AI安全护栏",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5uNk9uX24wakJhaTBUVzJZYThSS0cyS0lwc3o0TklTbW1HdlhMM2VzMWhjSk14M2h2SDVXMUxmVjVJVVFPXzNHZDk0alhheTltN2M0WEx4c2o3TzBBUkJyZmpnalktSGc?oc=5",
+   "source": "联合早报",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-16T00:04:47-07:00",
+   "keys": [
+    "1dd7635907a3a97b",
+    "b8b75dddd6dde5cb"
+   ]
+  },
+  {
+   "id": "2026-12-15-0b9894d027776640",
+   "date": "2026-12-15",
+   "title": "AI重塑风险管理范式，陆家嘴金融沙龙2026年第34期深度探讨金融风控由“刹车”向价值“导航”转型",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5IOHM4RE13bFQ2ZGViUEJsSkZOU1l5SFM4SFBpRDdBN043cFYyZmVSZ2tqTjNwa1F2WWt0UE9idkxJTFF4OWlsd1JickpUY2N0aEdZ?oc=5",
+   "source": "第一财经",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-16T00:04:47-07:00",
+   "keys": [
+    "0b9894d027776640",
+    "4f8a776762d76ef4"
+   ]
+  },
+  {
+   "id": "2026-12-15-fa5f210e1d8912b7",
+   "date": "2026-12-15",
+   "title": "人工智能伦理法律国际研讨会在蓉举办 两项研究成果发布",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE05Ml82RE9kRm9seml6NEI3aVdCbm50VUplSFZ0YjZuNk4yZ05pTEdzZEtNeW9PUmRBLTVjMjB4WWxLa05qc3p6WWlQQmpYWmpGYmpZRGxWbVU0NkZ4UkNsam5jZXJqTDZTSlE?oc=5",
+   "source": "人民网－四川频道",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "国际治理",
+   "regions": [
+    "全球/多边"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-16T00:04:47-07:00",
+   "keys": [
+    "4a0c584898af87ea",
+    "fa5f210e1d8912b7"
+   ]
+  },
+  {
+   "id": "2026-12-15-0367373fcfa79940",
+   "date": "2026-12-15",
+   "title": "OpenAI pitches Congress on federal, international AI panel",
+   "summary": "OpenAI co-founders Sam Altman and Greg Brockman traveled to Washington on Tuesday to pitch a new federal agency focused on preventing harms from artificial intelligence.",
+   "url": "https://thehill.com/policy/technology/6282694-openai-proposes-federal-ai-agency/",
+   "source": "The Hill",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "国际治理",
+   "regions": [
+    "美国",
+    "全球/多边"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-16T00:04:47-07:00",
+   "keys": [
+    "0367373fcfa79940",
+    "d7ab0bc6476d0d13"
+   ]
+  },
+  {
+   "id": "2026-12-15-87c91bbff3288de4",
+   "date": "2026-12-15",
+   "title": "EU lawmakers condemn ‘double standards’, ‘coercion’ in US MATCH Act",
+   "summary": "Washington wants to constrain China’s ability to produce advanced chips for AI and military uses, but MEPs see “extra-territoriality on steroids.”",
+   "url": "https://www.politico.eu/article/eu-lawmakers-condemn-double-standards-us-match-act/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "source": "POLITICO Europe",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "中国",
+    "美国"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-16T00:04:47-07:00",
+   "keys": [
+    "87c91bbff3288de4",
+    "ede62337e1641841"
+   ]
+  },
+  {
+   "id": "2026-12-15-41fa3598b0021be4",
+   "date": "2026-12-15",
+   "title": "美国忽视了人工智能最重大的风险",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBaVXpnZjRZTWVWaTVXQjRldW5xclZWa0k5WGJLc3MxSGpFTkRDSXNLYURjYkRfSFh2WVFYN0lCYW1pcmN6ekpjRnd5NW14NzN1UmRLYU1DSEZCMW1ZNXVEZE1oOWFraHQ3UmF1Sw?oc=5",
+   "source": "纽约时报中文网",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "美国"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-16T00:04:47-07:00",
+   "keys": [
+    "3ae03c6eaf655ba8",
+    "41fa3598b0021be4"
+   ]
+  },
+  {
+   "id": "2026-12-15-7af51dae21ac74a6",
+   "date": "2026-12-15",
+   "title": "Beyond Usefulness: A Child-Rights and AI-Governance Audit of AIEdTech Tools for Teachers",
+   "summary": "This paper translates child-rights and AI-governance requirements into an operationalized audit framework for teacher-facing and teacher-mediated Generative AI integrated into Educational Technology (AIEdTech) for K-12 e…",
+   "url": "https://arxiv.org/abs/2612.24037v1",
+   "source": "arXiv",
+   "tier": "b",
+   "also": [],
+   "coverage": 1,
+   "category": "安全研究",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-16T00:04:47-07:00",
+   "keys": [
+    "65c97186bd09f199",
+    "7af51dae21ac74a6"
+   ]
+  },
+  {
+   "id": "2026-12-15-637d406a7987f65f",
+   "date": "2026-12-15",
+   "title": "The Politics of Verification in Frontier AI Governance",
+   "summary": "Verification is a key question in frontier AI governance: what technologies and mechanisms can be applied to check compliance with regulations or agreements on AI development and use?",
+   "url": "https://arxiv.org/abs/2612.24531v1",
+   "source": "arXiv",
+   "tier": "b",
+   "also": [],
+   "coverage": 1,
+   "category": "安全研究",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-16T00:04:47-07:00",
+   "keys": [
+    "637d406a7987f65f",
+    "64f777f6efe900d8"
    ]
   },
   {
@@ -386,6 +1169,53 @@
    "keys": [
     "2319fca630b06799",
     "839e7261ff7090ef"
+   ]
+  },
+  {
+   "id": "2026-12-14-84d04228cff81471",
+   "date": "2026-12-14",
+   "title": "Opinion | How Cold War guardrails can help the US and China contain AI risks",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSnFYMkp3bG1HeW82MGtHSmtwX1ZpdDVLM2pCUnV6SV90UUM5cTdkeVBPNUFnUHJEX0xFYlMyQk8tTVl1VnFfcTVwcm1JOWRqYWQ1UnVpMk9vLVdDZXQ3dHg4OHFhODMyNU14REhZNW9CMDBZV3ktSUxjRnNERXNXTmpPWktxTmx0LVlCVWEtTEE2MTZZcGV4WXNoeDZUZi1PYTRZWUNPSVV4UVpLZGZfYmZGbEpmdDkxWjdpQzlR0gG-AUFVX3lxTE9BeXpSbER3SHRiVzJqdXdmUnBRUlZ5Z3FTVTNGR1ViYVBDMXlvaVJXc1Y0NzFpT2JCaFdydVp2N0pFOXF1NUVVQVh3X0JqZ3ZJck1GejFmNXRxeG1GaGhxaEtGaU0yc3Q2VUVneElQSkNOV1lxRjBaQjVQUWhUeXF4TFFkSU9yUDJwaEVXV0hGaW1XdXA1VEc0OE5VZjdMNjVSSFJMNldhNmttSXFILWd6bVZMRGZkTW9EYWhuRnc?oc=5",
+   "source": "South China Morning Post",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "中国",
+    "美国"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-16T00:04:47-07:00",
+   "keys": [
+    "53e985a818dff4a1",
+    "84d04228cff81471"
+   ]
+  },
+  {
+   "id": "2026-12-14-9f105f2be0591f67",
+   "date": "2026-12-14",
+   "title": "Ambiguity-Aware AI Auditing: A Risk-Based Governance Framework for Psychiatric Decision Support",
+   "summary": "Artificial intelligence is increasingly used to support organizational decision making, creating new challenges for governance, accountability, and oversight.",
+   "url": "https://arxiv.org/abs/2612.23553v1",
+   "source": "arXiv",
+   "tier": "b",
+   "also": [],
+   "coverage": 1,
+   "category": "安全研究",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-16T00:04:47-07:00",
+   "keys": [
+    "9f105f2be0591f67",
+    "cc0a896e37555e8c"
    ]
   },
   {
