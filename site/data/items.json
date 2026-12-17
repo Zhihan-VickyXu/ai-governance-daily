@@ -1,6 +1,128 @@
 {
- "updated": "2026-12-17T12:09:00-07:00",
+ "updated": "2026-12-17T15:29:06-07:00",
  "items": [
+  {
+   "id": "2026-12-17-17deb38c861092b4",
+   "date": "2026-12-17",
+   "title": "Governor Sherrill Unveils AI Safety Framework, Announces Joint Effort with Legislative Leaders to Protect New Jerseyans",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxONy10N2hMSUxmWEprSVpWeTV0RFlUY3FHdllaYVQ0Nk43T3ptNWxuc081UnJoQWxfZGVwUUlmMlVJd2t4cmZFVFNGUmV2bWhnMTBxeFlFVVlTTXliSkdPWjI5cTliME5LUngzbDFXZjJweUdlY0lfV3NvbDROTGhSeWs5M040YXJZQTZiUVBMOGdqcTFrU0VKMkZ5TGlFaXNTSDlnUlQzdC1nMFlsYjJNcWNhS3htRUlUSHJtTzN3MFllemVWYkxCMmhCZFZIeEc5QUpPRFQtRXhPZDIyVDgtNUdTZi1mNkd0X05tUk02LVU?oc=5",
+   "source": "Insider NJ",
+   "tier": "",
+   "also": [
+    {
+     "source": "New Jersey Globe",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPOGV0WWhfcjdKam9nMFhTWXI1emRtWHpKY21JQ0FEOGNoS25WZ1FCSmZpd3dRSDFhUEFRZmJzalBoenpDRGZTbUtZd01naDBWajVwc3ZPcmJ0OEtScGdRTWs5NDFIc0VmNkdWcVczRnE3a1NwTmVRY290dmU3VF82bVJpTHNLTmphaXFMblVnU3JSV0xGSXBoQVMzLTZzT0E4U01v?oc=5"
+    }
+   ],
+   "coverage": 2,
+   "category": "立法与监管",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-17T15:29:03-07:00",
+   "keys": [
+    "17deb38c861092b4",
+    "1e1804b2d5375476",
+    "53b5715e47580d34",
+    "d13897694ca7e8ea"
+   ]
+  },
+  {
+   "id": "2026-12-17-097cc87b25259535",
+   "date": "2026-12-17",
+   "title": "Sherrill and legislative leaders advance New Jersey AI safety framework - ROI-NJ",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE44Y0w5UFVwa3hMOGhZb05TY2lsUS1NMEprakpQZlMzNmFnOEhodU5va3V2RmtETVZUVXdDSVhaYmZpUThkN3dxN19zLWpuelMzY1R5eFpnNmNoSmhRaUNtTzRzODhLLUFma2xCODl5NFRuN3NpUjYxSUsxWFNvazA?oc=5",
+   "source": "ROI-NJ",
+   "tier": "",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-17T15:29:03-07:00",
+   "keys": [
+    "097cc87b25259535",
+    "5c3515678816c773"
+   ]
+  },
+  {
+   "id": "2026-12-17-a4a381d86e358973",
+   "date": "2026-12-17",
+   "title": "Sherrill proposes AI safety regulations as other states move to rein in tech companies",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPV3I4aE5lNnBMbmtGT0J1ZlF5a1kwQmpndVl2MnZiWF8tRjMyaFdiRmoyVFU3MzRCZFhSMi0tek90MndsR1VjcXdGNVk2SVBCaTVSYnRrWXAzUFB2a3pNaVZmMzhKb0dEdkIxcUdKSzh0QlJpajZpVUtuNm9aWmhueUhtU3g5QlJwQXNtbDZlTWVHd2pVNEdGR1JfVWRQVWw3WjdhV2xndnFNUXRxcElkbUpGQlZvY29Na3NEUFIwWHJraE4wT2c?oc=5",
+   "source": "The Jersey Vindicator",
+   "tier": "",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-17T15:29:03-07:00",
+   "keys": [
+    "a4a381d86e358973",
+    "aa40732c6c4a3223"
+   ]
+  },
+  {
+   "id": "2026-12-17-0efff6f184a6d691",
+   "date": "2026-12-17",
+   "title": "Australia to legislate 6 AI safety duties in 2027, Albanese tells AI chiefs",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcENsOUUxWTlYSlZrSDdZdzFTR21RZlhEYy13NHN2a2FlMUFJNElsU00xSE5kWWtLSndtcGo1N1hKODVjNWp3SjBhTnNnS1lqVGRjQ1F3c3V4NzMyblZhUXpFdnUwTVNjc0ZVNS1KUTJlaHdLX1laY05YZUl1RGlGSzBaUzFVX3JqeXV6ZlBIM0dFM2ZCbENv?oc=5",
+   "source": "PPC Land",
+   "tier": "",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-17T15:29:03-07:00",
+   "keys": [
+    "0efff6f184a6d691",
+    "114c617f38a34e62"
+   ]
+  },
+  {
+   "id": "2026-12-17-63b4d4087541a29f",
+   "date": "2026-12-17",
+   "title": "Trahan files new AI regulation bill - Eagle-Tribune",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNYXFaOUVZNE94MGs3OVc1ODY3NzlSd05VSmhjVnFOclEwWXluZU9NenVZQTY3R216YnNIT2o3cm10WjZYMUhhX1NCZmN0bWt3Y2EzTUk4c0ZoM09nTVJMOU00WGdvVk9hS3pGazgzaXpEejdKNlRuY0xuU29qZENWc2cwY2wzcUp6dmNDY0haM2k2R1VCbnNIZGZrN1VPTzh4eEhqa29ENmJGdENiaWVmY1BLeHRCR1RoWXVtOHNkT1ZLcVA3?oc=5",
+   "source": "Eagle-Tribune",
+   "tier": "",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-17T15:29:03-07:00",
+   "keys": [
+    "63b4d4087541a29f",
+    "a60e44f2d1a4c4cc"
+   ]
+  },
   {
    "id": "2026-12-17-70ce7338fdd73138",
    "date": "2026-12-17",
@@ -1947,8 +2069,10 @@
    "addedBy": "auto",
    "createdAt": "2026-12-16T00:04:47-07:00",
    "keys": [
+    "203388f8fea57e28",
     "579c0c062faab980",
-    "81091a1caefdbda4"
+    "81091a1caefdbda4",
+    "9ee51639e13886de"
    ]
   },
   {
