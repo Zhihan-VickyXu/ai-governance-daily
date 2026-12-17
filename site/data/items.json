@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-16T15:17:44-07:00",
+ "updated": "2026-12-16T17:38:19-07:00",
  "items": [
+  {
+   "id": "2026-12-16-13a62279db5549ed",
+   "date": "2026-12-16",
+   "title": "UK vows to prioritize AI safety at G20 summit in 2027",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQ3NhNTAxSHkxbXNHRDA3b004dE1ESmk5WEQ1X1l3NEV1RDdpUE9QelpVQVY1ekFqY09rVk90Z1poVnJESHk2S2hBT2V1Wnh5bTNSb0dCYUk4ZExTT0lic0dGT3NwYmZtSm1ObkVkOXJZT1lSVmctU2VybUVkOWZsQjdUaFA3NHd1bWpGNFVKeUJ1S1BiVTZNTnhWT3k?oc=5",
+   "source": "Semafor",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "国际治理",
+   "regions": [
+    "欧洲",
+    "全球/多边"
+   ],
+   "importance": 2,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-16T17:38:17-07:00",
+   "keys": [
+    "13a62279db5549ed",
+    "7625bcf388b8d0fc"
+   ]
+  },
   {
    "id": "2026-12-16-54498bf77c515a4a",
    "date": "2026-12-16",
@@ -175,6 +199,191 @@
    "keys": [
     "2ba245fc2d4b7ddc",
     "920cbd63d24b3696"
+   ]
+  },
+  {
+   "id": "2026-12-16-fb1204765748a62a",
+   "date": "2026-12-16",
+   "title": "治理AI“换脸”要打好组合拳（金台锐评）",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE53SkUxZVhISWIzM2JWcXlGRl8yNGNUOXYwd1NHZVZIMjhDVjVtMF9rT05pREhGNHBaM3NYZlNrTk5GS3ZjM3h1MG1ybUtTa3ZZODlITVVlYlUteGwxYmhKdEI4MWFnaHFqZUdxZ2Nn?oc=5",
+   "source": "人民网",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-16T17:38:17-07:00",
+   "keys": [
+    "538479e8f5a04ffd",
+    "fb1204765748a62a"
+   ]
+  },
+  {
+   "id": "2026-12-16-84357a4acebc27e8",
+   "date": "2026-12-16",
+   "title": "众议院民主党人拟对AI征收新税并加强监管",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQaDNmT0ZLM1Voc0ptRWViV2MtVkdJLVNON3plU3RrQk1OQ0hSdlY2WjJDeEZOelQtcW1tSVF4SUpSX3htbVRvQU45T2ZWMm4za3lMZVdOMGZmcGpmeUE1dkwtNk8wRUJ5U3UzaGpveTZRdmJwZWRPVk9EckxaLXJDU3RDQ3RsSWxnV3NNWFYxM2NlckVnNDZMelhRNmFYY1BxWVBoeHMxZmdmbzhtVG5mdXQyTE9rRGo5WHpJdGZ3dTVfVXQzYmpIMHUtVjhJLS1DQk9nQS1ycE9nVzRZMU1RSWNCTGJwWS14ZmktTjNLdkFET1ZmRlk0b2szR09jWDk5R0RSMUdTTjVVQXprQlZIU2k3OFVjdUxrQ2J4ZjlLVXNQMnVUWlBCVA?oc=5",
+   "source": "华尔街日报中文网",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-16T17:38:17-07:00",
+   "keys": [
+    "84357a4acebc27e8",
+    "e3e4d06c3b62ddd8"
+   ]
+  },
+  {
+   "id": "2026-12-16-e058f61b0e2cac4b",
+   "date": "2026-12-16",
+   "title": "Democrats Promote ‘AI Bill of Rights’ to Retain Human Control",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeDZSTGx3cDBwa0RjTTVRblJfVExUTW1mWlhyOTZmTGg3YmlobWl5djZtbTBwWE1Gd0hCQjYxZDlIVXNzTWFpa0ZldThNVXljZkFrZUVWNUV2eFE3djVuRkRIQlpTeEU3bnN1b2laakZBMVpQUGN5V2JSS1NodFVxNFlzQUtIUUVoZ1dXeE9VM3lJQ2p5VzROcE1CSnc4RkpIWG1YMTk4WENrWmlTb3NN?oc=5",
+   "source": "Bloomberg",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-16T17:38:17-07:00",
+   "keys": [
+    "df92bf3c3ddd0441",
+    "e058f61b0e2cac4b"
+   ]
+  },
+  {
+   "id": "2026-12-16-b919e2a83c8afee8",
+   "date": "2026-12-16",
+   "title": "特朗普与习近平谈晶片合作 称双方讨论AI安全护栏",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1fU2JycVR0c3hzVEdiNEdqMzJDQTQ0QThTY2htcU9KajJuVVBSbmJuVDVqUFpIZEJfVDdKbGFwYmd3cFVJSUJGaU9SMmtUbXRqMi01ejd2QmhXZkRWMEZRaGNoX1VoTlU?oc=5",
+   "source": "联合早报",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "美国"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-16T17:38:17-07:00",
+   "keys": [
+    "7133a620bf693a96",
+    "b919e2a83c8afee8"
+   ]
+  },
+  {
+   "id": "2026-12-16-c131b94bbc6014bc",
+   "date": "2026-12-16",
+   "title": "Anthropic携手Arm推动AI智能体硬件标准，拟向开源发展",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8xdzRRQW1ZbnFHSDRNc3E0cnpWb3BBRmNZYUpiTU1rcnU1dkswNE9lSGo4YWgtbGowb3YxbjFtSTJnMGRpa0hqQmxVOE9yZ3dJU3V6RC1McmE?oc=5",
+   "source": "Jiemian.com",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "政策与标准",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-16T17:38:17-07:00",
+   "keys": [
+    "b56e927e356e4ba9",
+    "c131b94bbc6014bc"
+   ]
+  },
+  {
+   "id": "2026-12-16-317989474940f09e",
+   "date": "2026-12-16",
+   "title": "AI监管法案提案：拟设立类似FDA的独立机构监管AI行业-36氪",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4teHliTTVFRTlrVl82ZHMxS2kyb1pkbXBaX3hMbGRsckVxbmh2eURWY0NXVy0wR21iVkw0dGt5SHVIY2x5b2MzZUJOZmNZQ20yX3RrRk9hRmc?oc=5",
+   "source": "36kr.com",
+   "tier": "b",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-16T17:38:17-07:00",
+   "keys": [
+    "04180709169f342c",
+    "317989474940f09e"
+   ]
+  },
+  {
+   "id": "2026-12-16-8dc408ed048ed53a",
+   "date": "2026-12-16",
+   "title": "AI风向明年大变？民主党发布“监管蓝图”，安全、数据中心、税改多管齐下！",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5STkN0RU9naEc2aFBPdnctUzAyZkVDMFZ6eDdSUDlnNFpNbkdCazhjbWpLOEZOcU4wbTJ2eGt2clFKM3VESzRBRg?oc=5",
+   "source": "财联社",
+   "tier": "",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-16T17:38:17-07:00",
+   "keys": [
+    "8dc408ed048ed53a",
+    "d0e2d8f90cfc1d39"
+   ]
+  },
+  {
+   "id": "2026-12-16-53203642fde2ede8",
+   "date": "2026-12-16",
+   "title": "取决于中国做法 美国不排除设AI安全监管",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQXzVxRUJWRVgxckpoc2ZqQ2xRb0JPc0hUa0RGZE94VDVOeGZ2QUJIa0RNdXFkVFJLc3JESS1HcUFlR0FEek91OUJjMFE5UlFRWDI4QkdTQzN5cWJILWM1b2IxUkZ1Tm5VaGpTUzZ2YU9aWGotQUswY2ZXSHVhdEs1T081U3Fvc25Ea2xQTFMxTGlvaDc1NkJkdUhmZGwyN3EwanVaYmlLMkFoMl9HcXdGd3pfTTVSLU5FenVlRW1pRllTbmd5UmpVSXRWdGtYSVM2cTVZMk1DWjZuWmJpZGR1b0lCVnhPajdPV2VlU21VNFY4Y1VYaXAxRmZ1b291Vnl4SmduVDNKNGFvQW5qSFZkdE5ycUVVT2JRbEtxR3Q1Z2Fjb3M?oc=5",
+   "source": "Newswav",
+   "tier": "",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "中国",
+    "美国"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-16T17:38:17-07:00",
+   "keys": [
+    "53203642fde2ede8",
+    "7dfa4f617d8559d5"
    ]
   },
   {
