@@ -1,6 +1,237 @@
 {
- "updated": "2026-12-18T12:03:35-07:00",
+ "updated": "2026-12-18T15:26:31-07:00",
  "items": [
+  {
+   "id": "2026-12-18-c40d6264edd1bea2",
+   "date": "2026-12-18",
+   "title": "Internet Governance Forum closes with call for inclusive, accountable AI",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0zbXpZSGJaaC0wWlZiMVlRUGtwbkNPQUhZWGZJczh5cnVaU2lBQ3NXZEJCbHBsQlRfdFVydlZHQlBuZ082OWM3TzJreVk4enJYeHI1Q05Jbw?oc=5",
+   "source": "UN News",
+   "tier": "official",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 2,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-18T15:26:29-07:00",
+   "keys": [
+    "47e3e017d2d49b14",
+    "c40d6264edd1bea2"
+   ]
+  },
+  {
+   "id": "2026-12-18-a7c15b9f043646d8",
+   "date": "2026-12-18",
+   "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+   "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+   "url": "https://openai.com/index/human-oversight-of-ai-research",
+   "source": "OpenAI",
+   "tier": "official",
+   "also": [],
+   "coverage": 1,
+   "category": "安全研究",
+   "regions": [
+    "其他"
+   ],
+   "importance": 2,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-18T15:26:29-07:00",
+   "keys": [
+    "a7c15b9f043646d8",
+    "ddaf58aca7083afa"
+   ]
+  },
+  {
+   "id": "2026-12-18-ce13fa3cc8a2bd00",
+   "date": "2026-12-18",
+   "title": "China’s Vision Amid Divided Global AI Governance",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWXRKbG4wclJmWDNORDM3RlVSQ3dhVWxpTmpyUHdJRG5YY0dtT19rR2pVUl9aWUxOWEQ2M0hnRzJBQjlOZ0Ryc1BKNnRrU2VnRzRXTEdhT1ExWEczeVJaZFB0c1l3RzJDMHlydGVLUWF5Wmk1MmZ5Z0ZUM2hlTjdCZE9ySl9pa2NHRkhYemdpYUhPRDBMaTI0?oc=5",
+   "source": "United Nations Sustainable Development Group",
+   "tier": "official",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "中国",
+    "全球/多边"
+   ],
+   "importance": 2,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-18T15:26:29-07:00",
+   "keys": [
+    "ce13fa3cc8a2bd00",
+    "e5e9df5995be58f0"
+   ]
+  },
+  {
+   "id": "2026-12-18-470ed2ff6a614b14",
+   "date": "2026-12-18",
+   "title": "Congress Is Poised to Take the Lead on AI Regulation in 2027",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMGlQVlVPa2JEd0RpeFMyOHREYWJRWGlhZGZTWU1iQ21fY2NLWkdwWHZOOFNNQ0xBTWNGcklaaWRMTzczaTdvSWNiY0tVcDZNY3M1TXhzSFlRMlNTVnM5RU1LUGp6RTU3bVQzanZZWDRtZElnM0NTcG9lcEFzRTZ5ZVF2U0NlaDJtQW9zZDVFMFlmaGFHTVZrYWFFTkE5T1dacFBEMVpOQnVkOGZkUFJXblU2QV8?oc=5",
+   "source": "Bloomberg.com",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "美国"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-18T15:26:29-07:00",
+   "keys": [
+    "470ed2ff6a614b14",
+    "5ed6c1419c9bb2f3"
+   ]
+  },
+  {
+   "id": "2026-12-18-2cafbb8e5e8898d4",
+   "date": "2026-12-18",
+   "title": "Whistleblower Alleges New FAA AI Tool Jeopardizes Flight Safety",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaTlEN0JaLXU3ZnlqMFowc0U4dHNocEF3b1gyTlp1ellHZHdQN2Jhb1M5WElDRGxnVlFkN2pTdEUzVUV0blVJS05zWXFna2lCdHdoUS0tTmZSOHU4UTRHbTljN2twNHlKTURtRGFfRklkZVVES0VWNEtJUkVEZ0NzSHVZaDhLcm1wbmJBTmo0ZzJiY2E2UG4yelROQ2w0NlNsU19NckdXWUplNE5fZl9mQmgyTnI?oc=5",
+   "source": "Bloomberg.com",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-18T15:26:29-07:00",
+   "keys": [
+    "2cafbb8e5e8898d4",
+    "a174fceb78235fa0"
+   ]
+  },
+  {
+   "id": "2026-12-18-3efcac6091de8909",
+   "date": "2026-12-18",
+   "title": "Schumer says putting guardrails on AI will top Democrats' agenda in new Congress",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMFBQRFpmRnhkUm1pcWJZLUlPTWxnUW1nQ1pyT0dnVHJNcUhIS0JFcGpwV0s5Q0ZMbWktYnVIbkFnMVhLYVhhS1o5QTdyZ0xGc3pqUlliM1FzVktPdExhUGEwcXFudVYwa0xsWi1ZWHdJS21vY0w4bWJXVkpyM3AwYkx5RmFod1JYVlFibUU1bkNaLVVna1NwcE9YZVM3ZlhsSDl6REpoYjhOblppZHRrTEQ0Wi1Zdw?oc=5",
+   "source": "Reuters",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "美国"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-18T15:26:29-07:00",
+   "keys": [
+    "38d46b17eba8dcdb",
+    "3efcac6091de8909"
+   ]
+  },
+  {
+   "id": "2026-12-18-2efe1ee7f8a859e8",
+   "date": "2026-12-18",
+   "title": "Global approaches to AI incident reporting",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQOF95UEtvM1V3YnhUQnNKcUJZV3JaMHJyNVduTzM5Sk5Hd3ZSZ3lsY0t4TFZNOVhhZTFkbEZXNDdCbzc4dmJlU3JNajZab3RVU251ajllOTRhR2pGcHM2eF85OVh4Z0N3bWZCZjZ6VzNsTm5xVnN0VGdhOG9mSkNuaVctUU8?oc=5",
+   "source": "Brookings",
+   "tier": "b",
+   "also": [],
+   "coverage": 1,
+   "category": "安全事件",
+   "regions": [
+    "全球/多边"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-18T15:26:29-07:00",
+   "keys": [
+    "1eb291c8634bfdea",
+    "2efe1ee7f8a859e8"
+   ]
+  },
+  {
+   "id": "2026-12-18-6e10463bd683cd83",
+   "date": "2026-12-18",
+   "title": "Fields Medalist's AI safety institute lands US$50M grant",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQXZLMEloSXphdnlTUy1rekFjemozSlB0eThTeGtKTmltMlBIZy1aY1JHbEYxNmJ4d1NBdWZPeDV4TWpYMEtKdnNfV09rVm51UlJXMS1YeERINjh3NW95bmNoV0ZlamwyS096R215X0pkMWJXSi1odEJpX2tDYm02U1YtM2tGUDBBaENVWGF5OVZyOFEt?oc=5",
+   "source": "Dealroom",
+   "tier": "",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "美国"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-18T15:26:29-07:00",
+   "keys": [
+    "6e10463bd683cd83",
+    "6ead862698034e66"
+   ]
+  },
+  {
+   "id": "2026-12-18-4df3291cdf564321",
+   "date": "2026-12-18",
+   "title": "Jacob Tsimerman’s AI safety institute lands $50-million grant from Coefficient Giving",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVkZXeUh4dl9BdU82NzFmVk9GblRWNms1UDktYi11emh2X1RfUlpMTXdLS0dzQnJyMjhER3Z2TUE1YS1aQ1JJdjBvNlQ1UE5MM3F3T2s3SmxoeTFCSVEtdFhfdTQ5dTZkQi0yZFM1RnZJbGMyT0VNMnRhMnRfTmFuM2RWQnBRQ2hydHZyajBYeXhLdVRLM1ZjTjFHb0NMVmpHUF9kODdJOA?oc=5",
+   "source": "BetaKit",
+   "tier": "",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-18T15:26:29-07:00",
+   "keys": [
+    "4df3291cdf564321",
+    "9ce5418fd73d741e"
+   ]
+  },
+  {
+   "id": "2026-12-18-0b5035ef34acb524",
+   "date": "2026-12-18",
+   "title": "How Global Reinsurers Are Approaching AI Governance and Risk Management",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPOHI2UVN5WHpTLTZGRnQ1OGFRbFRzbzB5S25KUFlwelY0bjlWc3NldExINVpWdEFwbEdHVTVhazZyQ3ZnNFBjZC1nbzRFR1h1aHlaRW9uSThfaGRCWXcxa1FKUjdTVjdzcDVYZDUwOGh5cnBYa05KMmNMV1pnb0N1bnd3?oc=5",
+   "source": "Beinsure",
+   "tier": "",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "全球/多边"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-18T15:26:29-07:00",
+   "keys": [
+    "0b5035ef34acb524",
+    "5a93356dba6059b0"
+   ]
+  },
   {
    "id": "2026-12-18-1c6c65c6f223ae38",
    "date": "2026-12-18",
@@ -298,6 +529,52 @@
    "keys": [
     "ef733e632e021211",
     "f2248d1f3ff7a67c"
+   ]
+  },
+  {
+   "id": "2026-12-17-ba8b57d96444fc7a",
+   "date": "2026-12-17",
+   "title": "Latent-X3: Antibody Design for Frontier Therapeutic Challenges",
+   "summary": "Therapeutic antibody programmes increasingly demand more than high-affinity binding: antibodies that modulate difficult targets, distinguish closely related ones, and retain function in advanced formats such as bispecifi…",
+   "url": "https://arxiv.org/abs/2612.28900v1",
+   "source": "arXiv",
+   "tier": "b",
+   "also": [],
+   "coverage": 1,
+   "category": "安全研究",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-18T15:26:29-07:00",
+   "keys": [
+    "828ba25df49304f4",
+    "ba8b57d96444fc7a"
+   ]
+  },
+  {
+   "id": "2026-12-17-9b73434247013df9",
+   "date": "2026-12-17",
+   "title": "Frontier Vision-Language Models Exhibit Jagged Performance Across Varied Representations of the Same Task",
+   "summary": "Evaluating frontier AI agents in interactive environments requires assessing not only their ability to reach a goal, but also how they interpret observations, execute actions, and respond to changing environmental states…",
+   "url": "https://arxiv.org/abs/2612.28098v1",
+   "source": "arXiv",
+   "tier": "b",
+   "also": [],
+   "coverage": 1,
+   "category": "安全研究",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-18T15:26:29-07:00",
+   "keys": [
+    "2daaabf8664f41c9",
+    "9b73434247013df9"
    ]
   },
   {
