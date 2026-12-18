@@ -1,6 +1,398 @@
 {
- "updated": "2026-12-17T15:29:06-07:00",
+ "updated": "2026-12-18T12:03:35-07:00",
  "items": [
+  {
+   "id": "2026-12-18-1c6c65c6f223ae38",
+   "date": "2026-12-18",
+   "title": "人工智能辅助医疗器械注册备案工作会议在京召开",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5hQ2pmUUYzZDg5ZW5EdDdyS29jMW5vX0ZwS0Y0c0xwTlR2U0xuODRoTEtjSkxHc3BXQ1hVWnBOWTlsYlJPaVBvY1JyQ3d2cnBFeTI1U0VfbEg?oc=5",
+   "source": "Jiemian.com",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-18T12:03:32-07:00",
+   "keys": [
+    "1c6c65c6f223ae38",
+    "cad7378162a63f4a"
+   ]
+  },
+  {
+   "id": "2026-12-18-e0b2ea8fdf2c2984",
+   "date": "2026-12-18",
+   "title": "美国四个州起诉中美9家AI公司 要求监督模型安全",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5xOXRDdzJvWEg3bFdmSnZYVUhtT1NxdVFYUmNCNUFNMjlvQWRmM2std3VrTV9ucEVGOFpnYUFBbnByNkdkSGg3MzhBdU1JMU5OdUJOamhMTnd6Z3Z1VnhVbmsxYmM?oc=5",
+   "source": "财新",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "美国"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-18T12:03:32-07:00",
+   "keys": [
+    "524ae9b3dc864471",
+    "e0b2ea8fdf2c2984"
+   ]
+  },
+  {
+   "id": "2026-12-18-ce32872f7cc246f2",
+   "date": "2026-12-18",
+   "title": "Britain hit by more than 100 cyber-attacks a week, watchdog says",
+   "summary": "Exclusive: Wave of hacks supercharged by AI almost certainly makes 2026 worst hacking year on record • Have you protected your passwords?",
+   "url": "https://www.theguardian.com/technology/2026/dec/18/britain-100-cyber-attacks-a-week",
+   "source": "The Guardian",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "安全事件",
+   "regions": [
+    "欧洲"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-18T12:03:32-07:00",
+   "keys": [
+    "afa5be337aaf3192",
+    "ce32872f7cc246f2"
+   ]
+  },
+  {
+   "id": "2026-12-18-36770e36e93f1f3a",
+   "date": "2026-12-18",
+   "title": "中国教育部部署研考安全工作：严防利用AI大模型实施作弊",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5MQmU3a1Y3eHhtT2JWNXNoRGhaQnlXVDREMmJIRVU4bUxidkE2Z3MxN2k2c0JXMGxEOTZGQ0wzamtpYXdnb1hZb1lCaWxyM0g0eTlTSTRqODREUkhUMmpIeTVrUFl1QTg?oc=5",
+   "source": "联合早报",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "中国"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-18T12:03:32-07:00",
+   "keys": [
+    "068faa56c8726b5b",
+    "36770e36e93f1f3a"
+   ]
+  },
+  {
+   "id": "2026-12-18-3ad55626167082c4",
+   "date": "2026-12-18",
+   "title": "The OG AI safety group siding with OpenAI",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUzZfOW1XTTV4R1EtN1FaZkFldjBFS013TkI1Tl9yYmloRUhtT0o3cWZFeDlmUndhZmNYQ2dSSGNXUzhBV2lxb3VnandkZnFpMFVDcWIyQ2pyU2NPVXkyV1hlYTVjc0NKd0d1aVc2RmE2dXlUMzJOTUt4MndzQWcybWRZSGxwSW53aFNDclp0MkdkTXc5aTJzaVo3dDNKRlIxLWxOUDA3VWpfYVJNSTIwdXMtaXNLZy0yM3c?oc=5",
+   "source": "Politico",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-18T12:03:32-07:00",
+   "keys": [
+    "3ad55626167082c4",
+    "9b616c5bca67d89d"
+   ]
+  },
+  {
+   "id": "2026-12-18-ef1e0c4357d3abae",
+   "date": "2026-12-18",
+   "title": "Anthropic is starting to look like the bad guy",
+   "summary": "Transformer Weekly: Lutnick grilled, AI at the G20 and OpenAI and Anthropic both say no full RSI",
+   "url": "https://www.transformernews.ai/p/anthropic-is-starting-to-look-like-clark-rsi-amodei-ai-risk",
+   "source": "Transformer",
+   "tier": "b",
+   "also": [],
+   "coverage": 1,
+   "category": "国际治理",
+   "regions": [
+    "全球/多边"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-18T12:03:32-07:00",
+   "keys": [
+    "8fa61cb1e4f7bdb8",
+    "ef1e0c4357d3abae"
+   ]
+  },
+  {
+   "id": "2026-12-18-52ca5110c267e615",
+   "date": "2026-12-18",
+   "title": "六盘水市以“互联网+AI”监管提升食品安全治理效能",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQYTJYdUhHX2FpSE5FOWtKVEFyM1VBaDI4UVIyV09uWDBpZUdYd0E5TlBhQnFBTzZKWWp3UjVXTmt0bm5STl82RGMwT1FBYnN2UXZzcDBfVXBlamlqQUkydEQ5dTdCaDFELTB3UWcyVUFjRXl4UnJnajdKVHNTekVMZXpTUW5MSEtRazVuMw?oc=5",
+   "source": "Sohu",
+   "tier": "",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-18T12:03:32-07:00",
+   "keys": [
+    "310b9aa2fcfb7de0",
+    "52ca5110c267e615"
+   ]
+  },
+  {
+   "id": "2026-12-18-e99a4e6aed9c7bff",
+   "date": "2026-12-18",
+   "title": "AI Governance: Why Regulatory Compliance isn’t Enough to Protect Your Enterprise",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPR1psSTJhblFCc0VGNmxyclFOaXpjRHh5TGQtR1lUUW5weFFKTjhPMUR1anhxZE53dzlqWXNCYTg1UkNVWEFYZjFxQkFrUHVacWRGRjhidEIyMnQ4aDJtclJjeGkwOGJtbUdheTJQZTdzRE1BM3NZUUp0ZXFNSzJqVlY2bw?oc=5",
+   "source": "Infosecurity Magazine",
+   "tier": "",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-18T12:03:32-07:00",
+   "keys": [
+    "38f61fddd228178e",
+    "e99a4e6aed9c7bff"
+   ]
+  },
+  {
+   "id": "2026-12-18-019ea3d115ad5dac",
+   "date": "2026-12-18",
+   "title": "Scaling Agentic AI with Context, Governance and Oversight: Moving From Pilot To Production",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxObEExbmJ4c0dLVS1LOVpDS2ttdGx0RUxVQ3hrOEx5aG1xMzd6VXVJSHRvdXgxYWNCdnE1MERuRHBTLTEzOUFvMnpoUWFsdHU4b2UzYzVxSlRTcXpsb0lNZGVNOXRnTnhzTDhsQzNnWDlHWVpjSHl4dkxvQTkxdkpLZldSOG5nVkViSzRlTWYwVDBsejNqR2V0T2h2ckt1VGlwWlM2NkpZbXFVRWlBYlJmWk1iUy0zUFMwNDhtYWk4cEExR3VDVmhaYkhmaEszWmlQLUE2ejR3aThXaFU?oc=5",
+   "source": "Demand Gen Report",
+   "tier": "",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-18T12:03:32-07:00",
+   "keys": [
+    "019ea3d115ad5dac",
+    "4719897d26ec04fa"
+   ]
+  },
+  {
+   "id": "2026-12-18-74400f98f8df3dbe",
+   "date": "2026-12-18",
+   "title": "Gov. Sherrill unveils AI safety framework, partners with legislative leaders to develop safeguards for New Jersey residents",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQUGdqYnRSVS1UVG5hUVpRS2pwLTBhSEhDbGJQRy1adnEyODd1RlhyUzRULVViSGxGbkhfOFhXN0l3emhaUEQtbGo3X3lMbVlMZ1RhVmxLM1NWNzlNaDVyVEZ6TG5pbGlNNE5qWE54UUtwVWltc2dWVGpudVRGem1XSVlWdmk5Y2JoTVZaOUlQX0NjNVFpTzU5MEg4YXdLWnZMaG9sRkZpZ2J5ZVBPYnRXTGhocWplSnNwcUE3UDF0bVhlVVl4bGNRUGZYV3d0R2E3cmZaRlR5cFFKSi1P?oc=5",
+   "source": "WRNJ Radio",
+   "tier": "",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-18T12:03:32-07:00",
+   "keys": [
+    "25aa8cc44b52f4e6",
+    "74400f98f8df3dbe"
+   ]
+  },
+  {
+   "id": "2026-12-18-cef22ce389e7d231",
+   "date": "2026-12-18",
+   "title": "Healthcare AI Governance in Asia: Risk and Accountability",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9GVUNVZVcwbDlfenhPN2tMNTdrZGNENlE3dmhkem9rYTJ6b3RzcENEMFFwbFRDS3VsTFloQ1hwdnBHUFJ5N211TzRYelJfSy1GbHE0RENVUXVldU1Nc0JiX2JTSE5yUXJnU01LRFRWeHA?oc=5",
+   "source": "Asian Hospital & Healthcare Management",
+   "tier": "",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-18T12:03:32-07:00",
+   "keys": [
+    "43dc210ee99c6126",
+    "cef22ce389e7d231"
+   ]
+  },
+  {
+   "id": "2026-12-18-d016f53eedddfdfa",
+   "date": "2026-12-18",
+   "title": "Strong AI governance could lower law firm premiums",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZGpHaDk1Sy1RUVNZOWVxUzhoM1FGVGRFbFpsV3VDMFVTbUVGamQwbTZRclJMYjFrVUZWcjZycUZSczlFRWllSnlwcFU3ZHYtN1hJTEtzdE9JaXVoLU5ZU2dzaFc3UFI5ZWtXaC1YZUNaT1ZSMTlSTEx5MWp6am9sXzVOeE53cWJneTF3WGN3?oc=5",
+   "source": "Intelligent Insurer",
+   "tier": "",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-18T12:03:32-07:00",
+   "keys": [
+    "d016f53eedddfdfa",
+    "d844d272bce4fcf8"
+   ]
+  },
+  {
+   "id": "2026-12-17-f2248d1f3ff7a67c",
+   "date": "2026-12-17",
+   "title": "Curtis, Kaine Introduce Bill to Prevent AI from Denying Patients Health Care Coverage",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPbjA4M3Y2bWxvbWJWOWVUSmpwckpZVDdMeU8weWtTWGZXTnFhX21jWWpkM1ZwSEoxZVRBV01sRGdnLUhqOVV0SDlSX3VGWTNsQnB5bURwUmhqYV9xN1J6WnhtVllDMlFNWkstbEhBX1NTSUZ1Yk9sb1poTUtTamNmNE9iVVM2dWM1a0EwWHVBYWdIcTc1V2kxcGhFaHNObEN0UkxKQk1rWjRfOW4wd0ltbHoyMktYbVFWMjdpRkFrV0VQWVpkQ1V5Ukk3SzYxMWcxNUFPM1BB?oc=5",
+   "source": "Senator John Curtis (.gov)",
+   "tier": "official",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "其他"
+   ],
+   "importance": 2,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-18T12:03:32-07:00",
+   "keys": [
+    "ef733e632e021211",
+    "f2248d1f3ff7a67c"
+   ]
+  },
+  {
+   "id": "2026-12-17-aa1a0879ec76e48f",
+   "date": "2026-12-17",
+   "title": "US lawmaker warns American AI giants need to be regulated as much as China",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUHhQcG10YzBxakM4dFhQd1lWZXFOZDNKYVd4bXJLUk1LVUMzMThrakdHUEFub0tXRmN0QXFMSEU4TGVpWG5zOEpPTmNRNzVBUkkwNkxSYkVidzhpYS1HRG9lN1l3ZGlVd2lldldUY0dmMklEcUZFWTUxOWZsNUpKYVY2YlpRN0FFbWx1bjB0QXRTemR6UEMtUmFUU1J6cmtURTBlTFhFLUhxYmpaT25LcDlWeUVTSmRvUklPaWttZFbSAcABQVVfeXFMTkZGOE8zNHBoYWhPZUktMVAzYldhWUtia1U2UHVpbU9IVGhWUzJGVXNuNGEyNkpQMjd5YnI1OGx4WDZUSlBQbVdlTVlJUTIxT0FZMHVDQ3V5OE5ZTkpUVG9aU21zd2tGRG11ZWdXcUhVMExqMzdSRHZQRmg2emhVeUlSSDNNR0lmLUQyX3pDa1FfWWlPYVU0LTlTTXRvX3Y2cTREbjVqWllCREZ6eEhtWHVVLVlIR1IxVXZWY0hUYWlU?oc=5",
+   "source": "South China Morning Post",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "中国",
+    "美国"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-18T12:03:32-07:00",
+   "keys": [
+    "9238b19e9e2a395a",
+    "aa1a0879ec76e48f"
+   ]
+  },
+  {
+   "id": "2026-12-17-28986ba4cec5335e",
+   "date": "2026-12-17",
+   "title": "11月AI剧漫剧：监管与模型双线推进，41亿剧王诞生",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5xanpsVnAyejNLOHExdEtJUnJaVjllWWpfN0xjMENiVV9PbEJROFRtRTZ6ZDB0WEpUbXpMVkNpNVFXU2hIYWdtUE5yb200cm1DcnY0cU1tNGdITC1jTHRkRA?oc=5",
+   "source": "ThePaper.cn",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-18T12:03:32-07:00",
+   "keys": [
+    "28986ba4cec5335e",
+    "7eefc199ccb6a1c4"
+   ]
+  },
+  {
+   "id": "2026-12-17-2ec3fd63ad5b1917",
+   "date": "2026-12-17",
+   "title": "Exclusive: AI voice cloning giant tightens safeguards after congressional probe",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE96aHdOWU1vZXJkbWJsZmJQbmdFTmxYa3RKMTRPMkhscXU4dnN3ajNZajZhNC12YVhhYURBT3NRaWs3cDFISmNia3kyQ3FPMFBSNFlaVXZaV0JoQzY0TzlIN0FsNHF4bEYybk43S05ZNU1tdFpRVTZOOXBR?oc=5",
+   "source": "Axios",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "美国"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-18T12:03:32-07:00",
+   "keys": [
+    "2ec3fd63ad5b1917",
+    "6a660e8d4bef2eee"
+   ]
+  },
+  {
+   "id": "2026-12-17-173ba7d8de556d1d",
+   "date": "2026-12-17",
+   "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+   "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants.",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+   "source": "The Verge",
+   "tier": "b",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "美国"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-18T12:03:32-07:00",
+   "keys": [
+    "173ba7d8de556d1d",
+    "eec27b343011e635"
+   ]
+  },
   {
    "id": "2026-12-17-17deb38c861092b4",
    "date": "2026-12-17",
@@ -1746,8 +2138,10 @@
    "addedBy": "auto",
    "createdAt": "2026-12-16T15:17:41-07:00",
    "keys": [
+    "1285a19339df4d06",
     "94b78c1204b72769",
-    "b5bc87a01397a94e"
+    "b5bc87a01397a94e",
+    "b75e51af167c7bc9"
    ]
   },
   {
@@ -3087,8 +3481,13 @@
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOalE4c1ZVZWlGMFFHcmtFUGdpdU8tM1NZbkxjV0x4V0RuekZTbm1ISVBwcWdHNnY5OFM3OERJVlZES3h3Vnp0VHNqbktiNjJWRzFRbnpDdDRkam1vd2xIUXlpLWVLN0w3TC1rekEyN1RDR1hmaGhpa1oxMzdna1QtMm1NV0tpVE5BWTF4c180aUtVM0VPREpvQ29OM1RKLUhJYW1QR0haTjVoNUN5RUg0?oc=5",
    "source": "CDO Magazine",
    "tier": "",
-   "also": [],
-   "coverage": 1,
+   "also": [
+    {
+     "source": "IT Pro",
+     "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNR1IxWkpfOXRWNjl4WVlJNlpGcnh6bG11YkZ2TWxVbDFQdFE3UjBjWTh6NmRUU2M4U3RDZ05rME9ReVB3MDNkR01ZM09FYjZhdTdhTWNZNUU4VzNWNTlpRGRTTEM5Tm1FWHAzd0VDOWlpR1BuRGw3anhCN1dLZVo0cGhXRVdkeHZmX1ZBWFNCR2k4MFNLa0N2VEZPeFVvUlZnTnFPb29CRXYwRmx4a2xoUkV4Sk0yX2FDLXgwbnBkcERWemR1OGlMRWx0UERkMEczejdncFVRanBNRTJkdG9ORl91QnBaeXNna2Z2dnMzeDN6LXFXd1ZYSUwxbjFObXJi?oc=5"
+    }
+   ],
+   "coverage": 2,
    "category": "政策与标准",
    "regions": [
     "其他"
@@ -3099,7 +3498,9 @@
    "createdAt": "2026-12-15T07:26:15-07:00",
    "keys": [
     "3838677ce07c16bf",
-    "5e3a44929c439e0f"
+    "3fc193b6179d34a2",
+    "5e3a44929c439e0f",
+    "d43000594c7903c6"
    ]
   },
   {
