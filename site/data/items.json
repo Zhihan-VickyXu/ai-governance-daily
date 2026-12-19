@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T11:35:48-07:00",
+ "updated": "2026-12-19T14:41:48-07:00",
  "items": [
   {
    "id": "2026-12-19-d2ce7a80081f54c0",
@@ -58,6 +58,52 @@
    "keys": [
     "0e650d670074485d",
     "6d4f4e0a05fccbf4"
+   ]
+  },
+  {
+   "id": "2026-12-19-d52f1cc51d8ba766",
+   "date": "2026-12-19",
+   "title": "英伟达扩大出口管制范围 要求AI云端商审查“客户的客户”",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8xYXNKQWpFQWxOTGNNWGJyODYwd0lKdGIwdm9XTjFzMGYtRV92NDBVSFBZQTVGaUtfM0JzdklXcWEzdmFxMVRMRlNYcHhjVWlTOFFISDF6YTcxa0oxaGZrWXc1SV9DSHc?oc=5",
+   "source": "联合早报",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-19T14:41:46-07:00",
+   "keys": [
+    "331ebc9300e9a28d",
+    "d52f1cc51d8ba766"
+   ]
+  },
+  {
+   "id": "2026-12-19-7cd46cdcf5c2d009",
+   "date": "2026-12-19",
+   "title": "AI深伪假扮安全局行骗 乌克兰崛起为欧洲最大电诈之都",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE85VFpoNFNfTWhvNml3S3RXTUtLYmJBeFhDcThDd0NrREtmb0NFU3ZKLVpNWDBMQ3pYOEhxZEtjS21PS0FwU0d6Y0pVRW9MekZJRVhGMjRqLWI5QURXSm42elR6MEhXWlE?oc=5",
+   "source": "联合早报",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "欧洲"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-19T14:41:46-07:00",
+   "keys": [
+    "612a5470b59be5eb",
+    "7cd46cdcf5c2d009"
    ]
   },
   {
