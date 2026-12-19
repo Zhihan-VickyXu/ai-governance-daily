@@ -1,6 +1,272 @@
 {
- "updated": "2026-12-18T15:26:31-07:00",
+ "updated": "2026-12-19T11:35:48-07:00",
  "items": [
+  {
+   "id": "2026-12-19-d2ce7a80081f54c0",
+   "date": "2026-12-19",
+   "title": "美民主党拟在新一届国会优先推动AI监管立法",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9qLS15NUtLdjJmb2ZaUlB2S3ZBU3U3cXV5SUlZRXBCZHJlUWVfcU1KUnJJNXJhaV83Z1paR0plNFlOTF9VYjFJa3ZLRUpDdUJIeTBaRmpyWnY?oc=5",
+   "source": "Jiemian.com",
+   "tier": "a",
+   "also": [
+    {
+     "source": "TDM",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPU2piNm1uaDc2LXlDbmppY2pCTUt4X0ZYbFF2YjFidGhWbUYzVWN3dl9aa29qRGNwV0RUU1hQQ25tS0F1bThOVGU3TUE1UnVLbkhtaVJmYmhfR1ZvLUtBWm5QU2RGVGF5Qm92R2hqel84d3hjcTM1aEd0X0w1cUhNdmRqTkRqYmU2YV9kbVdXTnU2cFVM?oc=5"
+    },
+    {
+     "source": "新浪财经",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORHZBWXE3ekdUZDNzU1FCWmNnREcyaU5NMHU1REwwUU84WXlfNWw4Qnk0SmhxMGZNMjN0Z3dOMmZBdG1qeWU1dWp6OW9nV0NydEVqbVI3RmpBeTJRX2xLMUdQUTJxRExXNFpsMnBJNFFLSlV4LWZjbnhaRUY4SUJhQw?oc=5"
+    }
+   ],
+   "coverage": 3,
+   "category": "立法与监管",
+   "regions": [
+    "美国"
+   ],
+   "importance": 2,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-19T11:35:45-07:00",
+   "keys": [
+    "04a1e8a19b743bf9",
+    "54a6f45f408ecd3a",
+    "8fcb8ed2febeec05",
+    "95fc13a2cb9d58a8",
+    "d2ce7a80081f54c0",
+    "f50ccc5309ea8219"
+   ]
+  },
+  {
+   "id": "2026-12-19-0e650d670074485d",
+   "date": "2026-12-19",
+   "title": "博客园给GEO黑产发文170万篇用于污染AI搜索被监管机构罚款100万元- 视点·观察",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE96aUdscDMxRHYyb2g0dWViMVFoa3J2ZDhrbkwxZ0huR3Z1Z0JTSjJOdlFsLWR1Zmd3UEhEekJCUUV0aC05Vl9NclE3bXBPLXRsVVBseEtCeHRuR01yNGtKaQ?oc=5",
+   "source": "cnBeta.COM",
+   "tier": "",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "其他"
+   ],
+   "importance": 2,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-19T11:35:45-07:00",
+   "keys": [
+    "0e650d670074485d",
+    "6d4f4e0a05fccbf4"
+   ]
+  },
+  {
+   "id": "2026-12-19-a52c0b58f5ac4f94",
+   "date": "2026-12-19",
+   "title": "We’re Finally Seeing a Desire for National AI Regulation",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1TdGVFY2l3Yml4MHU1d1VmMlN0UXZKX0Y1R2xxQWZuMXpCaDBiUTB4SzdHWmRyWU5LdEJOU3hoRlp3WjNSQWRsLVlhUEFXckhPblRRNWVqY1NkQXA3YlpDTUFjY21qaXlVdzVrYUhHUmJGRTNBa2Nz?oc=5",
+   "source": "WSJ",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-19T11:35:45-07:00",
+   "keys": [
+    "973dffc166f92ae5",
+    "a52c0b58f5ac4f94"
+   ]
+  },
+  {
+   "id": "2026-12-19-9e760907bf923bae",
+   "date": "2026-12-19",
+   "title": "A four-week hunger strike in San Francisco, over AI safety standards, comes to an end",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNGZ2WjBqLVBNcmhjTG1iU1hzdTdjY3JUSDBVanV5b01sMmVELXZkNjdQcnJfNWxobDNIa2tielA2WTZCTWhIOGVuc3U5MXFaTWpBOXltUEF4MmhIVVhyMTdVTUZQMEJ6X2ZVRXZJcTg3ZXFlbWhaSVRzSXo5UHZONkRaT25zakRJTUdISTNVUQ?oc=5",
+   "source": "The Guardian",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "政策与标准",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-19T11:35:45-07:00",
+   "keys": [
+    "0402a185f46daf85",
+    "9e760907bf923bae"
+   ]
+  },
+  {
+   "id": "2026-12-19-9aaf4345c49372cf",
+   "date": "2026-12-19",
+   "title": "\"AI Chernobyl\": Inside the safety brain drain hitting OpenAI, Anthropic and Google",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVklZQTJZaFlabEhSMlBsR1BJZFJNaDF4UGxEd1dXUFZQUHVMLTRsUmViZTVjWU1QMFltT1Z6R0tnWExlTW1IT21Ja2VXRTRTbUZuS0lCdVNmX0NTMC0xNDdLRE9lNl9QQndXbHpXeEZ2dXZQVV8ycGlzVzg3UmNyM2U2WnE?oc=5",
+   "source": "Axios",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-19T11:35:45-07:00",
+   "keys": [
+    "31b68591e78970bc",
+    "9aaf4345c49372cf"
+   ]
+  },
+  {
+   "id": "2026-12-19-9e884852472bc20c",
+   "date": "2026-12-19",
+   "title": "王毅：共筑保障人工智能安全技术护栏 避免无节制发展和竞争",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9mdHZVMmVkcUdWSmMxSm9JZ2tBdmIzdnR0R3dBemR3Nk1pdUZLOU5oekNucTdXWFRGRVhPZzkzbWlzVzJLdGpCZm9XTFF3c3gzaDJ5XzcwdUMzaVBweGJIVnROejFGQ00?oc=5",
+   "source": "联合早报",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-19T11:35:45-07:00",
+   "keys": [
+    "9e884852472bc20c",
+    "edc10457a0973694"
+   ]
+  },
+  {
+   "id": "2026-12-19-0cc4d55e60486f1b",
+   "date": "2026-12-19",
+   "title": "新闻分析丨多国机构频遭网络攻击 AI相关风险凸显",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE50cGVtYzU4VVdiYkljMndlckJKUjVOeUpJS1hMY0pnTFk4azZpVDZRNEl0ajAwV2dlSEJRWFR4aFZGQXVxR2JZRVp3eGxWT1FuZkRabDZxRnkzTFdtdzZybTNsbTBHazVCVjJ3bU1jU3c2UWNmU014S0VkdFZHa2c?oc=5",
+   "source": "新华网",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "安全事件",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-19T11:35:45-07:00",
+   "keys": [
+    "0cc4d55e60486f1b",
+    "a7d0ecf9931fb7ac"
+   ]
+  },
+  {
+   "id": "2026-12-19-0cc1f2c4ac50fa12",
+   "date": "2026-12-19",
+   "title": "Regulating frontier AI is a job for Congress, not a federal court in Providence",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZ3dHSWRkSzVvSS1Udk1XMktvdWpXcjhqSTY0Zkp6eEEtN3BfX1lNcXBWYzAyVUd4Zjdmek1XbGJuSEN2Y3BKWXZDb1ZLY3V3dzRDWlZBQ2FXQjRYNHVRZHk5M3N3LUZoSERLeG1meERBejJfeDdtVDBSMVRQZ0U2QVZQZHB5dkNoSWJFc09YbVpLWmp5bTVNVlpwTkt4cUFYRUVfNGNxa011UWdXZ2JZU184M2FWTGs5cXJZbW8xdw?oc=5",
+   "source": "Daily Journal",
+   "tier": "",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "美国"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-19T11:35:45-07:00",
+   "keys": [
+    "0cc1f2c4ac50fa12",
+    "d9f790386d92aad6"
+   ]
+  },
+  {
+   "id": "2026-12-19-cf1ebbc4a39e7b91",
+   "date": "2026-12-19",
+   "title": "European Commission Published Draft FRIA Template Under The EU AI Act",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNS2ZtZ3BGZUJlYXhpM2E1eDBjVzNKUlFIUVpFc3d0M3JNQTRra0JMN1A3cDRIV2NRSm9vUFhJTzc0U2V4ZDZpZjMxVkZaa3NQMXFXSlhZZVp3YVllVldncDh2RzlRQkF2X09QNncwNUNvTk5WaEJzN2pHdXc2cncxaXU4Yi1zSFZRVWNhM3FqdzA0RDhlY0NnWVRVUzJFQ2JMRWctcldjSkpUeTI0cTJ1YmFrdVhRZFhKMHlOUXk0UUI4TDM4WUd6YlVB?oc=5",
+   "source": "Legal 500",
+   "tier": "",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "欧洲"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-19T11:35:45-07:00",
+   "keys": [
+    "bde8f072282b365d",
+    "cf1ebbc4a39e7b91"
+   ]
+  },
+  {
+   "id": "2026-12-19-160ffd4821fe77be",
+   "date": "2026-12-19",
+   "title": "域外研究监管动态：AI 隐私审计、算法决策与智能体风险研判",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5jdmhjVE1JR2VLTjVSYlpMb2M1U0JsdDNnNVB6NnFYTWxaYUpIWFRIZ0JiOVJjd01vREZSZTYydno1X0wwck9XT2NUOXcyUENTLUpaRzNNQVhMS0pGSXhlX0traXc1ZWxYWnpWVjllRHJOM1l0a2xfNFBSdWcxaEU?oc=5",
+   "source": "新浪网",
+   "tier": "",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-19T11:35:45-07:00",
+   "keys": [
+    "160ffd4821fe77be",
+    "b4017db3f4146afc"
+   ]
+  },
+  {
+   "id": "2026-12-18-d8dd6b71f93ac856",
+   "date": "2026-12-18",
+   "title": "UN Global Dialogue on Artificial Intelligence Governance - United Nations Digital Library System",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOd3VxWWpUVXA2SkU5ZGZ2NDlqS3JyZ2F3Qll4ZUl6WVlSNU5jY0VWcGJ3OERiMnFlVmh0UDFNNDVGSmRlY2hLWXJDMldIeGlGLUZ1SEVqLXg3Y0RPRnljYnp5TUVyZWdKSXNTellKY1hXZHRqMlJhbkFwUVVmc3dxYjloTG5mVW1lcEJuNkZOV3RELWhkaUlZcVJfSEtrVVZfbUNzak5FQnBncXZjVmh0Ymg0ME1UYkNlWjJLSWx4cms?oc=5",
+   "source": "United Nations Digital Library System",
+   "tier": "official",
+   "also": [],
+   "coverage": 1,
+   "category": "国际治理",
+   "regions": [
+    "全球/多边"
+   ],
+   "importance": 2,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-19T11:35:45-07:00",
+   "keys": [
+    "ca2605d750606a07",
+    "d8dd6b71f93ac856"
+   ]
+  },
   {
    "id": "2026-12-18-c40d6264edd1bea2",
    "date": "2026-12-18",
@@ -69,6 +335,167 @@
    "keys": [
     "ce13fa3cc8a2bd00",
     "e5e9df5995be58f0"
+   ]
+  },
+  {
+   "id": "2026-12-18-b9778b7e47d89b47",
+   "date": "2026-12-18",
+   "title": "舒默：AI监管须列为新国会首要任务",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0wLTZDYUJ4NlBYLS1HV0NHbnJWMXEyaFplNTh0eFhZbFFTQ0xjaG1BVmprdndibTh0ZEpHb3FhaWpYZzNjb3o3VWVURlJfcHJHNmRzOUMyaWJXNWZCRlpHTE05aWd2dzQ?oc=5",
+   "source": "联合早报",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "美国"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-19T11:35:45-07:00",
+   "keys": [
+    "865371c68d5d5ceb",
+    "b9778b7e47d89b47"
+   ]
+  },
+  {
+   "id": "2026-12-18-0327215ba21c200c",
+   "date": "2026-12-18",
+   "title": "EU can’t be ‘kept in the dark’ about AI risks, new finance watchdog boss warns",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQcTNKR1kwbkZJWGlhcG5fQWdzMkthNm9ZUmFFQ2hsdVRLX3lFY0JTcXFBTWpkWm5yMkxpSk1vYUh2Ni1pM04tM1U5dkhIYUEzQWx6dG1KS0pJWmFZZ2Z6cXN4cnU1VTkxbkNpQzg0MGJLSzNncEFLclNsMS1Ya2lMaDR0Nkc?oc=5",
+   "source": "POLITICO.eu",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "欧洲"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-19T11:35:45-07:00",
+   "keys": [
+    "0327215ba21c200c",
+    "18c9e6f7ab935420"
+   ]
+  },
+  {
+   "id": "2026-12-18-f00a4f2a8b5a0afa",
+   "date": "2026-12-18",
+   "title": "Exclusive | OpenAI Reverses Summer Safety Shake-Up After Researcher Clashes",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNN0l4NzhiY3BabEJHTnpjM3lnWGFZOGpIeHNxTFp3a2RNMm4wX3FScjVLMTktQ2VNb0M1UVNUM1VJXzNwdVd3UG9UOG0wdGh3d2x2dG1pTDZFdG9YUlZYaFp1RDBrUGQwREY2RExLc0l0UmxZNWswaFQ5T3dJcEk5QzA0enZIR1FnZ0pRd0psaEUybjIyS3lhR29nM0RkaG03aEE?oc=5",
+   "source": "WSJ",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "安全研究",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-19T11:35:45-07:00",
+   "keys": [
+    "c81e43eff32abe4f",
+    "f00a4f2a8b5a0afa"
+   ]
+  },
+  {
+   "id": "2026-12-18-d2f0d4501e450107",
+   "date": "2026-12-18",
+   "title": "Anthropic扩大Claude AI研究安全防护，将限制下一代Opus模型参与大模型预训练研究",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5mcVg0aXFaOTVRS1JYMk9ndUk4T0Q5Q3FoZU1KdTVFZ1dYUzdPR3hUM1JiV1pCTXQzYnE3R2VDSVdJazNnZVBTOXFwRGV3UzZIekFtSlZZZGo?oc=5",
+   "source": "Jiemian.com",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "安全研究",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-19T11:35:45-07:00",
+   "keys": [
+    "ca7e810e50a1c9ea",
+    "d2f0d4501e450107"
+   ]
+  },
+  {
+   "id": "2026-12-18-39edcee7058673e7",
+   "date": "2026-12-18",
+   "title": "林顺潮：监管支援双管齐下 筑牢AI发展安全底线",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNU2lfSlNEbHNLeXNNYl9QZ3F1cGU2NzN3cllFeWJpS1VaMkZGNWhtX25WcFFaNGdTNmNjUE5nbGVnOXpja2NJbW5yS29DX1VkTDdROHZxc3hPcHNhVW9XN1l3VkV1aHItMFZWcEFUNHB1RHhlcG41Z2oxRV9MVWVNcFdYb2s2UVZkN1JjRmdMaGtOc2Fa?oc=5",
+   "source": "紫荆网",
+   "tier": "",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-19T11:35:45-07:00",
+   "keys": [
+    "13cef1c1fa65ee5f",
+    "39edcee7058673e7"
+   ]
+  },
+  {
+   "id": "2026-12-18-85e1d920e471f63d",
+   "date": "2026-12-18",
+   "title": "美民主党新国会锁定AI监管 与川普科技政策分歧浮现",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxQVkRwRHNtNXJLX29ud2hJaThEZzhJU0pKMEExTUliQjlfTmJVU19lWFJka2k3Tkx3Ty1kNUZla0IyeEFFN1ZNTzl5N0hMdXg5OFk4NnVTdFpMWXlNYjBiUkxhUWVOUUpTcXE3ZDdiazh2MURLQnJGNTMxWlNvcG1tc2poVFdKVDNRR294Q1YzbzA3UWU0N0JGNU1VNDNia183aDZwc2JpckJlT1NKRUx2LXkwU2tHNW9QYjlvSldicXhTTkdZRC1ydmE3TDJjQ0ZORE1ScEl5cE54SF9HLUpCenhZekxJVHRIR1JRUmpCT3c1dGZhaGRoenc4Sm1PclV3ZlhjUUNNNjZqYjhWUzlPV3VyYkdJd0U5UlRhQkNmWXQyM2M2TmtJN3V6enU3bm56OVVBcjQyVi11MWk3c0FEZ1A0cTZ5bldxM1RZd05KQWlVamZKTkJ6N0FCb3UyVVdFeTNfYzN3?oc=5",
+   "source": "SWI swissinfo.ch",
+   "tier": "",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "美国"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-19T11:35:45-07:00",
+   "keys": [
+    "85e1d920e471f63d",
+    "b58785cbbe7e31f3"
+   ]
+  },
+  {
+   "id": "2026-12-18-b41e1bca53fcc3c0",
+   "date": "2026-12-18",
+   "title": "AI狂热会否引爆银行业风险？美欧监管机构发现：连银行自己都难以厘清敞口",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5MdHJydHZydDNhLVpvU0hqWXVobmIyNkdHSDA1WWZFQ2FXTGNQMVNoVjlLR0ZEbDdQVmh5cGY3V2g5eExIeV84T3M5ano?oc=5",
+   "source": "凤凰网",
+   "tier": "",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-19T11:35:45-07:00",
+   "keys": [
+    "0c746aa0da7ba6a6",
+    "b41e1bca53fcc3c0"
    ]
   },
   {
@@ -529,6 +956,29 @@
    "keys": [
     "ef733e632e021211",
     "f2248d1f3ff7a67c"
+   ]
+  },
+  {
+   "id": "2026-12-17-32c84c224897dbd5",
+   "date": "2026-12-17",
+   "title": "贡献AI安全治理中国方案，360获世界互联网大会杰出贡献奖｜智启乌镇时刻",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBhTU1Pd0hNZ2RiQ2FTeWdUWkZTMldlNE5CbjZucWQwa0gxbHdkS1pBdHdWVXJSczhMdnB1N2Y2X1BrUTlwQ2trUW8zSExXZw?oc=5",
+   "source": "川观新闻",
+   "tier": "",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "中国"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-19T11:35:45-07:00",
+   "keys": [
+    "32c84c224897dbd5",
+    "eb099de94a99c3e7"
    ]
   },
   {
