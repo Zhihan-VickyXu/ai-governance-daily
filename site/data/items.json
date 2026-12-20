@@ -1,6 +1,105 @@
 {
- "updated": "2026-12-19T14:41:48-07:00",
+ "updated": "2026-12-20T11:36:41-07:00",
  "items": [
+  {
+   "id": "2026-12-20-a3c51dc139202f1e",
+   "date": "2026-12-20",
+   "title": "北京首个人工智能安全产业园开园",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBKc2RlMlprazJRdDMzNTdNaUtIQ0tWTHB4SkdFcHhoT000YVNrdXdlU25JYVFDZTJxUW1vR192R1VzcWx5LXdsNWc2dElKaTRtS2pjMUhMdzA?oc=5",
+   "source": "Jiemian.com",
+   "tier": "a",
+   "also": [
+    {
+     "source": "第一财经",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5XUE9rdkNxVFQzQUFwRlo0RXAtcGtBWVdlZ0NiV2lVXzg5Q29RaTlPQUg5ZzV3Ry10ZHNZVUF6ZFBBOHRHUHo2ZTZLRVVUYXdxcVow?oc=5"
+    }
+   ],
+   "coverage": 2,
+   "category": "行业动态",
+   "regions": [
+    "中国"
+   ],
+   "importance": 2,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-20T11:36:38-07:00",
+   "keys": [
+    "27da9d7d28e468c6",
+    "350bdc87be0ea9ee",
+    "59bd648a2dab9320",
+    "a3c51dc139202f1e"
+   ]
+  },
+  {
+   "id": "2026-12-20-0a7df9f27f48174e",
+   "date": "2026-12-20",
+   "title": "美国参议院通过先进AI芯片出口管制法案 众议院料于周一表决",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE81b05pZDJwX2EzaGVxVHZ1bEw1NUNueTg4RHVPTGVGVFRwZmI2QVl3a3UyMU5XWUFDTWRnaHhRWmJmZUdhQ0FqWTVCZw?oc=5",
+   "source": "手机新浪网",
+   "tier": "",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "美国"
+   ],
+   "importance": 2,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-20T11:36:38-07:00",
+   "keys": [
+    "0a7df9f27f48174e",
+    "f8c51d353a2a16cc"
+   ]
+  },
+  {
+   "id": "2026-12-20-d36ab28b6a59141d",
+   "date": "2026-12-20",
+   "title": "[共同关注]一问到底：AI“越界”入侵 如何筑牢安全墙？面对新课题 中国如何完善治理体系？",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRElKdDZIWEdpcjBHWnhlYlZxMFJ6ckw4YzVHX3hDMU1nOEpaUTlDeUY4bGxTVzJiU0h1UzRCMWpfT3hRSXFiX1RPUVZ2bFViUVdMd0JIc1FoaUk5SzhiMmxabHZiYVItcS1JQWhESkhzUkgxWFlXY3NlajZvaWFUeVJFTHNyTHZLRVZJLU1ha2JTclhFUDdr?oc=5",
+   "source": "央视影音",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "中国"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-20T11:36:38-07:00",
+   "keys": [
+    "ccdeb86e7d124755",
+    "d36ab28b6a59141d"
+   ]
+  },
+  {
+   "id": "2026-12-20-cf43d239692fba8b",
+   "date": "2026-12-20",
+   "title": "7 AI governance failures CAIGA is designed to catch before they become audit findings",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVUtUNjlSdFNmMVhab1NScVhaVk51S2RKendIRUFOLWMxakN0dVUyR0Rya0ljYTU0SWhWbnlMTWhxbUxZZVMxeGVfZUYyWDlXUlZPTGpOSnJFYWE0UDFrd3k1NGhNbmFJMENGYkFuMHA4WVpyZHFKNW03S0JHTWxRcFEwbmR2UlQ3TzlVdHpLYUxvTWpIeUw4eFc4bFlJaDFQcHo2eUhmekhBUi1SSnljU25qdWxjQkpLa3NYMXMwQWVaZw?oc=5",
+   "source": "Security Boulevard",
+   "tier": "",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-20T11:36:38-07:00",
+   "keys": [
+    "cf43d239692fba8b",
+    "f4d0630f1d81e460"
+   ]
+  },
   {
    "id": "2026-12-19-d2ce7a80081f54c0",
    "date": "2026-12-19",
@@ -58,6 +157,213 @@
    "keys": [
     "0e650d670074485d",
     "6d4f4e0a05fccbf4"
+   ]
+  },
+  {
+   "id": "2026-12-19-be4a6e14da8472a6",
+   "date": "2026-12-19",
+   "title": "AI告诉你丨下水游玩风险大，安全提示要谨记",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9yVzBkdWNtMEVRaks0TGRpT2VHb2RLOXh6WjNCWnRXdlVsNVI3b2kzc2ZMNVFQNngxZ1R6TXdzT1RhYzJPdjI1V3M4OEpYU0pRYWxSWDRzVmlhZ0ZqbmhKMQ?oc=5",
+   "source": "ThePaper.cn",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-20T11:36:38-07:00",
+   "keys": [
+    "3ac4b2f595183ed7",
+    "be4a6e14da8472a6"
+   ]
+  },
+  {
+   "id": "2026-12-19-32c10e11a235155d",
+   "date": "2026-12-19",
+   "title": "Only one-third of English schools have meaningful AI policies",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNkZWNmR3SUdqMTdNZnlpWndOQktONjVFUTBua3k1STRUR2NMazI3Y1k2Vm1GV2Y2Q2t0NUozSl81UEJMTVhnNlZlb3lkVHRpdUlDSUhfYTVYUmZfeEo4dWJaTXVFd2o4Vms4UDJHVGJxTmMybXlVYS1MYl9NZGhnSHlIcXQ?oc=5",
+   "source": "Financial Times",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "政策与标准",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-20T11:36:38-07:00",
+   "keys": [
+    "32c10e11a235155d",
+    "61f2ca7e554ba0fb"
+   ]
+  },
+  {
+   "id": "2026-12-19-89cfd9909639aae3",
+   "date": "2026-12-19",
+   "title": "Hong Kong businesses warned of AI automation risks as 7.5m records compromised",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNT2tva1lLUGxHaWpBUWZOcTNsR0U0MnQ3LW5yOEJrV2NVTXhQdnV5TklLRnE3VGo4VEdGTlVQYnRndWVrU0V5MllEM0FHTFc5SWFFRnZ5YjM1Q0hfMHBQV1NCN2lGNlVyaW13bnpVazgtUlBQU1gzYmthT21Idm8yUVdaVjVQeXpSams5cGp5TEszZVJnVW5rSFBfVERVSjZzVW5jdWVER1VXQkNXdnlyT2JCZ003TERjdGlrVzc0QkNUekhmaWtEaTZtTlRZQdIBzgFBVV95cUxONXF4R0ZuVkgyQVVIcWtsd2p3Qlh5M1NPcWQ0bThLd0s3ZVgxTXh3UEF4UUxaUklqbHV0ZHFpRHdYUjBXdnNXWGNlc3VaOExRX1Y1bXpybC16bTVudE9reklueGljajgtN2VaaXJ3MDZIYjRpdGczd2hYRFpzVG4yaC1BbWZNY0ZPbG1GOUhfOTlwcjVJTkd0UGhTRTQwaGt3emlvUTlUcWd6NktoeXkyd2VhNGQzR1BSTEV6eUpHcHdQRXRNOG01azZPaG04dw?oc=5",
+   "source": "South China Morning Post",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-20T11:36:38-07:00",
+   "keys": [
+    "89cfd9909639aae3",
+    "bc4864d480360d59"
+   ]
+  },
+  {
+   "id": "2026-12-19-845d686a0b10f81c",
+   "date": "2026-12-19",
+   "title": "担忧AI安全，美主要科技企业接连出现员工离职",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB2Y3k4MEdmNGJud2ctMEJHODBiNFFhQ2dEeGc5TTRIdnBCTDU3ZFFObFdlbDF3ZFVEQXJFaDlra2JtZC1zS0MxRTNvNWRYNUdxR2JlaU9SWF8?oc=5",
+   "source": "Jiemian.com",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-20T11:36:38-07:00",
+   "keys": [
+    "6861ae1cf7b9871a",
+    "845d686a0b10f81c"
+   ]
+  },
+  {
+   "id": "2026-12-19-98983098badfe6db",
+   "date": "2026-12-19",
+   "title": "国家数据局：构建面向人工智能的数据就绪服务体系，推进数据基础设施技术标准、业务流程与服务接口等适应性改造",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1VbHdzUWVKMjE3Y2ZCdDU2YUxQR3VMdUhNNWtGWXJlSGpvUFJ2Tk9GTTJoR000VjBZTFNndTI1SmIzVnFqM3BDb2pkLWVVeUhJY1pTZDk4d20?oc=5",
+   "source": "Jiemian.com",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "政策与标准",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-20T11:36:38-07:00",
+   "keys": [
+    "11d78fb3988508de",
+    "98983098badfe6db"
+   ]
+  },
+  {
+   "id": "2026-12-19-af1ac144b9dd0b81",
+   "date": "2026-12-19",
+   "title": "Harm or Hazard? When Your AI Event Becomes an AI Incident",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWDR2TTVQdU1GVTZ1WXlCYnBTMnM3bE5qT1N3Mmdwd0NsZGpaX093cjZfWnhhdkVDb3ZpR2pDTF81ZVQ1bml5VGlfeWNta3FwaFY4QXRHRl9OSU9XOEt1ajdBV3RVTnU4d3BENEVhdW9CeVhjaGFfQ0VEUEdlN3UyMGptNG8xeUdCR0taekI2WGQyYkprZ3NZdnVVaW1YclF5RzhWTQ?oc=5",
+   "source": "IAPP",
+   "tier": "b",
+   "also": [],
+   "coverage": 1,
+   "category": "安全事件",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-20T11:36:38-07:00",
+   "keys": [
+    "4cb1343262770227",
+    "af1ac144b9dd0b81"
+   ]
+  },
+  {
+   "id": "2026-12-19-55f573820c12dd86",
+   "date": "2026-12-19",
+   "title": "忧AI安全与失控风险 谷歌AI研究员南达宣布辞职",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxPWGM2YUVqSGJGN05oMVlHVU9fZGl5TjFjU1NxY0c5ejZFR3F1OTBQUVRxR185TklPREs4M0x5UVl0N2M2RzBXQzBFVXNYRHpPUHdYdEJOYlNQWU5PT3BQLVJsXzVNYVZUWVBjYUNtQng0ZElydkxETXVubHlRVGN4U3NBWVJMR2tEdTNYZGhvbjBtWG80Z0pjd0lhZHFFcTJqUFZCS1BBLXVyUmZqalFWVVk1Nmgzd2hiWXBLa3Nmbm1XUmF4bGZtZmV3VmJQbU1TRlhYbXd6YzU4bzVwdGs3dkVSWm0wQU1DT0R6NjZRcFhhbkZERWVfeXBraEVWckdKaTlWVDkyUkVPYW0zRE5ObWhValgwaHB3T1B2akFqU1NPeFRaZGJ0SldpaWZla3dpZkZSOGRjbTFncHFWS3c?oc=5",
+   "source": "Newswav",
+   "tier": "",
+   "also": [],
+   "coverage": 1,
+   "category": "安全事件",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-20T11:36:38-07:00",
+   "keys": [
+    "55f573820c12dd86",
+    "8e9e2ceca5953ebe"
+   ]
+  },
+  {
+   "id": "2026-12-19-c7df3b344be6d889",
+   "date": "2026-12-19",
+   "title": "跨境治理协作｜欧英、英印开展对话，推进 AI 安全与网络金融合作",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE81YWNJaEpMLXhzcjdScVJTc0lGRzNQcktRZXd4ZEtuMDMteEh4aWpuNWVLTXBPTHFuYk1aYTlRZVpmQjVQajFDYWRjWlExSG9qbVZxVnlQdnR3TVpIVGp3M1l6RkQ3ZE90YjBwMnFCaTVyUQ?oc=5",
+   "source": "新浪网",
+   "tier": "",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-20T11:36:38-07:00",
+   "keys": [
+    "779fe7f7a7fa7bbe",
+    "c7df3b344be6d889"
+   ]
+  },
+  {
+   "id": "2026-12-19-6a623b2939152018",
+   "date": "2026-12-19",
+   "title": "域外数字规制：欧盟、英、澳、巴、日近期 AI 与数据政策立法汇总",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVUZWaDFtamFLWG5GdHR2YjJVREU0amZYQUp1aEhiUURhMUJCVzBudVUwOWtKOUlCLVVWR2ZrcHBDTkloNzF5WEtXbG1wcThKYTdpOExsT2ZmV2dERzdWSHEtX2xvWkdpZXpwSWNqSjB4cUlHWlc3b08tRV9laUJTS21TVUhPNWtYX1JvSHZBVQ?oc=5",
+   "source": "新浪网",
+   "tier": "",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "欧洲"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-20T11:36:38-07:00",
+   "keys": [
+    "6a623b2939152018",
+    "b37bb9128d3391c7"
    ]
   },
   {
