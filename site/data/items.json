@@ -1,6 +1,29 @@
 {
- "updated": "2026-12-22T13:30:19-07:00",
+ "updated": "2026-12-22T16:33:04-07:00",
  "items": [
+  {
+   "id": "2026-12-22-183d9b479383bf74",
+   "date": "2026-12-22",
+   "title": "Bringing real-time security oversight to AI agents",
+   "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+   "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+   "source": "Google DeepMind",
+   "tier": "official",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 2,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-22T16:33:01-07:00",
+   "keys": [
+    "183d9b479383bf74",
+    "425f3accf72fdd1a"
+   ]
+  },
   {
    "id": "2026-12-22-90c6cf302cc5ddd5",
    "date": "2026-12-22",
@@ -45,6 +68,75 @@
    "keys": [
     "b9abd2bbd2b638e4",
     "c21a47d814219666"
+   ]
+  },
+  {
+   "id": "2026-12-22-88295df9485f318e",
+   "date": "2026-12-22",
+   "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+   "summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission.",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+   "source": "The Verge",
+   "tier": "b",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-22T16:33:01-07:00",
+   "keys": [
+    "2f0e5b6b44b22971",
+    "88295df9485f318e"
+   ]
+  },
+  {
+   "id": "2026-12-22-420f8945b0efcdf0",
+   "date": "2026-12-22",
+   "title": "AI Safety Watchdog Warns Humans Cannot Fully Account for All the Risks of AI Misalignment",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVENKMDlPQUJXaWxmM3ZUdzUwS3BtVzNwaldxd3dENGJkZWtMbndFVUJJbTZKYjJwTzljTDFHZnh4OTduNFpzcHVkYjBSSHkxdlRNcGJjdU5TMHpIbmlGU3VsX3UwcktxMG80WjY2emh4RFRaX1RSWTNZUkVtX1RyTVBvNUtXTnhXSDFQcExkeDRpeEItdEt6TDRGX1ZueFZ1bHRFQVVBN0VGanF3TFUyVGl0U0xJYU9UaF9xaw?oc=5",
+   "source": "Gizmodo",
+   "tier": "",
+   "also": [],
+   "coverage": 1,
+   "category": "安全事件",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-22T16:33:01-07:00",
+   "keys": [
+    "420f8945b0efcdf0",
+    "7ed1c0bdce6a419c"
+   ]
+  },
+  {
+   "id": "2026-12-22-8fb29c6963c8c33c",
+   "date": "2026-12-22",
+   "title": "Stanford AI Governance Lab Policy Fellow 2027 – Earn Up to $115,000 Annually in the United States",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9RUWVqVmRvTWwtM3dBRGducVNVbkVuUTRpWTFraTJmaTZjTmdWVk4xMngwRUlkZTBDdFhlR281VV9yQ3lBVzhMNDg3b1E1bjVUcC1wWEtCQ2w1OE9JRWVHeDV5Y3dWN25PSHZvRV80elhBdw?oc=5",
+   "source": "Global South Opportunities",
+   "tier": "",
+   "also": [],
+   "coverage": 1,
+   "category": "政策与标准",
+   "regions": [
+    "美国"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-22T16:33:01-07:00",
+   "keys": [
+    "8fb29c6963c8c33c",
+    "d07108ab67f43275"
    ]
   },
   {
@@ -660,6 +752,30 @@
    "keys": [
     "a9961c656473cca8",
     "eb6c2fdd8b129a14"
+   ]
+  },
+  {
+   "id": "2026-12-21-7ca37bc8030a5314",
+   "date": "2026-12-21",
+   "title": "[正点财经]国家药监局：全球首个人工智能+脑机接口标准中国首发",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZEJoQm5GUVJQNHhHUG1aMHQ0TllIcjA1Y2lvVTQ5UTVPb1lfU1R6SDl4R2xMVjAzajQ4a0dadGlrcDk0ZHpkNzQxOGRCXzlzT3AxSk5DdXVuZnlEMWZ4WEpmOHctbkRKM3FIRktDTENZLXh5LXR6ckFDNTlsTGxlaWwxeXI1NlUwdzF5UVJ1UnFuM3BOLVR3?oc=5",
+   "source": "央视影音",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "政策与标准",
+   "regions": [
+    "中国",
+    "全球/多边"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-22T16:33:01-07:00",
+   "keys": [
+    "606d342e0e3105fd",
+    "7ca37bc8030a5314"
    ]
   },
   {
