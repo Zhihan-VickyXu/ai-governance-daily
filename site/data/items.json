@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T15:10:47-07:00",
+ "updated": "2026-12-21T18:02:16-07:00",
  "items": [
   {
    "id": "2026-12-21-63bef2d2999649ce",
@@ -30,6 +30,75 @@
     "63bef2d2999649ce",
     "7a106abf2ac01bac",
     "85ac9449323555fd"
+   ]
+  },
+  {
+   "id": "2026-12-21-88248a8df0619de5",
+   "date": "2026-12-21",
+   "title": "美国国会通过人工智能晶片出口管制法案",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBuWURZV3pSeGRmZnZfUmZQUTBmM2FwQW5CQ2xicTJDMnA1VzJnV1lFbnRyNUpfNjVJZVR3SzVpZWFZNXdkdFlxRDVUMFo0TVpCZ1BoR2xleW1DSU1GNmdxWVprMndkNzQ?oc=5",
+   "source": "联合早报",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "美国"
+   ],
+   "importance": 2,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-21T18:02:13-07:00",
+   "keys": [
+    "88248a8df0619de5",
+    "e11d81e9810a7f05"
+   ]
+  },
+  {
+   "id": "2026-12-21-d0c2003dcfed853b",
+   "date": "2026-12-21",
+   "title": "House passes bill to tighten AI export controls in aftermath of Nvidia hearings",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOd3pydVU1bkN3RUhxZDBBUGRWcHAxc1I2endldUlhZDBxczhwdXRGbkdpMmQwdDhFVDZPa2Q3OWpST2xfcEI0T2llWjk1aDR5aHkwZTdaMUFPY0JiYUYtQWNrRnRyaF91VDRhVEhueXd2OHJqcUxYS0h5MDZidHhQemJtMmpGSFluVzlvN1VMX28xVGd1M2cwM2Nn?oc=5",
+   "source": "AP News",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "其他"
+   ],
+   "importance": 2,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-21T18:02:13-07:00",
+   "keys": [
+    "aeda74c530037aff",
+    "d0c2003dcfed853b"
+   ]
+  },
+  {
+   "id": "2026-12-21-1c6499c2ad5381fb",
+   "date": "2026-12-21",
+   "title": "众议院通过人工智能芯片出口法案，规定云端访问与安全要求",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWmRSWXZocXRlWVdWWTlLeGxueUlfYVdkaHRpeGdMd19GaGxmQmVMMzBZN0tReVMyZDN1ZFZIR0pMSmFPQms1dXpxR0hQZXFIVUEwcGtuVWJxSWdNWUZkUjBFXzcwV2FnZ0VKcDY5Sl9GYVdqQzdDckNQQ3YtaVpBVklsYVk5Z3VtSExhMlNMdzJNZE5oZ1pLUDlVbHpJUQ?oc=5",
+   "source": "Unite.AI",
+   "tier": "",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "其他"
+   ],
+   "importance": 2,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-21T18:02:13-07:00",
+   "keys": [
+    "1c6499c2ad5381fb",
+    "7ffa7a424bdc3ca9"
    ]
   },
   {
@@ -123,6 +192,144 @@
    "keys": [
     "a9961c656473cca8",
     "eb6c2fdd8b129a14"
+   ]
+  },
+  {
+   "id": "2026-12-21-b450eb874cca60d0",
+   "date": "2026-12-21",
+   "title": "AI auditors will become new power brokers in 2027",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcTBqeWdLbHFELVotbEcyUm9hR3hISHV2MXN2aHJKNmZaYVdPNG5majR3Y0pJcUI1UmRiNVlGSS03TXoxTnRQYzlOODBYQmRCYllreVhZS25IazRFZHMtQlhvZXZpcFl4UXlYaFc5aGpxQ2FFOWFteGZaV3FhWGhrZVpiX2hSS0RuMkZ4eDhNUV82S004V0RRUlRVQjZhSF90T3ktQlpMby11anc?oc=5",
+   "source": "Breakingviews",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-21T18:02:13-07:00",
+   "keys": [
+    "b43805923c3d1884",
+    "b450eb874cca60d0"
+   ]
+  },
+  {
+   "id": "2026-12-21-5bd5754148a0910b",
+   "date": "2026-12-21",
+   "title": "人工智能的就业账：城市如何监测、评估与应对",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8yaGVrSno0dUxXVGdnT0ZOVW43NExRMG8wWU14Q1ZKb3pXbDhhUTAzX0ZoSW5aNzgzaWxmYkFaVVFjaWhXeDJXU0dXMndUQ0dwNGJUWlE3eTJ3LXAwcGd0Zw?oc=5",
+   "source": "ThePaper.cn",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-21T18:02:13-07:00",
+   "keys": [
+    "51a80d5bcad039b3",
+    "5bd5754148a0910b"
+   ]
+  },
+  {
+   "id": "2026-12-21-8911690d020d4699",
+   "date": "2026-12-21",
+   "title": "House Sends AI Export Control Bill to President Trump’s Desk",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUVhlUE5iV0JZTGZ3R21fZjZwLU5ucE9KQlJ4NFZvT1hfbmVYVFI5YTRiZFdRRjJZQ3FlOUdTS0gxT2MtS3NaZVpiZDZkU1pJaW04UUV6NkU5MWM1VHBaZmxNVWl3WTJ4aHJiZEVTU0xsWkthdjFCRWZoYk8zQXY4UjNJNHVnU2lsN2ExMjVtd29FMTNkOEl6RUg3anBjUQ?oc=5",
+   "source": "The Information",
+   "tier": "b",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "美国"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-21T18:02:13-07:00",
+   "keys": [
+    "8911690d020d4699",
+    "aec920fb3b9d159f"
+   ]
+  },
+  {
+   "id": "2026-12-21-9b0040d001a77376",
+   "date": "2026-12-21",
+   "title": "Nvidia scandal propels Congress to crack down on chip exports",
+   "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year.",
+   "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+   "source": "The Verge",
+   "tier": "b",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "美国"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-21T18:02:13-07:00",
+   "keys": [
+    "9b0040d001a77376",
+    "ed5cc71695db64a3"
+   ]
+  },
+  {
+   "id": "2026-12-21-af040b2a8d2d9359",
+   "date": "2026-12-21",
+   "title": "Congressional AI Caucus co-chair warns ‘everything is at stake’ as lawmakers debate AI regulation",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPeW5CWlVieFBHY1pkSmRnSjRIZzlhQWwwZ2lHTC1xT3lzaFNrbUQ4aVVSRmJtd1lsUVVDSWFaOExOT3lHb0RObkUyQmlVM0pSVjdTMHM1UEp1ZzYzOVJZWVU3UjdmanB5azRfeGoyR2JNeTBob2ZwQ3g4bUQtck8wVFdQajFseVFuN19OUjRyUWw1M05kUFNvcmtEOURRQkh5bDN1NjhNOThueG43QVlURXdyVmk4Sl9OaEtuOF93VEVFQVZjS2d5NDg3WVkwQmlaUnNacjlGbTUyZ0VZZFExS016d0lCNVVH?oc=5",
+   "source": "NBC News",
+   "tier": "",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "美国"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-21T18:02:13-07:00",
+   "keys": [
+    "03f7815ba8163305",
+    "af040b2a8d2d9359"
+   ]
+  },
+  {
+   "id": "2026-12-21-f453eeeec08f395e",
+   "date": "2026-12-21",
+   "title": "诊断表现不等于安全诊疗：面向全咨询路径的临床AI安全差距与治理",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5qWExYRUFNcmRWLUpLNFNMeVRQUTBHbDdTalpSUnVlc2tVM3lnMlpBSDZrdjFvNHh2Z1lKb29TcVBhYjRNbTlEaDB0eFMzSjZqRHdVR1c0TE1mQWZrR3h0b3lhMVZSR2JIOFJEcDFB?oc=5",
+   "source": "生物通",
+   "tier": "",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-21T18:02:13-07:00",
+   "keys": [
+    "e0d036847e86e52a",
+    "f453eeeec08f395e"
    ]
   },
   {
@@ -476,6 +683,8 @@
    "createdAt": "2026-12-21T15:10:45-07:00",
    "keys": [
     "6cb5ddb4637ac0f0",
+    "8d05be27bf93809d",
+    "9e90c03e2b44cc78",
     "c11e6bbdd3ddf49d"
    ]
   },
