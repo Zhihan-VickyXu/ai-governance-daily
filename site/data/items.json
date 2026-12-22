@@ -1,6 +1,421 @@
 {
- "updated": "2026-12-21T18:02:16-07:00",
+ "updated": "2026-12-22T13:30:19-07:00",
  "items": [
+  {
+   "id": "2026-12-22-90c6cf302cc5ddd5",
+   "date": "2026-12-22",
+   "title": "An update on OpenAI’s approach to safety cases",
+   "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+   "url": "https://openai.com/index/openai-safety-cases-update",
+   "source": "OpenAI",
+   "tier": "official",
+   "also": [],
+   "coverage": 1,
+   "category": "安全研究",
+   "regions": [
+    "其他"
+   ],
+   "importance": 2,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-22T13:30:17-07:00",
+   "keys": [
+    "90c6cf302cc5ddd5",
+    "a7d0e6c6f11d03db"
+   ]
+  },
+  {
+   "id": "2026-12-22-c21a47d814219666",
+   "date": "2026-12-22",
+   "title": "AG Labrador Secures Major Data Privacy, AI Safety Protections in Character.AI Bankruptcy Sale",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUEtRX3RwVUxFQW9QSHo4Y2E5ZElnU3pEQTEzM3IyR3NwNE1ZOHE1RF9hUU9rNEpNNm9BeUY1aC1WS1YyRjNiR2JlUlJOdzkwaER2TzZKbS1zbUtIRGtjVHotNlhZZ2ZKN29jejRZNFRHcHlmekZNUDdrQVVwQkhPSlV0T3l5SV9ZOWdnakhOSldmcVAwQXhaRjJaWXpqWktKUjZsT2VERUwwUXNMUUxkNTBaeXdvbENldVhZM1FhcW9FcHJGUXc?oc=5",
+   "source": "Idaho Office of Attorney General (.gov)",
+   "tier": "official",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 2,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-22T13:30:17-07:00",
+   "keys": [
+    "b9abd2bbd2b638e4",
+    "c21a47d814219666"
+   ]
+  },
+  {
+   "id": "2026-12-22-7ab64583c00fd956",
+   "date": "2026-12-22",
+   "title": "全球网络安全事件频发，如何应对？AI安全未来的机会和空间在哪里？",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9qa1Qtb0NnWTJaZmc1ZndtWnF4SXVpRzJEV2VaOWxVV0R6MjJwd3pKdmMyMGJiQXp2ZDd3RTlWa3l3MlA5U2RHLUF6VlpFOERrOTJsQg?oc=5",
+   "source": "第一财经",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "安全事件",
+   "regions": [
+    "全球/多边"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-22T13:30:17-07:00",
+   "keys": [
+    "3da7462a985b4a6b",
+    "7ab64583c00fd956"
+   ]
+  },
+  {
+   "id": "2026-12-22-bfcfcd59e518ea1c",
+   "date": "2026-12-22",
+   "title": "AI firms seek to shape US rules before Democrats take control of Congress",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUzhVZzJVSTZ5ZXZYelRkOFZ5bUJ1ZHhpdGkwM2txRXhKU0s0MmZyREFLMHpOTTc4X2hiQjJJZmhYdnd5RlB1Z3Z2dGhRTUgyZWRGdmhJbWU3RjBWR2lhNks5UzExYldvRV9hTlE4WGs3Zy1aN0NQTUhlbENobmc1RVU5V25HQkhxTE5aaG5lc091WDhja0EwYy1zakVvZ0RnQzUycUE3elVRS0w5aU9iUlh3UjNVcE1Q?oc=5",
+   "source": "Reuters",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "美国"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-22T13:30:17-07:00",
+   "keys": [
+    "ad3c2fe920661aac",
+    "bfcfcd59e518ea1c"
+   ]
+  },
+  {
+   "id": "2026-12-22-166ea58e9754e88f",
+   "date": "2026-12-22",
+   "title": "Britain public finances risk huge hit from AI rollout, think tank warns",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONE9GUklqSjIyTTdidmctUVJuOEhfVU1IUnRHMUpqM0JjN0NweGpSX21FTW10Z1YzRFgyQjJjTDJUNFBEOFRvMXZkMkw0N3dPeU1GVDJ0cVdsOHRJVlYwbV9PdlBPdllqUjJPcEktRXY0VndOeE4zOWdaaXNpYWcybFF2WUhpRFpLdDJzMnZ4cUFqcUMwRkthUGVDMk9FbXJIZXJXMHdSQmp2NGJzWklV?oc=5",
+   "source": "Reuters",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "欧洲"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-22T13:30:17-07:00",
+   "keys": [
+    "166ea58e9754e88f",
+    "d62301e837991b15"
+   ]
+  },
+  {
+   "id": "2026-12-22-b82de4d227353ec5",
+   "date": "2026-12-22",
+   "title": "Congress Cracks Down on U.S. AI Chips to China: What You Need to Know",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQT0REX1AyNWNPUDlCUzJYNU5TTm1wZ1VWWTIxaWpNeVB6R1NTWUF3WUNaTExXek9TeTVvZDBySVpMejBscXZPQTEwa1dNb3ZhYXBoT1QtVTJXendvRTZrY0o4aTc1NnY5d04tWXZQNXpaLTR1V1lJN0tHeEFKdUdQNA?oc=5",
+   "source": "WSJ",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "中国",
+    "美国"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-22T13:30:17-07:00",
+   "keys": [
+    "b82de4d227353ec5",
+    "ea4c40288d86cbb0"
+   ]
+  },
+  {
+   "id": "2026-12-22-32cb74827db4e5e9",
+   "date": "2026-12-22",
+   "title": "‘We were careful about his safety, but ChatGPT came from nowhere’: why I am determined to talk about my son’s death",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbGdoVXZPbjdGX2toanZ4MXVuSkZSenZkcmItMFF3aG8wbnRoVndzWV82bDJDWUZjWDZaaHVaRUg5TTYzWERkcTZiQm5GdDZnWWoxbEVRWDJuSUEzWFdLdmszeWh6X01NZnpUM0JwRkxxWXFhY0l5clJRMllxQ0xSVlpsXzgxaEZOQ2dPMVZn?oc=5",
+   "source": "The Guardian",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-22T13:30:17-07:00",
+   "keys": [
+    "32cb74827db4e5e9",
+    "668bc18f5707b5df"
+   ]
+  },
+  {
+   "id": "2026-12-22-df3c6efa8874ac08",
+   "date": "2026-12-22",
+   "title": "AI安全威胁，到了哪一步",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAzQndSWE00QzV1V2lZSWNLLXFmWlpmemd4cFhzZmtQMmdUZ1NhZFAwZ3B3dUZ0RmlLeEtHakQzcXBfR2puenJKR2FSczQtcVJwckV1azlDRWJCWGUtNS1DLUV3?oc=5",
+   "source": "财新",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-22T13:30:17-07:00",
+   "keys": [
+    "3b26a8443a67b2fb",
+    "df3c6efa8874ac08"
+   ]
+  },
+  {
+   "id": "2026-12-22-9139f15d7e59098b",
+   "date": "2026-12-22",
+   "title": "AI安全“刚性”需求凸显，阿里云推进后量子密码迁移！科技股承压走弱，拓维信息跌超5%，软件ETF汇添富(159590)指数收跌逾1%",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE01YXJUclNqeTBjNHFDMDluelEtS2tRamlGWVhDXzU2UkRFX2pRY1ZJVTZuWkZjNnFxZkRlU1ltYURQMHhzTG14UGk0RnF6T252U1JfX1BKMEM?oc=5",
+   "source": "Jiemian.com",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-22T13:30:17-07:00",
+   "keys": [
+    "8f0cb3d74dec4e43",
+    "9139f15d7e59098b"
+   ]
+  },
+  {
+   "id": "2026-12-22-6c0ac09d4118c038",
+   "date": "2026-12-22",
+   "title": "AI safety researcher discusses OpenAI shutting down one of its models",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOM29FckV6ODYyVnVzQkpaaUgtT1lZTTN5aVlHbW1zaDJKZXpUNVphcXpteE9NcFlvbmhpdkJ3N3dPREJFTE1SeDdhR19jRU9FS0JmUURjMkRXTXpuMktZQVMxN3lyZmxndjA1ME5xZk9XbDFxczJBR1k4bFpBZGRVMmRLc2FGZUEzOXhuVWFyUXhIcTVhc1JNdjBqWUMyS25OUlZ5ckg0b2FVaGlaR09YQUlFcFA?oc=5",
+   "source": "NPR",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "安全研究",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-22T13:30:17-07:00",
+   "keys": [
+    "6c0ac09d4118c038",
+    "a88c28c260ad70d2"
+   ]
+  },
+  {
+   "id": "2026-12-22-a5850fce954d1791",
+   "date": "2026-12-22",
+   "title": "Anthropic, OpenAI unveil new AI models amid AI safety debate",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUFhIMkJPckZkOXlsMHp4RW83QkFldTM1YUF4NDM1VjRUMHBvUFF3Ul9SMkxtUFZJQjF2NFkxQnFfRmpEdmZmamVWQVg4N2YtSzBaYzN6SGVSUE05RlBmTnNYZENUWS1qQ2RrTmdhQl95T19vWEJkaF9Dd2NzRW9nLS1kWXFxTV9ZNWxkZThuNDJfaUNCWU5wdHo0S1hBZmpIaTZBVg?oc=5",
+   "source": "CNBC",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-22T13:30:17-07:00",
+   "keys": [
+    "3438c79cc07ca78e",
+    "a5850fce954d1791"
+   ]
+  },
+  {
+   "id": "2026-12-22-96406301105574a3",
+   "date": "2026-12-22",
+   "title": "谷歌DeepMind机制可解释性团队负责人尼尔·南达离职，警告AI失控风险并呼吁放缓研发",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5JSXc3M244OXljLVg0dTFYNDlGU0lWMW5PTG1TSTVydTMyRmxiUFlMQ1U0cks1TUR3d0EtX3ktTHZtbzVTbXRIZmtXUUdCOUV6R1ZFbjNGXzBHcWVi?oc=5",
+   "source": "虎嗅网",
+   "tier": "b",
+   "also": [],
+   "coverage": 1,
+   "category": "安全事件",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-22T13:30:17-07:00",
+   "keys": [
+    "96406301105574a3",
+    "9c5535799aae706f"
+   ]
+  },
+  {
+   "id": "2026-12-22-99ed5fe390eb1f47",
+   "date": "2026-12-22",
+   "title": "RE-RELEASE + UPDATE: State AI Regulation with Jason Elliott - CSIS | Center for Strategic and International Studies",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZy1oSDVIbnRPVWI0ZVVYY1d5SWhxS1htc0g0NTRLNmZ0VU01X2x5cHBUbl9vYzVzTm96MkFpOHJDWU5ISkg4cTFDRURhTkhoNXBES2VvRkY0Q2l6MjVkRHl1TUNuZXBYRlQzM1RZS2U4cDB0ZmlHcTVna1d1OHdnV0RzYmVkM0xJRDVGd0FDSkU1elRUWVV0UW1vM2pGQkp2?oc=5",
+   "source": "CSIS | Center for Strategic and International Studies",
+   "tier": "b",
+   "also": [],
+   "coverage": 1,
+   "category": "国际治理",
+   "regions": [
+    "全球/多边"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-22T13:30:17-07:00",
+   "keys": [
+    "8a28952df4850d28",
+    "99ed5fe390eb1f47"
+   ]
+  },
+  {
+   "id": "2026-12-22-6247fbb4e7a962f1",
+   "date": "2026-12-22",
+   "title": "How do we pace the AI frontier?",
+   "summary": "Everyone from company CEOs to anti-AI advocates wants development to slow down. But what are the practical solutions for doing it?",
+   "url": "https://www.transformernews.ai/p/how-do-we-pace-the-ai-frontier-pacing-rsi-pause-compute-limits-safety",
+   "source": "Transformer",
+   "tier": "b",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-22T13:30:17-07:00",
+   "keys": [
+    "6247fbb4e7a962f1",
+    "a558d2a1a6c40289"
+   ]
+  },
+  {
+   "id": "2026-12-22-c6661234cc6321c6",
+   "date": "2026-12-22",
+   "title": "从立法到专项治理：广电监管重塑AI短剧，2027年怎么办？",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOeG1ZUjc4SzBtcEs1QnEzMENUdF9WNnNFMzRxMURvYXFzTHdRZTZwUDFfSy1pblRlWUdSdkI4czJFZlNkeHJudDRNYUhjVzd1Y2FZUmJGVDl0am9DalBmZUVoWFlGdE1xWFdVbzhhUVJjRzJialpGUk8ySGk2c2FmYlFXOEM?oc=5",
+   "source": "微博",
+   "tier": "",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-22T13:30:17-07:00",
+   "keys": [
+    "c5d3d426bf8a4ba7",
+    "c6661234cc6321c6"
+   ]
+  },
+  {
+   "id": "2026-12-22-c1310430471abaf4",
+   "date": "2026-12-22",
+   "title": "360参编“智能体安全团体标准” 以实战经验推动AI安全治理",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBKRl9lSWgyR1FyTnZfbXBxOHZkLTZaeEhyZEJjM2UybFFvbjlTZ1g0UGpBS1VQd0xRcTZkZFZwUC1DRlNmOU5kX2pjbnVUd2drYU5NaElPWEdDcTQtVzFiblE5NjZDTnNYb0ZneWVodndKS2wzenRBRw?oc=5",
+   "source": "新浪财经",
+   "tier": "",
+   "also": [],
+   "coverage": 1,
+   "category": "政策与标准",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-22T13:30:17-07:00",
+   "keys": [
+    "5d87a8b599198e42",
+    "c1310430471abaf4"
+   ]
+  },
+  {
+   "id": "2026-12-22-3f711263433fbe92",
+   "date": "2026-12-22",
+   "title": "Brazil's Chamber of Deputies Delays AI Regulation Bill Vote Until February 2027",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNS1h6Y01Mb1RkSlE3djJpY2hvZ2pWYnFfMEhtc2MySmUwZDRIdHdEdDNRelZXUDRtNVJXUUNJSFJiVHY3QWc2NDFSSGh1UmNKOUZMTHFhZVA1U0c0X3lKdlpPYmZXRWZZSmFuanZpWDdrVmVJVUptd3lGRmZoMTdLWg?oc=5",
+   "source": "Latin Times",
+   "tier": "",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-22T13:30:17-07:00",
+   "keys": [
+    "3f711263433fbe92",
+    "c6d56db1ab01e250"
+   ]
+  },
+  {
+   "id": "2026-12-22-74d044b7fbb8756f",
+   "date": "2026-12-22",
+   "title": "Building an enterprise AI governance framework that performs at scale",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNc3V1NGN4VVhPN0t6REo1WjFqZWdFQmVYcWhvRXIta2RGSGJHOTNnRFhtNW03QnFOWUk4dmQ4MUloTXVWSEFWRGdJOTl2WXp5d1c3SWVWdElCMVVaLVQ0R3ZlWUJKUWpybkhucEY0d2t6QVVQbjNlanBzcy1uWDRWOG5ESUR4SjJVdmx4X2NuUWVSN1lRNEx0ZWI4b24?oc=5",
+   "source": "DXC Technology",
+   "tier": "",
+   "also": [],
+   "coverage": 1,
+   "category": "政策与标准",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-22T13:30:17-07:00",
+   "keys": [
+    "50f51bc5db8f0a3b",
+    "74d044b7fbb8756f"
+   ]
+  },
   {
    "id": "2026-12-21-63bef2d2999649ce",
    "date": "2026-12-21",
@@ -33,6 +448,52 @@
    ]
   },
   {
+   "id": "2026-12-21-8006709d3d57c385",
+   "date": "2026-12-21",
+   "title": "Asian tech stocks slump as US passes AI chip export control bill",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMnFmVlR2UkR2VmlKRWtreWd6ZC15QllHLTRwaDVSTlJkcGtvT0Q4bEtwVWZhc2JVOG53blZ4Y0dtRTVDdkozN1I4YnJqNFVEOFNuWUdNdS0yWEFOakJNVEFkaVhrUmtmRmxYWWlVX0RVbHh2SEs3cnFXWGxLeVdmZG5Yd1dyOHdhbnNxOTJaMlFvT1hQOHl4WDBNUmlMTGpselB1Rlp0Q1k?oc=5",
+   "source": "Nikkei Asia",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "美国"
+   ],
+   "importance": 2,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-22T13:30:17-07:00",
+   "keys": [
+    "2c100607603b5353",
+    "8006709d3d57c385"
+   ]
+  },
+  {
+   "id": "2026-12-21-cb6eb0d8b7929c23",
+   "date": "2026-12-21",
+   "title": "AI Chip Curbs Passed by Congress in Wake of Nvidia Scandal",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQWZ1c2g4M1huaEFLQUlTNXFlZHFCQ245RzRQeWpUN19VanV6LUZPOXNrak9OTjVoaGJ3Uy1IWVFvaTNmTlpwOTFQcWVOSjh6UEM2dWhGWGJQRUNqbERaOFNyak1rWUdIN0EyUC1NcDV3aldJYl9Sd1A1bzBDUnRCOXNmTEtxNnQ5MGRYUnBpX0VnMTRfZmNjbmFHb2VlQWpueWZHclFPOWZPYWJvTnBFREx6QQ?oc=5",
+   "source": "Bloomberg.com",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "美国"
+   ],
+   "importance": 2,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-22T13:30:17-07:00",
+   "keys": [
+    "05cddb6003549f4c",
+    "cb6eb0d8b7929c23"
+   ]
+  },
+  {
    "id": "2026-12-21-88248a8df0619de5",
    "date": "2026-12-21",
    "title": "美国国会通过人工智能晶片出口管制法案",
@@ -40,8 +501,13 @@
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBuWURZV3pSeGRmZnZfUmZQUTBmM2FwQW5CQ2xicTJDMnA1VzJnV1lFbnRyNUpfNjVJZVR3SzVpZWFZNXdkdFlxRDVUMFo0TVpCZ1BoR2xleW1DSU1GNmdxWVprMndkNzQ?oc=5",
    "source": "联合早报",
    "tier": "a",
-   "also": [],
-   "coverage": 1,
+   "also": [
+    {
+     "source": "BBC",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE14QUdNZWpia3J3QVZBb2hDUDhhUWpmX3I1RGctNEFfRFFIeTFwQWQyN3FhYkx3ajBySERZd1cxbEdPTGpJdy1JcUJZOW8tbExQcEl4YWtDUVlxa05wYmJXRFRJSnVwclnSAWxBVV95cUxPdWJ0TUtlSkIzZlg3Z2JSQUptNzZzalF1OFVLNGNLTU5ZampSclRmM2syVXhxQ2ZkbmQ0M3N6Um9fOTZ2d2ZwRV9XLWNhaVBSU3ZQQXltNnZrOFRtLU9rSGNSTWR3SlZKTW5ZMTM?oc=5"
+    }
+   ],
+   "coverage": 2,
    "category": "立法与监管",
    "regions": [
     "美国"
@@ -51,8 +517,10 @@
    "addedBy": "auto",
    "createdAt": "2026-12-21T18:02:13-07:00",
    "keys": [
+    "64f6fa07db90e1ce",
     "88248a8df0619de5",
-    "e11d81e9810a7f05"
+    "e11d81e9810a7f05",
+    "e4cd06943d42ea2a"
    ]
   },
   {
@@ -192,6 +660,193 @@
    "keys": [
     "a9961c656473cca8",
     "eb6c2fdd8b129a14"
+   ]
+  },
+  {
+   "id": "2026-12-21-bd7482a101d6ddf2",
+   "date": "2026-12-21",
+   "title": "Italy regulator probes Google and Microsoft over AI and Xbox gaming",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUnlFTlhEeV9kd3V5aWFqT1Nub2lRMEd4Yjh2SzBUTllMazVDM2RZY1UxZ29IYkw2YzNjUUxaS0hoMzRFV1NVVmhmSXJ0dGc1a19feXcwVC1VZFlUZVNHTEZXLTc4LWpPMU9nSS1DWFI4ZEo0bGloSUxQdHRXYlFxa3dRT0J4YkwtaEFYVjJCZV9qM1A2dnhONzVHQWltV0Fucnd1RTJDSQ?oc=5",
+   "source": "Reuters",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-22T13:30:17-07:00",
+   "keys": [
+    "74068dec68f590dd",
+    "bd7482a101d6ddf2"
+   ]
+  },
+  {
+   "id": "2026-12-21-403109b652d804da",
+   "date": "2026-12-21",
+   "title": "马克思主义与人工智能伦理治理：从责任闭环到育人实践",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1QZzVVbGh3VDRUaTh0NlU0TWtxQmxyQ1N6R0tXVE5xS0xBQWZnLUJQd08teFhYQmJRMjFNTEhlX3Zldm12ZGFWSmpDVXBTcnlHdW8yMktMcEYtV2Vub19kZQ?oc=5",
+   "source": "ThePaper.cn",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-22T13:30:17-07:00",
+   "keys": [
+    "403109b652d804da",
+    "f0de5761dee81a37"
+   ]
+  },
+  {
+   "id": "2026-12-21-8ee0394d545f97ea",
+   "date": "2026-12-21",
+   "title": "Lawyer admits to misusing AI in challenge to law firm Fenwick’s FTX settlement",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWkhWcF9EcGllbU51bjhiRkNIZDFOOUpib3pONWE3WDJEWTROOFg1Qnd5bEg2ZmlybVpZUW9IYTlsUnB6ZXVuUUN1MEU2S2ppTmdsLW1aRnBpbVZUazRpYnZYMXR5WF9BTDktWUh0QzJYWHVrNW1DOU9fSHJzVUZEY2tDOG5pOE5JT05lMnJJLUxQY2U5M3cyMU80c2RXQ2tOOUFuc1JZUnNTV1ZvbVRSdTQtRk5Dd2lRbEZDYWRn?oc=5",
+   "source": "Reuters",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-22T13:30:17-07:00",
+   "keys": [
+    "8ee0394d545f97ea",
+    "b01e62cba198cb91"
+   ]
+  },
+  {
+   "id": "2026-12-21-6e516e2911c3851c",
+   "date": "2026-12-21",
+   "title": "View / Foreign lenders face the biggest AI bubble risk",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZ0gxWlB5a3AwRHJvNDdYcC15bVRCUXZtME1SbFYzb180UnFUdC1odktYdkFrLU5OSXpBUW5QX011bDlDb096VkoxZHhob3FOT1lKN29lWXh2Tjlid1FUUktHTnZxczlHMnE4dFNlZXNnVldBWF8zT0FiSnlpblRKT0JDWmtxTlZkMWFaYUR2TVVWdjh4?oc=5",
+   "source": "Semafor",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-22T13:30:17-07:00",
+   "keys": [
+    "6e516e2911c3851c",
+    "c6738bdc76204786"
+   ]
+  },
+  {
+   "id": "2026-12-21-eda1d28fc6ae4cab",
+   "date": "2026-12-21",
+   "title": "Anthropic推出Claude 5.6 加强安全防护",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9yWi03dTZnNU9QYUN3S0J5VDhSbWowTzJFTDNwQUU4VzBBVE91ZkRyQmc2TWFub0ZqTjBjVmVSc19kM1FEVE9XeG4zdXlucUJSSHZHMWl3V2tEd0FTVkpiX1J5dHFtZUk?oc=5",
+   "source": "联合早报",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-22T13:30:17-07:00",
+   "keys": [
+    "77ab525a3ce71faf",
+    "eda1d28fc6ae4cab"
+   ]
+  },
+  {
+   "id": "2026-12-21-42483c6ce5159deb",
+   "date": "2026-12-21",
+   "title": "IAPP Europe Congress 2026: Privacy | AI governance | Cybersecurity law",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5pNVoxWlB1TE1rY3VoaUxqZmdxTG5mWTVqeTh2aW1aVWpDSG1TWFh3NFRoNU1lYmthRDJRaklTQjk1amVydjdMVHR6OGNJdw?oc=5",
+   "source": "IAPP",
+   "tier": "b",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "美国",
+    "欧洲"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-22T13:30:17-07:00",
+   "keys": [
+    "33613cd4304911d6",
+    "42483c6ce5159deb",
+    "663e0c880ba15c55",
+    "fa6389b2844213e5"
+   ]
+  },
+  {
+   "id": "2026-12-21-916503cb0190b2cf",
+   "date": "2026-12-21",
+   "title": "Engineering Public Health Data Readiness for AI-Enabled Decisions: A Mission-Driven, Decision-Specific and Equity-Aware Framework",
+   "summary": "Background: Responsible AI adoption and growing expectations for AI democratization underscore the need for equity-aware implementation in public health.",
+   "url": "https://arxiv.org/abs/2612.35192v1",
+   "source": "arXiv",
+   "tier": "b",
+   "also": [],
+   "coverage": 1,
+   "category": "安全研究",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-22T13:30:17-07:00",
+   "keys": [
+    "3aeb9dd58d39738d",
+    "916503cb0190b2cf"
+   ]
+  },
+  {
+   "id": "2026-12-21-c8c4ec30a9c5afae",
+   "date": "2026-12-21",
+   "title": "ChinAI #386: China’s Ego Data Value Chain",
+   "summary": "Plus, a mea culpa",
+   "url": "https://chinai.substack.com/p/chinai-386-chinas-ego-data-value",
+   "source": "ChinAI",
+   "tier": "b",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "中国"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-22T13:30:17-07:00",
+   "keys": [
+    "bdfbaa89920136f9",
+    "c8c4ec30a9c5afae"
    ]
   },
   {
