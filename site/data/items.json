@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T13:02:15-07:00",
+ "updated": "2026-12-23T16:30:28-07:00",
  "items": [
   {
    "id": "2026-12-23-8877beb0afcfbece",
@@ -23,6 +23,82 @@
    "keys": [
     "8877beb0afcfbece",
     "e59dd565db466845"
+   ]
+  },
+  {
+   "id": "2026-12-23-89225e148e963cbb",
+   "date": "2026-12-23",
+   "title": "Sam Altman proposes a new federal agency, says AI safety 'requires the attention of the federal government'",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQOFNZRUJiU2lSRDZmUVdKQW1nSG9TWEY5dE5hN05sTlN5STk2OGJickJjRU5WRGZrYWp1YWx6a3pjY01NLU51cnFENTFzRlB4VEl4endVTjdtZEs2Uk54LUZPRjZWbFBhN21rTFdRalg3N2Q1XzYzOUlaUWcybTY5TGpkWnNtVkVfVUF4UGJEbzBKMHVDZjNHckFBNGVYZ0tJcUFYbFU5SlFZd2ZhUVNack5RU05NRTIxOHhWTm9Jekc2U3FRY2tTSDN6UkluWEl4OFIxZVVB?oc=5",
+   "source": "TechCrunch",
+   "tier": "b",
+   "also": [
+    {
+     "source": "Emergent",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdExXYlRZYkk3Y21hU3JMaXAwSHh4QzJ3LTBzSTVJdmltSDgtRC1mWVNRTHZJSXM5WVRKTjA3cWRxazFfa2tPQ25uMkc3aURBNFQxWkNFSkJ2RnVjWjE0dnVBWEpRaE5DUTROYWFTcmU5OEVpT0R4WEhiZTkxYlVZMQ?oc=5"
+    }
+   ],
+   "coverage": 2,
+   "category": "行业动态",
+   "regions": [
+    "美国"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-23T16:30:26-07:00",
+   "keys": [
+    "4bf38640454f65ab",
+    "6baff7c5268a0770",
+    "89225e148e963cbb",
+    "cddd9bcc25367199"
+   ]
+  },
+  {
+   "id": "2026-12-23-1bd4672eca90e80b",
+   "date": "2026-12-23",
+   "title": "Sam Altman says OpenAI’s AI safety commitment does not depend on regulation",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAwanVmSkI3ZHpkNEYxWTVuMUJEX3Q5aXBaUkJBSkFiWUhVZ2xvZGswRC0tbXdSd0NIbkN0dHZUVzZUSmpPS0ZZTjdzcUVkbHlHdkJYRkFUZzhfa1RTZ3BsSnFFM3NEbmlaNG1DdVZDNXlmVFRq?oc=5",
+   "source": "Crypto Briefing",
+   "tier": "",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-23T16:30:26-07:00",
+   "keys": [
+    "1bd4672eca90e80b",
+    "b2a3cbc3bb62eaa5"
+   ]
+  },
+  {
+   "id": "2026-12-23-5554554c3c4616c9",
+   "date": "2026-12-23",
+   "title": "奥尔特曼提出人工智能监管原则：统一能力上限与安全论证",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOR1kzMG13YTkwTDhzMGIyZnNNQVJjc2xRUUI0S09VTUhnZGpTVmtIZ1BoeVJ4ZWhZRUZHeUM5cUx0WE0wTTBZRUFwQ1N0MGJ5OTBEWEZ1bHQ2b3dWREFmRXc5T0RuRk1qLVZZVzh5bTdpb19rRkc4YVVLVmNMdXdDZnctbVhaZmlx?oc=5",
+   "source": "搜狐网",
+   "tier": "",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-23T16:30:26-07:00",
+   "keys": [
+    "5554554c3c4616c9",
+    "bc841ba697bc714b"
    ]
   },
   {
