@@ -1,6 +1,423 @@
 {
- "updated": "2026-12-22T16:33:04-07:00",
+ "updated": "2026-12-23T13:02:15-07:00",
  "items": [
+  {
+   "id": "2026-12-23-8877beb0afcfbece",
+   "date": "2026-12-23",
+   "title": "美国上一次用出口管制保护高科技产业，发生了什么？",
+   "summary": "本文来自微信公众号： 好望角view ，作者：好望角出海编辑部 1998年6月，美国国会针对中国长征火箭发射美制商业卫星失败后的技术排查成立专项委员会，并于1999年5月公开了《考克斯报告》。 调查尚未结束，美国国会便认定休斯电子与劳拉空间两家卫星巨头涉嫌向中国转移敏感航天技术，随即于1998年10月通过法案改写了商业航天监管体系。",
+   "url": "https://www.huxiu.com/article/4916369.html?f=rss",
+   "source": "虎嗅",
+   "tier": "b",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "中国",
+    "美国"
+   ],
+   "importance": 2,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-23T13:02:11-07:00",
+   "keys": [
+    "8877beb0afcfbece",
+    "e59dd565db466845"
+   ]
+  },
+  {
+   "id": "2026-12-23-c9ba665f8f6a2bbd",
+   "date": "2026-12-23",
+   "title": "肇庆高要区探索推进“互联网+AI监管+透明工厂” 食品安全共治新模式",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9NZWNsMFFxTlZ2dkR6TUc4SVBIaE5mYXRuUENESUl1TElxNFRPYzNFVG9zN0ZDR01iblpmWDM3TVBRWUJ1c2h3RGFrRFVRV2M2X3cyekh0elB4TUdfci1GWQ?oc=5",
+   "source": "ThePaper.cn",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-23T13:02:11-07:00",
+   "keys": [
+    "b12254a5ab9ddc8d",
+    "c9ba665f8f6a2bbd"
+   ]
+  },
+  {
+   "id": "2026-12-23-3c8b5ff0488ca638",
+   "date": "2026-12-23",
+   "title": "砸1亿美元对AI巨头“体检”，评估机构发现：为过关，“监管AI”撒谎帮同类",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ETkRUanBKTTBRVkxINFotdGFKSHZHVXIzM1gxQ1RKdlBHMUs2aEhYNzBwQTJXbmVDaWhtYUVFOXV3WW91aFpVLXkwYW9RbGg1djJuaHFTZ255UkhIMTRwLQ?oc=5",
+   "source": "ThePaper.cn",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-23T13:02:11-07:00",
+   "keys": [
+    "3c8b5ff0488ca638",
+    "af2f1e322a663365"
+   ]
+  },
+  {
+   "id": "2026-12-23-66aa04732801b155",
+   "date": "2026-12-23",
+   "title": "AI safety regulation looms for 2027, says Tusk Ventures' Bradley Tusk",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbW5wd3lrVExxX0JuRUwxM21Bb3lsS2JuelFTLVRsZWF2QmNxTXRPcmtxU2gzNFJtUWhmNTJCUnVwNFdQc0lzY05QM3dLMGwzaE1VQURYWHdoUWlYTXFGdURWSURrMXZzZnJmU1huWl9uY3RHZ0Q1S3lqbXhXTDI3ZV85SUNuSVFzMDhLcWhaVjQ5T2RNZmFJNFVXamV0MTJuamtjb3NKLUp0MXlEcllN?oc=5",
+   "source": "CNBC",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-23T13:02:11-07:00",
+   "keys": [
+    "66aa04732801b155",
+    "86a01e7eb8e083dd"
+   ]
+  },
+  {
+   "id": "2026-12-23-4394d4009c511853",
+   "date": "2026-12-23",
+   "title": "邻里守望 融合治理 普陀AI社工为小区公约“量体裁衣” - 人民网-上海频道",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1KV05LLTNtZ1NuOThHOGUwYTAzUzN4UWVnQm12eXlhOHUxZlIwbmNIdHFPV3pDakN6U2pKZVpXc2JyMDc5YmNFRHdoaUYwSWY0NXJHYnZzeExXLU9LZ0ZTTG1kZmtoS3g0RGc?oc=5",
+   "source": "人民网-上海频道",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "中国"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-23T13:02:11-07:00",
+   "keys": [
+    "00f23625a377997c",
+    "4394d4009c511853"
+   ]
+  },
+  {
+   "id": "2026-12-23-829ffab86e223d62",
+   "date": "2026-12-23",
+   "title": "Rep. Sam Liccardo on future of AI regulation: 'We don't yet know how exactly to regulate this'",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPY3hBNTlRbVdBSkdsUE5uenVMWm9jQjBuSG5UN1JFY24wX2hnX2pvUVhBNU1MNV9kajBCMnhoT01JcXdKZ0lTVVlIbERpTHk0eDVfNFU3ZmJQdXVDb0pVUXFkMUZQMmlCOGExMHZsTklMR1BZeTBZZ1oyZldZaWZTVG5WQkVxRmxZWjlZT0VMeFJsNlc3MmkyTHR5c05GUjR2WHpmVkpoa2tRVmNPc0g5eHdjSmJXNGthRVNxLXZLcDdtMWpQN2U2Nm9vYUI?oc=5",
+   "source": "CNBC",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-23T13:02:11-07:00",
+   "keys": [
+    "829ffab86e223d62",
+    "b1b3300fed6febc6"
+   ]
+  },
+  {
+   "id": "2026-12-23-3938c326a5b8a67c",
+   "date": "2026-12-23",
+   "title": "Watch CNBC’s full discussion with the ‘Squawk on the Street’ crew on AI regulation",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOT2w2YlZ5bmNLMUJWQXRyblJuelA5eDZSUjRYQnNOWEF1ek1ZN2txOFRxWUdLTmNkNWpZRFltRWhCWUZYcHJjV2V5ekFhaE9YMUo0dnJ6Q29nS28zTTNMRWsxbXZUWjhRbkZfV0FhX1B4V29IeDZHV1BiSXFTZzY2N1A2XzZiUGRtT3BTRlRvRzhEaHNJc19nLVRMaVl6MlFJMUptWk9XeVZEMl9QUFA4UHM0MkRsaFg5bmJBVEwxZVNnbTQ?oc=5",
+   "source": "CNBC",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-23T13:02:11-07:00",
+   "keys": [
+    "3938c326a5b8a67c",
+    "85b4b5b3335ac165"
+   ]
+  },
+  {
+   "id": "2026-12-23-9d31f9e0d3d863a6",
+   "date": "2026-12-23",
+   "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1mdjBVOXotWEctNkV4VWtDcFJveTZyUGhQZmhOeUMxOEpEMlFhWmNfdy1TdXBwZGNwbUVPNU1ya2xUaklMa2lKWkdUcHZuMTVwMjJESkphQnlsRVk?oc=5",
+   "source": "BBC",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-23T13:02:11-07:00",
+   "keys": [
+    "7577304affe9640f",
+    "9d31f9e0d3d863a6"
+   ]
+  },
+  {
+   "id": "2026-12-23-b24b96062cfe4dc3",
+   "date": "2026-12-23",
+   "title": "‘New Cold War’ in AI? How US chip bill could endanger trade truce with China",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPYWhUdFRUZlhrWkxWSEU5aDk0eWhlWlR4aHlBUG8xanZ2N3dlTktPYjRDZE5PMzgzWXBMbURlalRPLXFaNVpfUDI1amt2NzllZW1QeUQ1a3U4aXlMTmt6NU5QMUtnMThiMFFTSlFKODBKTk5Jdlc4bC1LcFFIMkR2T2I4UU5WTndBcko2Zm56T2kzb1V1UWxQV1dnZHZZTGNBMW5UVU1BUzdTd3dWaHBFYURSLWJ1NjVtNmNKbWVQbXFrM3B4TjBUdkVuUTJmWDloaGxqMUprU1p3d9IB2gFBVV95cUxQa3lnWTZZVGVwTTh2ajhfcG9sOUJvdDNIemV6Njl1cmRwTEhuUlFsVDBmZE5IZzd1WGttU3d1Z2xzUlZWWmhwOWdaY0R6cERVM0tLMGlmSFBaWFF5bU1zS1V1eGJ3T0xnVDhRaTd1N1ozUlVlUjVKRS12OGRWTVMzZExQdFNnN3RaWU5qQkduaUhEbGJLMGtzWXNCazhEWkRqeHdMaDNGWnNCTlMycXZFZHZhVnY3WmFMdUVnMHJLa3dVZmhNbno3NWNNRmlZZ0lYTTZ2ZEo0Tjc4QQ?oc=5",
+   "source": "South China Morning Post",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "中国",
+    "美国"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-23T13:02:11-07:00",
+   "keys": [
+    "8aa01b535f333c84",
+    "b24b96062cfe4dc3"
+   ]
+  },
+  {
+   "id": "2026-12-23-cf3fe74d3cdf90fc",
+   "date": "2026-12-23",
+   "title": "AI进化速递丨6项智能化医疗器械国家标准发布",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8zTGRnalVXQWVwTlU5MFBXRERmZU52WS1tbXBBNkhGQzJsU3lrSktib3JmdzN3NG9TckI4V2NYNksxX1NOZ3VGUlRvdXNTUHZENUtB?oc=5",
+   "source": "第一财经",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "政策与标准",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-23T13:02:11-07:00",
+   "keys": [
+    "230175d2861b8f66",
+    "cf3fe74d3cdf90fc"
+   ]
+  },
+  {
+   "id": "2026-12-23-9e82d87b801dbe8a",
+   "date": "2026-12-23",
+   "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
+   "summary": "Beijing has shown it is willing to weaponise its dominance of critical minerals in face of Washington’s ⁠tech restrictions China is reportedly considering new rare earth export restrictions, including a possible outright…",
+   "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
+   "source": "The Guardian",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "中国",
+    "美国"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-23T13:02:11-07:00",
+   "keys": [
+    "0d0c75e084daecfc",
+    "9e82d87b801dbe8a"
+   ]
+  },
+  {
+   "id": "2026-12-23-4c59a4cf4afb6cb8",
+   "date": "2026-12-23",
+   "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+   "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught.",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+   "source": "The Verge",
+   "tier": "b",
+   "also": [],
+   "coverage": 1,
+   "category": "安全研究",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-23T13:02:11-07:00",
+   "keys": [
+    "39be97fffd2b2173",
+    "4c59a4cf4afb6cb8"
+   ]
+  },
+  {
+   "id": "2026-12-23-22e56dcde311a664",
+   "date": "2026-12-23",
+   "title": "US AI regulations, from principles to (a lack of) actions",
+   "summary": "Dr. Alondra Nelson talks about how the US might handle AI regulation.",
+   "url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
+   "source": "Ars Technica",
+   "tier": "b",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "美国"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-23T13:02:11-07:00",
+   "keys": [
+    "22e56dcde311a664",
+    "a180e67c33d28546"
+   ]
+  },
+  {
+   "id": "2026-12-23-08e9c43e068918fa",
+   "date": "2026-12-23",
+   "title": "OpenAI Wants to Go Public. Its $90 Billion Compute Bill May Force Its Hand",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWF9vaFpRZHNPTDBHWFptRDR0T0hmTDA4V0pGWExxR1lZYmxDbWVJejdvWERxRHhHM0dOeHdhWVc3M1hLV3MyVGdEcHlaaDZJOHBINmFBUFlZTXA4QVJ0RHQyaFctcHVKZVFDSTF0RVdCcmZRcGNjUjAtZXd2c0t6TVVXbEJTWmRlLUs3S1YtLTBnUGtBc2hMWWFyY3NVaWVJRU5B?oc=5",
+   "source": "The Information",
+   "tier": "b",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-23T13:02:11-07:00",
+   "keys": [
+    "08e9c43e068918fa",
+    "fa9cc5548873ea3f"
+   ]
+  },
+  {
+   "id": "2026-12-23-356ea3de6c86291c",
+   "date": "2026-12-23",
+   "title": "The 2026 Transformer gift guide",
+   "summary": "Gifts to help pace the frontier, win over Democrats and stay out of trouble",
+   "url": "https://www.transformernews.ai/p/the-2026-transformer-ai-policy-gift-guide",
+   "source": "Transformer",
+   "tier": "b",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-23T13:02:11-07:00",
+   "keys": [
+    "356ea3de6c86291c",
+    "3d5c8b916400da18"
+   ]
+  },
+  {
+   "id": "2026-12-23-b0c44d4798d15a87",
+   "date": "2026-12-23",
+   "title": "US: Emerging contest over AI regulation and oversight",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1oNmo0T2Z5QmNPNThfcWMwdnVzUllJZUdNcGMtNC1hSmdjTmFEN3hMcnF6MG84YXNZbTZ1SmE1VWxtMkJaMTR2MlUtYlVCVS0taUM5YVNpQkZCaTRCTjhPMlgwelAzUzAxeGJfSW9kUzUyejBaTWlNMg?oc=5",
+   "source": "Digital Watch Observatory",
+   "tier": "",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "美国"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-23T13:02:11-07:00",
+   "keys": [
+    "b0c44d4798d15a87",
+    "b75a43ad70c0ea62"
+   ]
+  },
+  {
+   "id": "2026-12-23-6ace652fdb43cc55",
+   "date": "2026-12-23",
+   "title": "美国白宫发布人工智能风险监管法律备忘录",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE82N1pwclp5SEdoaXp5SDJWODB0ZHk4NGF0eGZ0SUlTVFVYdHJyUTQwcHhFcXhIYlRRQ3BlOEZ1SkY3RWt4TTU2NGt0ZmJXaFdxbEM1aml0bXM?oc=5",
+   "source": "维度网",
+   "tier": "",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "美国"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-23T13:02:11-07:00",
+   "keys": [
+    "20660bf211b17b4e",
+    "6ace652fdb43cc55"
+   ]
+  },
+  {
+   "id": "2026-12-22-9453ee8f7ce1d092",
+   "date": "2026-12-22",
+   "title": "特朗普拒绝承诺是否签署人工智能芯片出口管制法案",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZi1fNS0tWDhWTnFmSFU2MXlST0pPeVVhUWNON0xBaDU2QjN5M2hrSXVBX0Rtd1Q5dHRGbFVCOHBBWEVCendGejhKM3BvMFhuVUhyUWtEUndNZEU1Q3lGTlo2SjR3Mnlhb1YzVGF1U1JGeDVtZ2tvZ2JkOXVNcDlMd0YxNVNjeGZrZ2htQjhyWjlibm9PQ2c?oc=5",
+   "source": "Unite.AI",
+   "tier": "",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "美国"
+   ],
+   "importance": 2,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-23T13:02:11-07:00",
+   "keys": [
+    "73c20bcdbdbd18df",
+    "9453ee8f7ce1d092"
+   ]
+  },
   {
    "id": "2026-12-22-183d9b479383bf74",
    "date": "2026-12-22",
@@ -68,6 +485,260 @@
    "keys": [
     "b9abd2bbd2b638e4",
     "c21a47d814219666"
+   ]
+  },
+  {
+   "id": "2026-12-22-2546fb83d6c97c06",
+   "date": "2026-12-22",
+   "title": "View / Democrats face tough choices on regulating AI",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVHR3dTVvRWJpeE43QUdZZ0JnRlVvMUE5a3BzMUczZEhiTGFYUVJlM0ZaanM1aGQtZGhmX3ZqQzVsemd1d3ZtNF9mRTA3WTlnTWcxa3RVSEpRdnRTeWNqZUVNZEJCT01YN1hDMWdVa0wwT0NOdV9VS3g1LWExQVF4QUpmb1dvNFIxWnlWa2htRURQdw?oc=5",
+   "source": "Semafor",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-23T13:02:11-07:00",
+   "keys": [
+    "2546fb83d6c97c06",
+    "ae096c02f248579d"
+   ]
+  },
+  {
+   "id": "2026-12-22-1cfa0f5397754220",
+   "date": "2026-12-22",
+   "title": "截至10月 我国已有1245款生成式人工智能服务完成备案",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE93Sk5TOWJEdktzN0FTNFU5NjNZZGlBWnotWFkyanUzRDZVY2xjRUJJckZLMjgtUXlpN2pCSlhuRnVBZjd2TWh4Q18zRWpvV01idEVr?oc=5",
+   "source": "第一财经",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-23T13:02:11-07:00",
+   "keys": [
+    "1cfa0f5397754220",
+    "cbab776736d91b04"
+   ]
+  },
+  {
+   "id": "2026-12-22-6a29bc160946e5fb",
+   "date": "2026-12-22",
+   "title": "[正点财经]欧盟称已准备采取行动应对美国人工智能芯片出口管制",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1VaXBwR1c5ZzZHM0h6eWpjNXJaV3Yyek9xZDgyX0JET0xZaThBNWpaOHFzWVVOR2xzSWNfZll0UmtMYldrNFRoUVlvdmFWUUt5eXpFZEowSzR3ZHRJd0JzZ3pZRUN6OERnWjAycWJMQnJ3d0lkZnc?oc=5",
+   "source": "CCTV节目官网",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "美国",
+    "欧洲"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-23T13:02:11-07:00",
+   "keys": [
+    "6a29bc160946e5fb",
+    "b8fe243b2fb8dc78"
+   ]
+  },
+  {
+   "id": "2026-12-22-6596a9203bf710ad",
+   "date": "2026-12-22",
+   "title": "It’s Hard to See Where Congress Is Going With AI Policy",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQYUZkaXZFSDYxcWZaUWNGZHFpMTlkRlA2N2RSaXFZa0dPd2Y4MFVqLUFRUFFiWjVGdUpaaXcwai1IaEpEaU04R0l0YnVfTXBPY1FqZDVYZWZ6NnlBTWFSa19RbFNaSjJQN1RsVnByeHRnNFJjSEJQWjNBQUlxM3VNelRsajJyQ3k0R0RGRVBsNWZXUnUyYk04RF81QWpvX2o1cWdtMll3dTQ2NU8zSkE?oc=5",
+   "source": "Bloomberg.com",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "美国"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-23T13:02:11-07:00",
+   "keys": [
+    "04bafabb9ed817f0",
+    "6596a9203bf710ad"
+   ]
+  },
+  {
+   "id": "2026-12-22-a2c203e2731319d4",
+   "date": "2026-12-22",
+   "title": "Anthropic’s safety controls cannot stop rogue AI, report finds",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdm9JOFN1T0ZCWGh5anZjOEk4RWd4MktUUHlOQjZqbWljT3NHVVJHYVZsUWJiaVJ2aTZkZFQ5RUtsanlJdHJlNm5kQXozNGl6SXBrWGltMGw5NURWRmtUTkxBaXVmdThzLVdlYmRDb21USU1vSVhwcDhzRkdSMHdYeHRTUHFzRFI4MHByTzBuOXl2VHZydjJmb1RJYm0zWVR2VERsbmxUUllOc09zNkw1c3VGd2NjejB40gG-AUFVX3lxTE94MW85SkdXanMwSmFyRG44NTBvZmtvb0d2UXdodkdYdlFFRFRvTUJUckJLajdSZnpMY3YxVUZRV203aGRjdms3VUhIcVJJVjF3VFU5WXJlQjJiX1U4aU5zd0Njb2ZiTDVkR214ZVpuSkZjRUNCVUhWbU94Vk1rdDIwVTVueUt4eU1lUTZXcDBYZ2x0NzQzZGdQbXlRd3FDTUgyYkRUZUFSMUVSM0ExWnZmVERmS3AwSXNmcGZKc2c?oc=5",
+   "source": "Al Jazeera",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "安全事件",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-23T13:02:11-07:00",
+   "keys": [
+    "04565fd1c315f45f",
+    "a2c203e2731319d4"
+   ]
+  },
+  {
+   "id": "2026-12-22-d69c3fdf5ad26af7",
+   "date": "2026-12-22",
+   "title": "China needs legal framework for robots, embodied AI, party journal says",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPek85YWNrX0Y0bVdEWXVuOWR6Ri1tSEwwYzY5Q2I1RkJnek9YSWZJcmpkUHN4bk9YVHdta25UY2ZXeW9vTVpmdVp1ZVZ3c2RNVVRhMERKQ3RSc2QxSnZndjUtRWpmclZGc3Y5eTVOZzZPSGpweVlQQTc2eHZ5dVlmZmluLUxFUE03YzNWc1NwaDdhMEpJZXlPMHY0TWpObHRVUmlWeUp1U1dpbG1MRVFmLVRheHF3SFpMcGdN0gG7AUFVX3lxTE5ObV9rTWlDNVY0bDhxRG4tNktEMF9BYmdEbDl2TS1HSGphY2MwZlZ2ek4yTDlWVTZ6LXBBZmxkMmZSV05fWENFRkNfM3g5bXRyY1RJSnlIREtVdFo4ZHh0NlRxSmc3Z1FQdm4zS05kcE9BTm1PZEMxQ2lCV3F6a0xzcDVJV29BeHVzVHFWV0VjcndWMEFsTW5RcndMb2pUaFFwVkV4VnU4WlNFSElMNlhuQ1ViZllhazBsTms?oc=5",
+   "source": "South China Morning Post",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "政策与标准",
+   "regions": [
+    "中国"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-23T13:02:11-07:00",
+   "keys": [
+    "87d682476a98f5f9",
+    "d69c3fdf5ad26af7"
+   ]
+  },
+  {
+   "id": "2026-12-22-76236e5058a8bc79",
+   "date": "2026-12-22",
+   "title": "【华尔街原声】微软CEO警示AI技术发展推高企业网络安全成本",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0tS1pJQmlJeGpNbUtPcmVBR3BIbGZNZzVfUUtMVGtKVW1NeXhqaEw1Q3dKdDNqa2Vham82S1RXTmVfcy1kVlU5VEw3M0xheEV1QjZyNWlxYlZCWTBEeUFGZU8xOA?oc=5",
+   "source": "财新数据",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-23T13:02:11-07:00",
+   "keys": [
+    "76236e5058a8bc79",
+    "e8fb033270488ef8"
+   ]
+  },
+  {
+   "id": "2026-12-22-5d9acfc123f21530",
+   "date": "2026-12-22",
+   "title": "独立机构：Anthropic内部AI监督机制存在漏洞，智能体或可绕过监控",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1iQ1pYRGtPOGtJODQ0eXZuS3c5dEt1aUlyY3NTMnIwMndpTDVrXzlxdXpKcnFWd3ViZlQ3ZzRjekc0VHM1ek5qeFNSQmllX1ZtaHUwVmJSMUFRSDVGTDJ0eQ?oc=5",
+   "source": "ThePaper.cn",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-23T13:02:11-07:00",
+   "keys": [
+    "5d9acfc123f21530",
+    "dde296c90bdbf677"
+   ]
+  },
+  {
+   "id": "2026-12-22-5e62757b4b26947e",
+   "date": "2026-12-22",
+   "title": "第二届“AI+煤矿安全”应用场景创新大赛在渝举行",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9nQVQwNmJlOGlGemdaN1o3M3V0UHZSUEtFakNaVmplQzluZFZvbVRGU2gwblU1QS02S2RQN1ZGVDNUczlpOVVVeW9WcnJOS0dmRWgyNVAtOVhmQjE0WkN5d1U2R3ROMC1tUXc?oc=5",
+   "source": "人民网",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-23T13:02:11-07:00",
+   "keys": [
+    "5e62757b4b26947e",
+    "8f153374bbc51155"
+   ]
+  },
+  {
+   "id": "2026-12-22-7b6dedb1887c4d19",
+   "date": "2026-12-22",
+   "title": "Multigenerational dynamics of safety mechanism contamination in cross-border AI distillation",
+   "summary": "Safety policies for artificial intelligence (AI) models vary by deployment region, so cross-border knowledge distillation poses a risk of safety mechanism contamination that warrants attention.",
+   "url": "https://arxiv.org/abs/2612.37084v1",
+   "source": "arXiv",
+   "tier": "b",
+   "also": [],
+   "coverage": 1,
+   "category": "安全研究",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-23T13:02:11-07:00",
+   "keys": [
+    "6dbe834cbc6a03c2",
+    "7b6dedb1887c4d19"
+   ]
+  },
+  {
+   "id": "2026-12-22-09f4cf26a4252969",
+   "date": "2026-12-22",
+   "title": "欧盟AI法案合规实战：风险分级、GPAI义务与工程落地指南",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1rNVZoOWFUb09ueGhaRmdFaWJ5WUJ1RDBrOXFRSlJqUnNoQXZPRlBJLUotc3pWYVlSTzEyQ1dWNmZ3X0daZGhPMlBxZ1B6UlVqVHhZc19wNERkSUlOb2c?oc=5",
+   "source": "CSDN",
+   "tier": "",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "欧洲"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-23T13:02:11-07:00",
+   "keys": [
+    "09f4cf26a4252969",
+    "d033611e08fbb6a4"
    ]
   },
   {
@@ -344,7 +1015,9 @@
    "createdAt": "2026-12-22T13:30:17-07:00",
    "keys": [
     "3438c79cc07ca78e",
-    "a5850fce954d1791"
+    "a5850fce954d1791",
+    "c6b348387c12b4b2",
+    "cf86950d70eef3e2"
    ]
   },
   {
@@ -739,8 +1412,17 @@
    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE42UnZCbTNOeW5WdkpxN1JpM2RiT3B3MnIxazFHZjhnVFNYc2xjYWlkd2I4eTNRSTY2eDNhM0lOdjVUZ0w2ak1zUzhIV094U1hzU2NsX2k2QzlfWXp3eTBjNVBOMVlLMXIxLVdjLU9sOHJxdldfb0Y5Y3VjdllJUQ?oc=5",
    "source": "The New York Times",
    "tier": "a",
-   "also": [],
-   "coverage": 1,
+   "also": [
+    {
+     "source": "BBC",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBtQ01xeFh1SGtPSzQ4Zkd4T2dpNG5LU0FTM0RTTVVxY1F4VlNDVVhXMlpmUXYzQjNGZ3pSOUstRkdidlY0WklOT1hqZ1FmdnU1?oc=5"
+    },
+    {
+     "source": "Politico",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQc0NVdXhFRk9McHJkNlo0VnZrMjc2NV9OZHJHSHpNM3N6OHN3dVVoRXN6bFBWWUNMRDI5WUdxeVR0ODdkZlRkcHY2WHNOaTlOTUU4YzZCWjZHMF92TUxBS0JpS0xxTUhBNDZwWlVtbE5IelpKc0xveTZQZG1CelY1Qi0tZ0d0dHRMSTY1N2RacEp2UzlKSFdRYzk2WnZ6NGtqQXB1SUs1Qkl5OWMzLWZiSi1ZTU9oUQ?oc=5"
+    }
+   ],
+   "coverage": 3,
    "category": "立法与监管",
    "regions": [
     "美国"
@@ -750,7 +1432,11 @@
    "addedBy": "auto",
    "createdAt": "2026-12-21T15:10:45-07:00",
    "keys": [
+    "5d471826ce15ceec",
+    "6a1e7565b55314fe",
+    "a2c1ddd070c5ba81",
     "a9961c656473cca8",
+    "ab4e087e5782dc78",
     "eb6c2fdd8b129a14"
    ]
   },
