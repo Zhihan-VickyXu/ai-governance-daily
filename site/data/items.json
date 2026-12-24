@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T13:02:54-07:00",
+ "updated": "2026-12-24T16:14:48-07:00",
  "items": [
   {
    "id": "2026-12-24-bf6c477180860ed1",
@@ -345,6 +345,29 @@
    "keys": [
     "36ba9cd7686f3004",
     "fdaf7ba5b805d531"
+   ]
+  },
+  {
+   "id": "2026-12-23-73b2bc2a9497b26a",
+   "date": "2026-12-23",
+   "title": "[央视财经评论]是否签署AI芯片出口管制法案 美总统拒绝表态",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBMbFFqMmI2SW5QQnZTRG5PR2lDNmtXQVgzcXlIVk4wd0RTdm4tTmw3Yi1QWDkwUlZWaWhsX1dEalVsZzNRelNnUEt4ZDBjNE5hckxha2JKeWp6NVk4ZEp6WnNteEdvN2tTbkFrdVlYdTRSV1BwMXc?oc=5",
+   "source": "CCTV节目官网",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "其他"
+   ],
+   "importance": 2,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-24T16:14:47-07:00",
+   "keys": [
+    "73b2bc2a9497b26a",
+    "87c4d61ebc960d90"
    ]
   },
   {
