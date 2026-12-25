@@ -300,11 +300,15 @@
   "auto": true
  },
  "2026-12-23": {
-  "brief": "当天收录 35 条资讯。按类别分：立法与监管 21 条、行业动态 9 条、安全事件 2 条、政策与标准 2 条、安全研究 1 条。报道来源最多的是「Sam Altman proposes a new federal agency, says AI safety 'requires the attention of the federal government'」，共 2 家。来自官方、权威媒体和专业媒体的 28 条。中文报道 19 条，外文报道 16 条。",
+  "brief": "当天收录 36 条资讯。按类别分：立法与监管 21 条、行业动态 9 条、安全研究 2 条、安全事件 2 条、政策与标准 2 条。报道来源最多的是「OpenAI CEO呼吁美国设立联邦AI监管机构，制定前沿模型安全标准」，共 2 家。来自官方、权威媒体和专业媒体的 30 条。中文报道 19 条，外文报道 17 条。",
   "auto": true
  },
  "2026-12-24": {
-  "brief": "当天收录 15 条资讯。按类别分：立法与监管 10 条、行业动态 3 条、安全事件 2 条。来自官方、权威媒体和专业媒体的 10 条。中文报道 2 条，外文报道 13 条。",
+  "brief": "当天收录 28 条资讯。按类别分：立法与监管 15 条、行业动态 10 条、安全事件 2 条、政策与标准 1 条。报道来源最多的是「Should India’s AI Safety Institute Get Powers To Test AI Models Before Launch? Govt Seeks Views」，共 2 家。来自官方、权威媒体和专业媒体的 21 条。中文报道 10 条，外文报道 18 条。",
+  "auto": true
+ },
+ "2026-12-25": {
+  "brief": "当天收录 11 条资讯。按类别分：立法与监管 4 条、行业动态 3 条、国际治理 2 条、安全事件 1 条、政策与标准 1 条。报道来源最多的是「Economic Survey 2026-27 To Have Dedicated Chapter On AI Safety, Regulation And Human Oversight: CEA」，共 2 家。来自官方、权威媒体和专业媒体的 7 条。中文报道 4 条，外文报道 7 条。",
   "auto": true
  }
 }
