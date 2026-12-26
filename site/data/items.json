@@ -1,6 +1,52 @@
 {
- "updated": "2026-12-26T11:58:18-07:00",
+ "updated": "2026-12-26T15:23:26-07:00",
  "items": [
+  {
+   "id": "2026-12-26-f15fb88327b8485f",
+   "date": "2026-12-26",
+   "title": "网络攻击激增：AI代理开启网络安全新战场",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1qUC1LdHA2TWh0NGprY2pqM2tpV3BGdDVrNkZFYklPWGItaVB2c0RlT3JMSm03eWRwdzNzajRtUjA2QU5JZVJxZE1VQThMR2lPb0FOc2hlenpzRU9xZEdKX1hLZk9KS2dSNy1V?oc=5",
+   "source": "联合早报",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "安全事件",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-26T15:23:24-07:00",
+   "keys": [
+    "3833e18cd60a1bdc",
+    "f15fb88327b8485f"
+   ]
+  },
+  {
+   "id": "2026-12-26-3d3f3759018d1036",
+   "date": "2026-12-26",
+   "title": "Doctors Not AI Act: Senate Bill Runs Out on January 3, 2027",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5tVTRsd3pVVVgyZ2s0N1ZGZXIzVWtaV3hGaXpoNWNmQzRZM3ZuZlctVXB1RW1mZ0pVUjk2ZUJlMGlhVTBhcFBCWWczbjlaa0Q4MnNnblNoLTBqbjhBWjRHSDNITUs3bDlNeUIzU3pxRHUwTXh0?oc=5",
+   "source": "FourWeekMBA",
+   "tier": "",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "美国"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-26T15:23:24-07:00",
+   "keys": [
+    "3d3f3759018d1036",
+    "70445bb7b39e3d79"
+   ]
+  },
   {
    "id": "2026-12-26-91c93310057419bb",
    "date": "2026-12-26",
