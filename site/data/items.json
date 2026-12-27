@@ -1,6 +1,190 @@
 {
- "updated": "2026-12-26T15:23:26-07:00",
+ "updated": "2026-12-27T11:57:47-07:00",
  "items": [
+  {
+   "id": "2026-12-27-9806beb758257e21",
+   "date": "2026-12-27",
+   "title": "AI-generated words and images require human oversight | Letters",
+   "summary": "Don’t be fooled by posters that favour slick style over meaningful substance, warns Rebecca Rothwell Linguists and editors will recognise a parallel between AI-generated takeaway posters ( Signs of the times: how AI tool…",
+   "url": "https://www.theguardian.com/technology/2026/dec/27/ai-generated-images-and-words-still-require-human-oversight",
+   "source": "The Guardian",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-27T11:57:44-07:00",
+   "keys": [
+    "4c5d880a29057692",
+    "9806beb758257e21"
+   ]
+  },
+  {
+   "id": "2026-12-27-e747c09a446a8731",
+   "date": "2026-12-27",
+   "title": "安全医疗建议一经反问八成失守 AI聊天机器人“迎合倾向”在医疗领域变得危险",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1SUVZQLTI4X19xVkdJYnpqTXRGbmY5cnRSM0FrdGhYeXZPWXRRWm5uSDFTZjNjbGFCNW1PV3dsVjktX1g0LVlIVWU3ak95ZGlwTUZ5a2RUQVJ3TDI2b1NOMTJSRHJ3dkE?oc=5",
+   "source": "联合早报",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-27T11:57:44-07:00",
+   "keys": [
+    "8cfc33c978e9ca78",
+    "e747c09a446a8731"
+   ]
+  },
+  {
+   "id": "2026-12-27-7ba18eaf598d82c9",
+   "date": "2026-12-27",
+   "title": "Sen. Bernie Sanders calls for immediate AI regulation in Congress",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1xc2xybzdqY3hzMjFfckdzT0tmMXM3OUN6c2s4Ykg5UjB5VVBpdzdmZURSekI1bDZ1THl3bF95NG1WTGpjMG41V1pKZGVNV0NaR19uSU8tRTBiUE9sekV30gFcQVVfeXFMTVZlazUtSHh2aXhWdy1DUXVlM3VjMUJCQ1NPUmRQYnlHZmRJOC1URHVpeDFOa2dXUUdmUVduSmpqb3loN0hOMUl6dGFFbktZTkpTN28ydlZ2SXE2Z18?oc=5",
+   "source": "Modern Ghana",
+   "tier": "",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "美国"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-27T11:57:44-07:00",
+   "keys": [
+    "7ba18eaf598d82c9",
+    "7cb8c8fa447ba21b"
+   ]
+  },
+  {
+   "id": "2026-12-27-9d62861acdbfefbd",
+   "date": "2026-12-27",
+   "title": "IIAS AI Governance and Risk Management Training 2027: Enrol in a Self-Paced Professional Certification Programme",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5EdDFkYjVGQVRWMk9TUE5xVFFzQ0FDNnQwU2NveXVRRTVSWHhYMlkzbEcyMVREVkgxdElya2hveks0cUlreXJHT3dybmRlc3ZKVndWZjdqYjNCRTY5aGJBZ05EVHFaOTljb0UySUNCNHlUelJz?oc=5",
+   "source": "Global South Opportunities",
+   "tier": "",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-27T11:57:44-07:00",
+   "keys": [
+    "583125263efa9b62",
+    "9d62861acdbfefbd"
+   ]
+  },
+  {
+   "id": "2026-12-26-d842e693746ce41d",
+   "date": "2026-12-26",
+   "title": "《纽时》：美对华晶片出口管制可拉大AI优势多两个半月",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8zWDVjX19HejMwcnp1Wi1PRlMzVHFPbkFhWDZxZWpzOWhCZnVYbHpBZE9TXzFMajFGamNwYm9FTFkxSjctbGs2TlVaNExXZE9TQXk5ZFl5eVBUOWlBS2R0Nmt0cDNjbnc?oc=5",
+   "source": "联合早报",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-27T11:57:44-07:00",
+   "keys": [
+    "a095fbd6b817df37",
+    "d842e693746ce41d"
+   ]
+  },
+  {
+   "id": "2026-12-26-59dae9853596cb41",
+   "date": "2026-12-26",
+   "title": "北京：鼓励在金融领域稳妥安全应用人工智能、区块链等数字技术",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9fSmxYejlPa3pfX1NfcjZyMkZ2SlJBVEtEeHlQVFdua1Q3SV9BM3BObkpYYUxEYkc2ZDA0TmR2ZW5Bc3JfdHJ0ZU12cnl3LWZxV1p2VmE1dTA?oc=5",
+   "source": "Jiemian.com",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "中国"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-27T11:57:44-07:00",
+   "keys": [
+    "59dae9853596cb41",
+    "abf766d2a663ca15"
+   ]
+  },
+  {
+   "id": "2026-12-26-8b208484cafad7fa",
+   "date": "2026-12-26",
+   "title": "Claude Opus 5.6与Sonnet 5.6发布，安全能力全面升级",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9aX0ozcHFCdE1uXzJkcF9hYTA0b3BydktkR1gtZDhOY181ZG00VzNOSVFaYlFNSC1oVFNMbFlIby1hNGg5M1lPTUxPNVI4QVBETHFLMnQzR3JuQTBDSHQ5VA?oc=5",
+   "source": "ThePaper.cn",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-27T11:57:44-07:00",
+   "keys": [
+    "5fca88c1a3e55b86",
+    "8b208484cafad7fa"
+   ]
+  },
+  {
+   "id": "2026-12-26-20f331e267475c33",
+   "date": "2026-12-26",
+   "title": "市场监管总局：全面推行食品安全“互联网+AI监管”",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5TaXZhSVBnQWd2bDJjZ1RuckZMb2ZBaG5ReVQwMEVWdW9kcm5VWU9nSTJfQkplNWpRcHEzYkI2anQ4QzNzQ1hobzB0eS03N01VdDdfVXViNDhwU2owdXhJbWNHTDk?oc=5",
+   "source": "网易新闻客户端",
+   "tier": "",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-27T11:57:44-07:00",
+   "keys": [
+    "20f331e267475c33",
+    "3e652f02bc996785"
+   ]
+  },
   {
    "id": "2026-12-26-f15fb88327b8485f",
    "date": "2026-12-26",
