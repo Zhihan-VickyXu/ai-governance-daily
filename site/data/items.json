@@ -1,6 +1,52 @@
 {
- "updated": "2026-12-27T11:57:47-07:00",
+ "updated": "2026-12-27T15:39:05-07:00",
  "items": [
+  {
+   "id": "2026-12-27-9e31632e495cb958",
+   "date": "2026-12-27",
+   "title": "责任的重新中心化：AI智能体时代的组织治理",
+   "summary": "本文来自微信公众号： 清华管理评论 ，责编：高菁阳，作者：胡海波、周洁 AI智能体实现了知识获取与行动执行的双重去中心化，任何员工均可输出看似专业完备的业务成果。当产出与理解不再必然绑定，传统以个体为核心的责任链条逐步断裂。责任由谁承担、如何实现有效担责，成为AI智能体时代最为紧迫的管理命题。本文提出“责任的重新中心化”，以回应上述问题。 管理的历史，从某个角度看，就是责任配置方式的历史。工业时代，知识向上集中，责任沿层级上移。",
+   "url": "https://www.huxiu.com/article/4917470.html?f=rss",
+   "source": "虎嗅",
+   "tier": "b",
+   "also": [],
+   "coverage": 1,
+   "category": "政策与标准",
+   "regions": [
+    "其他"
+   ],
+   "importance": 2,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-27T15:39:04-07:00",
+   "keys": [
+    "9e31632e495cb958",
+    "ea57d99cf23f604a"
+   ]
+  },
+  {
+   "id": "2026-12-27-4dd08b4df6626425",
+   "date": "2026-12-27",
+   "title": "Conscription, AI regulation, death penalty: Youth Parliament opens for serious debates",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSHM1ZE5fakl1Tllfb3VxSHZTVTNQZVpSZi1RSEljQzlETXhMR2g4Si1wZzVUTmZ6d2ZrakVFdjM2ZEFtbDVjLUVpTW9ERDhSUGM0UFpOeE1uVWcxVTJOSW9yakxIWllvSUxZdXFUT3k0ZVZVdTZ1U05XRG02Nlg3aldPQjd3LVFoUEt3anFoMWFQVzVQT24yeGhDTHd6UGMyZDBoaUR4RDFqemZwODJDYTlwYTU0b01qQnZFTTBlY1hLQQ?oc=5",
+   "source": "CTV News",
+   "tier": "",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-27T15:39:04-07:00",
+   "keys": [
+    "453a7cc44cac03dc",
+    "4dd08b4df6626425"
+   ]
+  },
   {
    "id": "2026-12-27-9806beb758257e21",
    "date": "2026-12-27",
@@ -21,7 +67,9 @@
    "createdAt": "2026-12-27T11:57:44-07:00",
    "keys": [
     "4c5d880a29057692",
-    "9806beb758257e21"
+    "9806beb758257e21",
+    "f18cd500c0a24f0c",
+    "f78e1a134171721d"
    ]
   },
   {
@@ -999,8 +1047,13 @@
    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUUpQVXR3SWVZYy1pM2pteGFjNkROWGNETGVFalEtTF9OYThRSmktemlhdEpLM1BZZndaRmNna2Q5TzV0R180S193M3ZfYmxoOGRkRnE3ZGE1VmttVzZlNG5GWmZNZnR4Wng0Slp3cGtDcUhKU1RZaFo1Q1RMRTY2czRsUGpodw?oc=5",
    "source": "The New York Times",
    "tier": "a",
-   "also": [],
-   "coverage": 1,
+   "also": [
+    {
+     "source": "BBC",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBWUzdCd2ZGSlhhOUhpOFB2ZGNTWnlEWmwtalZUcEdVU0xlb0xoT2NFcVR1Uy1wUEZuUHBVX1lldDFvdUFtbl9LX01SRUtHWnItVXhmNEV3Qnhjd2s?oc=5"
+    }
+   ],
+   "coverage": 2,
    "category": "立法与监管",
    "regions": [
     "美国"
@@ -1011,7 +1064,9 @@
    "createdAt": "2026-12-25T12:58:25-07:00",
    "keys": [
     "53c18c9376f4b9f3",
-    "56f4fd3348b25551"
+    "56f4fd3348b25551",
+    "95730e28dcd88043",
+    "d32f6eb8291ee819"
    ]
   },
   {
