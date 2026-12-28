@@ -1,6 +1,497 @@
 {
- "updated": "2026-12-27T15:39:05-07:00",
+ "updated": "2026-12-28T16:52:46-07:00",
  "items": [
+  {
+   "id": "2026-12-28-c5e8fb24c8cf7ee2",
+   "date": "2026-12-28",
+   "title": "美国加强AI环保监管与出口管制 学者：恐冲击台湾出口",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8za1l5ZTNYeV9YODAxOVNSclp3d2ozaklhSFVWZUJ0aDgxd0lXcVR0RTc4OUJRODVyaEs2SlUtOFRiSDJMTUtTUGpjMUlEaVpVSUJOb3lWV3BUSzBmMzhnU0s4aHplaVE?oc=5",
+   "source": "联合早报",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "美国"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-28T16:52:43-07:00",
+   "keys": [
+    "c41008e7435c55a9",
+    "c5e8fb24c8cf7ee2"
+   ]
+  },
+  {
+   "id": "2026-12-28-53681781afc73ec5",
+   "date": "2026-12-28",
+   "title": "China’s top legislature begins reviewing first comprehensive AI law",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOX2h2SFQ4ck14TGs4M2UtcklMUWxTVkdUZl9qOW1xTTF0eG1PeGNCNk1GQ21jenk2MnBESDBrU0NBQTk1alFmMEx5eE9CVFpfY3dOT2VXTWtSRFR1ajdGWUE3RmxkT1dlZU0xQldFNXpYVEVkMzV4T2Q2VDBGMm1EV0RLNXEwb1d5YVpYZmtjMGNRejNOVmxTdXB5MTJabHhpZnhIbzRLYzFnU1dyUWNRM2lUU1REb3Z1VUlYQWFRNU7SAcABQVVfeXFMTWpVOFljcXRWS3pscUdncnhxZmxPdGt5eVFwYmMtUzN2Q0hkYzJLNDEzeXdtdkYzSTk4aVV4alVIM2J6Z2xPYWotTUtTM3VGcFNseUdIcWw4a1Q5cTVsN3RiZEIyMDkteTh0aldJUklPX29yUmkyMTV3bk5HUmR5QjMwdW9VQWltazUtS1lKbk02cndKVHEtQk92emJPT0EwdlZkWmZ5RV8yN3hNRnhpUXFjd1JwZFU1dU13Nmo5S1A3?oc=5",
+   "source": "South China Morning Post",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "中国"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-28T16:52:43-07:00",
+   "keys": [
+    "53681781afc73ec5",
+    "6b2bdbe61aa8c7f4"
+   ]
+  },
+  {
+   "id": "2026-12-28-5291b3c8f0789c13",
+   "date": "2026-12-28",
+   "title": "Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPdGEtejJNeHlDd2I2clJMakdCaHlLWFFtdW95UnNzR1pEelU0cUYwbWZqUHJLZ3pGWUpnNWRBTTlIS1ZRZ1UzVVlZeENWWFhzM1E1TVU3dlE3Y05mdUN6ZHgzeXRSXzVaOVdHc2tUNEw0bW9sXzJXYkppOHU1TjF5R0UyVWZ2RkQ1OWtwQno0dDd4ZXRiVmE5Rjk0NlB0UnNJRTU5VlI3a1JOMEpCdUw4OTE4bzJyR09YbWpLd0VDT01jLXYwM1E1UjBkaw?oc=5",
+   "source": "Reuters",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-28T16:52:43-07:00",
+   "keys": [
+    "5291b3c8f0789c13",
+    "c3a8f73f3da3bd4b"
+   ]
+  },
+  {
+   "id": "2026-12-28-673ef6e19e87f96e",
+   "date": "2026-12-28",
+   "title": "人工智能法草案提请审议，发展和治理并重",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5vOXVOT21aY01lODdaYTRMQ3ZHZHhDdzAzN2NYNE1neTBXVWJMWXFBaHg1VGhnZjZ3NlNYNmRVdjFqZ2FqUEhPcVpsb2lYaGRRWEs0Wm8xVjBzOGFSTk1hYg?oc=5",
+   "source": "ThePaper.cn",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-28T16:52:43-07:00",
+   "keys": [
+    "673ef6e19e87f96e",
+    "93596f0ee9901bd9"
+   ]
+  },
+  {
+   "id": "2026-12-28-7175e39e31af02db",
+   "date": "2026-12-28",
+   "title": "专访清华法学院教授申卫星：为何当下是人工智能立法的关键窗口期",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9PWEEwSFJlaHBRNG1jXzVxOTBWNy15Uzh1MXFoUDJ4dlZlU3BUOWdGMUZHT3ZTLTZGM2xKNkNNdHBSdmlfVmY5VTJNQUx1b3dRejVqLXh3TlBuZkt3VmRwaw?oc=5",
+   "source": "ThePaper.cn",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-28T16:52:43-07:00",
+   "keys": [
+    "7175e39e31af02db",
+    "d81858ef12cc28cc"
+   ]
+  },
+  {
+   "id": "2026-12-28-76de818cebea9f5f",
+   "date": "2026-12-28",
+   "title": "治理、资本、组织、AI、出海：清华YES帮接班人补齐五块短板",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBGNFc5dFFrUGEwY2VHTktnWmtvOEZxcm9zckY0NXBQdGczTVBCZG10S2h0NjdPMjNWWnJhSzI3eE1iN0hsZDA0N0V0dFhrVEZJdEh4UnktUWc?oc=5",
+   "source": "Jiemian.com",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-28T16:52:43-07:00",
+   "keys": [
+    "29d3277367fc4634",
+    "76de818cebea9f5f"
+   ]
+  },
+  {
+   "id": "2026-12-28-a6ea637aeaec0bc5",
+   "date": "2026-12-28",
+   "title": "AI regulation and Cuba strikes need scrutiny: 'Elon Musk' author Isaacson",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVHNxV19PSU1JNEk5WGk2dU9QbHRVTHVqVTAwcjRsM0laVlMzOHZGalBnYVRYWE9iU1hsaEIwMThMcDIyY2FQS2pPUUh6UE5OeVY0NEduR3JSSE5YdnM1OG9Ka0lXNGxWay1tdXRhZlZyUmJad1pfSjdhcV9ab0RoaUxMWnBDRnhMMGlYa1BHdlI0TVhRTmhqWV9XLV9TM1FNYXhZeTNqbnA0UVhnZjNrcDJqUQ?oc=5",
+   "source": "CNBC",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-28T16:52:43-07:00",
+   "keys": [
+    "139bc3553ef69024",
+    "a6ea637aeaec0bc5"
+   ]
+  },
+  {
+   "id": "2026-12-28-aeb9107edb962d23",
+   "date": "2026-12-28",
+   "title": "法庭文件披露：OpenAI、Anthropic前员工指控公司降低AI安全标准以加快产品发布",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE90bDU5UWYxR2FkeHVLZ2t4ZnBseGdkdDZMQUYtNHdRWjl3b2xmX2c3V1hsUzRUc0lPekpsVVlHMkJ2WjNLa1dMYmFmcHdNVDJjNnRlTmRINlg?oc=5",
+   "source": "Jiemian.com",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-28T16:52:43-07:00",
+   "keys": [
+    "aeb9107edb962d23",
+    "dc985deefb1627b5"
+   ]
+  },
+  {
+   "id": "2026-12-28-db223ce41352285a",
+   "date": "2026-12-28",
+   "title": "银企直连被AI攻破，已有企业出现千万级损失，多家银行发出资金安全风险提示",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8wbW5rSkZ1Vk9SWDZHUFRCRDJQUWJCWWkwMmh6S1Z2T2JIbEY5cmdpZm5feXVMRXJXcmFycDlzS0d1UmlBeHVsZHFPUlhlaDNaY1lCRm9ja2RzU2pMTmFwZQ?oc=5",
+   "source": "ThePaper.cn",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-28T16:52:43-07:00",
+   "keys": [
+    "d06ab66394500c5d",
+    "db223ce41352285a"
+   ]
+  },
+  {
+   "id": "2026-12-28-1da4b2870652df64",
+   "date": "2026-12-28",
+   "title": "Anthropic Faces Greater Scrutiny in Year Ahead on Sales, Safety",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOU20yTl9yUm5ERy00SU5ULXB0QktVaDliaTZjRU1ORmhGeV9qTXM4TWFBV21HeF95R0RhQ0FMa3JFV181NmRhVU9DNWJUZkxTd1JPN3lIc01vbFlLSmFrMHpWNWVVSTFWLWpsYVhMRjlIcTNxWnRjaEJXYTJGOUctRzQ2TG5mcm1RRlRTcGJ5Y0M5Rmw4WFVxSGVUdnFYb2JnSzBSU1JudThGOHZWbmN4a1QxUnZVclRp?oc=5",
+   "source": "Bloomberg.com",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-28T16:52:43-07:00",
+   "keys": [
+    "1da4b2870652df64",
+    "afad043bf53fc219"
+   ]
+  },
+  {
+   "id": "2026-12-28-d7b1db2101515a30",
+   "date": "2026-12-28",
+   "title": "Israel to reassess natural gas export policy as local AI energy needs grow",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNGQ0VlFUZFRENWFrQmRkUHlkWF9CVk91cjdpb0g0Wi1PNUxNRkxFbEJCLWtOMnlTMWZnN0ZNRE1qQkMxVC0xS29ZcXRhdzdURkY1RzFkMFpvYWp2TVJaY2haR0FkbzF4UndDLUtialowbVpIQ0pKcVRpYlNyVWktUWRycnVEU19vVGcyOG9BZmVrT2J0UVpXbzRXOG1ySGNOVnZPYWs4cnNmWkVwbGRac0Q1ejVSWWh4UHJjZQ?oc=5",
+   "source": "Reuters",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "政策与标准",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-28T16:52:43-07:00",
+   "keys": [
+    "d7b1db2101515a30",
+    "e38305683d068666"
+   ]
+  },
+  {
+   "id": "2026-12-28-ea2e6a913058b2bc",
+   "date": "2026-12-28",
+   "title": "As AI raises cyber risks for financial firms, what does it mean for consumers?",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcldFVzFQSnVhWVBDYnV6ZUcxclMwbDhrb1ZGUTdBMzB3R1Y2OWdCa1U0R0JVT1JZVF9LZ1U5YVJxSDh6ZlVfUUV5S1RtUUcyQmt4TGcwNm16elVCclBxTUJIdl9kemdCMEVGTGduLVZMOWpFaHl5MDVxNEl2QWJTdU1wX1V5akIyX2h5RVhiYWplcWw4RWhzNFMyTGIwUXBFVDEyamNmd3ZlVGVudVY4eGxDNnJLMG1MWWc?oc=5",
+   "source": "Reuters",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-28T16:52:43-07:00",
+   "keys": [
+    "75ec0d49b42a0e2d",
+    "ea2e6a913058b2bc"
+   ]
+  },
+  {
+   "id": "2026-12-28-79348748bbf10c9c",
+   "date": "2026-12-28",
+   "title": "AI安全再度升级！50多家银企直联账户遭黑客AI攻击，有企业损失数百万元！软件ETF汇添富(159590)指数回调近1%，ETF再获资金青睐",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5oQ2ZaVTZjb2tpOFVYbzJCZjQzdlM4T2hoYm5WTmxDUjRnZ01scmgxUXkyN2Z4MnItM0swR0llaFJlRGJ1NEpkbVJqZGVlTXJTM25VdFFQYjU?oc=5",
+   "source": "Jiemian.com",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "安全事件",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-28T16:52:43-07:00",
+   "keys": [
+    "79348748bbf10c9c",
+    "ad82b812776d6a2d"
+   ]
+  },
+  {
+   "id": "2026-12-28-00b2aa8a59555742",
+   "date": "2026-12-28",
+   "title": "连白宫顾问都看不下去了！手握多代模型秘而不宣、智能体出现欺骗行为，萨克斯警告：Anthropic是目前风险最高的超级智能公司",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1zTUZNcndVa01Rc0R6dGJVS1BWcFB3NDdoeFlLQUpmY0ppa1BCSnEtOHFZOFNZN2hOdWRicmdaSE01VHRkenVPb1U2UVJSRTE0LU9uYnBIdGtoUWl2Tm5PZA?oc=5",
+   "source": "ThePaper.cn",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "美国"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-28T16:52:43-07:00",
+   "keys": [
+    "00b2aa8a59555742",
+    "87ba91282fcd0475"
+   ]
+  },
+  {
+   "id": "2026-12-28-ed56466797f20787",
+   "date": "2026-12-28",
+   "title": "微软CEO纳德拉反思AI“黄金时代”：智能体应被视为潜在“内部风险”",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5UXzZuSG00LU40WWxnLUpGTjlKRjgtS3JYYk5sNGNza1dnMVQxazV5VjNnY3RDUkNiZnltS0dnVzlKNGdzSFFrdkNaZF9SOWhVYi1Rc2k3RXdaaFhkT2dJXw?oc=5",
+   "source": "ThePaper.cn",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-28T16:52:43-07:00",
+   "keys": [
+    "622d28803a72091a",
+    "ed56466797f20787"
+   ]
+  },
+  {
+   "id": "2026-12-28-a2b67dc370775d54",
+   "date": "2026-12-28",
+   "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+   "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC.",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+   "source": "The Verge",
+   "tier": "b",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "中国",
+    "美国"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-28T16:52:43-07:00",
+   "keys": [
+    "a2b67dc370775d54",
+    "d3c3b10b17611150"
+   ]
+  },
+  {
+   "id": "2026-12-28-4a926b141f412598",
+   "date": "2026-12-28",
+   "title": "Ryan Fedasiuk on AI, China, and Export Controls",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdnVQNFJuZ3puYWs4a1dTTUZSTE9wblFMbkY0cXR6aVZjbWVvdzBQZ3FHY09fcjBSQWc1U29hUld3dEpjYTRiX1oya0tqbGIwaWtMb2FyT0JhSGVJcWszcjY1TmdmVFJZc2dTa29tZEEzSm43U29sVTFVREt4VnplZnJWTVZpZXc2MXNKR0N0U0FvZm0yWE1RR2hDUmYtQUJx?oc=5",
+   "source": "Lawfare",
+   "tier": "b",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "中国"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-28T16:52:43-07:00",
+   "keys": [
+    "4a926b141f412598",
+    "5019f13330d6c2f6"
+   ]
+  },
+  {
+   "id": "2026-12-28-e73bc7c893470982",
+   "date": "2026-12-28",
+   "title": "Anthropic Alienates Safety Researchers with Latest Blocks",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNmRsUndQU1hMTUpzSXpVcDlJbXBUT2VmSVdVTXZXcEpTTHBSRTlUcEV4V19jWUFlWkRySDd1T0EyZzd0ZjRIUHFsd0Fub0lsX25QNUl1VkRBSGpvQkJTUmc5Q2RkS2F1Mi1hcVRibWU4cGt4Y1MtYXEwMkFzMUw1MXI5YlpvOE9yaExGVGJMLWg5OUt4RW00T3ZOb0dHNmYwUFRVNi13WEY?oc=5",
+   "source": "The Information",
+   "tier": "b",
+   "also": [],
+   "coverage": 1,
+   "category": "安全研究",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-28T16:52:43-07:00",
+   "keys": [
+    "bb46a6e5009a261f",
+    "e73bc7c893470982"
+   ]
+  },
+  {
+   "id": "2026-12-28-c650797da316c39c",
+   "date": "2026-12-28",
+   "title": "可信Token：AI安全产业的第二种形态",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBid2psLU9ldGh3R2JkLXlVY1ZBUzlPSVhpaGdEZ0kxZjRqSmJsakZTYk9nd0dtaklJWU1aMVoyX3podDYtOGp2NlZZX3Zzdw?oc=5",
+   "source": "36氪",
+   "tier": "b",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-28T16:52:43-07:00",
+   "keys": [
+    "5083d7044284c9ae",
+    "c650797da316c39c"
+   ]
+  },
+  {
+   "id": "2026-12-28-70fd7e1b33ca1459",
+   "date": "2026-12-28",
+   "title": "Congressional Research Service Examines Current Issues in Artificial Intelligence and AI Regulation, Including Implications for Financial Services",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOSjlFQXA0c0xMZk9zOUZ1Q0RMS2tCV2JpWEYtTUV4R1RZWVJVU01wOVNEVVRhQnlpNHY1ZmVxMklCaDk1dlhhT1Z5d2R3SjdOUjlJNlRFejBnVnJKaUFubDhKc0N6LXNFYllsMW9IU1ozdV9ROC1RS3I4UW1CYXdKNldrdzNITzVKNUF2cXVqVXBEUnl6amRLdHVBdWRDbTRKU1lnbUU0UVVQSmpjbkdvTEs1TUs5a0JlN1VaODJhWnREbVZXdk9zYkR1SnhIdkZBWURveUJFWUlqblBCSWhMMlUzY2FFamNjSkczV1NwRUg3S0hsaVlfS1pJN1h5c0hhT2lsZGc2ampwbldqcHdPRFduMHZSVWxkazBCNXJTWHA1UQ?oc=5",
+   "source": "Consumer Finance Monitor",
+   "tier": "",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "美国"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-28T16:52:43-07:00",
+   "keys": [
+    "63a43f3215cb90ea",
+    "70fd7e1b33ca1459"
+   ]
+  },
+  {
+   "id": "2026-12-27-205aee0147f0410d",
+   "date": "2026-12-27",
+   "title": "China submits draft AI bill to top legislature for first review, Xinhua reports",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPN3M0YlZWdWhPZEV4LVc5TUUxaC12THVZY3Y1c3lYS1dIaThpeXp4X2g0MHZ5S2JwZ0lrZ0t3dzI1NW81UEl1ZVBQSkxfOEE5WDc2MFFLUml1dVU4VlFXcm9ucmNWODRHQ0JqOHJWb0g1LTNVU0RvTm1iRUJpUHJlZDJqdUw1aVdhS3VySlJyVk9DR1l4bHRFWXRfY1BoWEZpOXVwSFcwbWVvRUptQ3JoVzRpeHl1bElBOUE?oc=5",
+   "source": "Reuters",
+   "tier": "a",
+   "also": [
+    {
+     "source": "The Information",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcERPMEQ4YmR6aFY4WXpIWlFXWDBIQmZ4U2tMVkZhV0htWlUwYUJPS3JiQmNnN3VKNzZyZU84bEN1LUV4bWJib3kzdk5aZkNTWHpLS0hHSlhPbHBjZ25SUlVSWTBZNmVzUnZRWUpQTWlRVTNGcHAzQVBsWDRUUWZQRGNxZjZsMjQ?oc=5"
+    }
+   ],
+   "coverage": 2,
+   "category": "立法与监管",
+   "regions": [
+    "中国"
+   ],
+   "importance": 2,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-28T16:52:43-07:00",
+   "keys": [
+    "0aa32f3ee983fa82",
+    "205aee0147f0410d",
+    "26a109c0a8f2cd1f",
+    "d2e6cb7ce4f268d8"
+   ]
+  },
   {
    "id": "2026-12-27-9e31632e495cb958",
    "date": "2026-12-27",
@@ -22,6 +513,330 @@
    "keys": [
     "9e31632e495cb958",
     "ea57d99cf23f604a"
+   ]
+  },
+  {
+   "id": "2026-12-27-1a0e86dd5ab655bc",
+   "date": "2026-12-27",
+   "title": "“人工智能之父”警告AI失控风险：仿照FDA监管药品模式管AI，可科技巨头都在抵制",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9WdTZYZkkzU3hBUVRObkJjb3F1SERZOFhKN05SQnlWSm9TUWR1aHd6VmlsMldCeTAtRnBZMm9Cd3N4QldGWXFSbEFpbnpzY3JuU1liTW1OUmU?oc=5",
+   "source": "经济观察网",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "安全事件",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-28T16:52:43-07:00",
+   "keys": [
+    "1a0e86dd5ab655bc",
+    "dca19001d8b837ea"
+   ]
+  },
+  {
+   "id": "2026-12-27-9805a91c05884356",
+   "date": "2026-12-27",
+   "title": "AI教父警告：失控风险下人类恐迎“极其暗淡未来”",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1sMW9MWGdwMTZnZTV0Q0JYbVpUdnZxdC1zUi1xZ3Byclpxc2hzQVFLNVpQWUZxaXcyQ1hZb3VEZ014R1FFTVhJV3dHVzFGWHo5UTRua0dVT04tT0k3NHNBMUxoS1h1Z0k?oc=5",
+   "source": "联合早报",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "安全事件",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-28T16:52:43-07:00",
+   "keys": [
+    "7b9d44f2f0933328",
+    "9805a91c05884356"
+   ]
+  },
+  {
+   "id": "2026-12-27-2256d1ac6ddc48d1",
+   "date": "2026-12-27",
+   "title": "银行业监督管理法修订草案三审 完善运用人工智能技术开展监管的规定",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE44aDM4ajFSaWJEYUtOM0Fia3h4emdZeW12NWwwS19UY3c3dFRoMnhPWlRjX1E2UVNJZnZvR1JDR1I1b2UzQU5HZ2RsY25UWWdDUmZCQ05lcHlMYVQ5dEszbzR4N25WSG16?oc=5",
+   "source": "中国新闻网",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-28T16:52:43-07:00",
+   "keys": [
+    "2256d1ac6ddc48d1",
+    "e85bb4e5d6887ab7"
+   ]
+  },
+  {
+   "id": "2026-12-27-849cf475e0bafe37",
+   "date": "2026-12-27",
+   "title": "Sanders calls for immediate AI regulation, stresses ‘urgency of the moment’",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPeUp5clpGR0R4dnJfSldfX29NQ0dRVmc3ckY2RDZpRUVReUNRWkJESEJwcHZnWF9mZTVROS1Ta0MzdTBVaGpNZVNMSnFadW4yZTJfcngxVmhJSmNaczQ2Ym4wbk9FaTdORVVfSjU5dVc0Vk0waTJXYzUwQWZ2ZUdxYjBLYVpLeEVsTjNz0gGQAUFVX3lxTFBSYWczaFdpR20ycnBHZVdCQmN1bnMxMFBSaXAzNlBxZVpNYzl1TVJqTld5ZHNEcmtoTEFIOU1YSFVQcE1YMlV3YTNqc0lnS2szeWFRaDZwWGdYSzhmVnEyN18xMk9uay04WTNCbmJuRERrZ3gybFZNRlNfR0FYXzFpTEhHQlVTRHJDdUxSbGFvSw?oc=5",
+   "source": "The Hill",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-28T16:52:43-07:00",
+   "keys": [
+    "21d9e3b78d9743f9",
+    "849cf475e0bafe37"
+   ]
+  },
+  {
+   "id": "2026-12-27-afec34b1754712ac",
+   "date": "2026-12-27",
+   "title": "AI资本开支，强监管与“急刹车”",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5EV3BUVnRBNEFreUV0UXNrLWFSSkJlMEd5QmpDODA0VUtXVzQxUEpOQTJ6U01YRmR1TzNhVEtzT3ViUUlxVG54QmxoU1daNk5VMEpIUEZZNnhUdWtwUE4tMmV3?oc=5",
+   "source": "财新",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-28T16:52:43-07:00",
+   "keys": [
+    "9613b761115c157d",
+    "afec34b1754712ac"
+   ]
+  },
+  {
+   "id": "2026-12-27-c82da2abf27bce2d",
+   "date": "2026-12-27",
+   "title": "奇安信上线“AI攻击风险雷达”，应对AI攻击从工具辅助向智能体自动化演进带来的安全挑战",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBob3pZdTRtSUNsYWphaDU5MHFoZm1qb1dYS0Zhdjd6bzh2aFB4TXZMZFJaNGVrRnY5c3RBd2Y0TFViUl9QTUxfSU5qQWFFenc2dWlfOE0wMmk?oc=5",
+   "source": "Jiemian.com",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "安全事件",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-28T16:52:43-07:00",
+   "keys": [
+    "61971b00b1b18f2e",
+    "c82da2abf27bce2d"
+   ]
+  },
+  {
+   "id": "2026-12-27-45e4eba8a09e19d4",
+   "date": "2026-12-27",
+   "title": "Google rolls out Gemini safeguards to curb cryptography risks",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdjF2RVdsdlg0TVhHUHo1cmt3aWZzQzkzOEl5U2NEd0V6MXhZdFd0bFk4akVBUElNOUhRaFJVUGQ5ajBwUHVFcGFMNEFRbmhPZ1U5UDl1dXFRUGQ4ZGxOaGRMMXdjOUNaVjNGRzhpdThES0dvdERWOEtnX1pFX09IVmlnRE83di1PMGNQNmFGcXNwQU9hVnJGbmJPSGRTQTJ4ZGxXb20tV21HWDBYZEFucg?oc=5",
+   "source": "Reuters",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-28T16:52:43-07:00",
+   "keys": [
+    "45e4eba8a09e19d4",
+    "bddb6bc2996ee687"
+   ]
+  },
+  {
+   "id": "2026-12-27-dbd758725cdc666e",
+   "date": "2026-12-27",
+   "title": "Indian courts have more than 50 million pending cases - can AI help?",
+   "summary": "Adalat AI, Nyaay AI: Can AI help unclog India's courts and deliver quicker justice?",
+   "url": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-28T16:52:43-07:00",
+   "keys": [
+    "0f1734f1a54486b5",
+    "2db12e8c9fac83ec",
+    "b6d5bdca550daa7b",
+    "dbd758725cdc666e"
+   ]
+  },
+  {
+   "id": "2026-12-27-e0116b0b9642cc0d",
+   "date": "2026-12-27",
+   "title": "中国AI法草案提请人大常委会初审 构建全生命周期安全体系",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBoYURqdkY5M3JXMVRWNFRRMGRWWUI5ZUROUFFCQi11bjl1Wmpza0c0ek5aVy1DN0otY0h4eDdFSjdqeTl3YVNvSXp3Q2FsbVdWX0Q4N09BOTloeVd0SWpJaWZ2R01HZFE?oc=5",
+   "source": "联合早报",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "中国"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-28T16:52:43-07:00",
+   "keys": [
+    "0ad7c43881a9a1f7",
+    "e0116b0b9642cc0d"
+   ]
+  },
+  {
+   "id": "2026-12-27-120122ad45af1b0f",
+   "date": "2026-12-27",
+   "title": "谷歌将更新生成式AI禁止使用政策，防范模型被用于破解广泛使用的加密方案",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5mcVBZTmhwTDFxdGVhb0xXV1RoU0pCYU5VX1lxTlZkdGwyaERlQ003dHBnTmxSVFRsdUtPZGVQVzhseE5QRlBtbUZhVlVSMy1SQXluVnlhUUs?oc=5",
+   "source": "Jiemian.com",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "政策与标准",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-28T16:52:43-07:00",
+   "keys": [
+    "120122ad45af1b0f",
+    "d5392a460dc6e784"
+   ]
+  },
+  {
+   "id": "2026-12-27-da308d096761d871",
+   "date": "2026-12-27",
+   "title": "AI密集冲击全球金融系统安全！赛意信息涨近3%，云计算ETF汇添富(159273)指数回调跌近1%，ETF逆市吸金！高盛：2027年将开启“AI应用”周期",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5WQlNkeVNjZG5PNnM5Tk56SmJBamxVRW9ob2VQNkhFeWYzQ3dBa0VBUjRocUdSVUEtRVlpNjNfWUJiU0VBcE54dXUwa1U0N0MwNlozR25XRzk?oc=5",
+   "source": "Jiemian.com",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "全球/多边"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-28T16:52:43-07:00",
+   "keys": [
+    "a21771a120e2b02e",
+    "da308d096761d871"
+   ]
+  },
+  {
+   "id": "2026-12-27-51cc72255618cf48",
+   "date": "2026-12-27",
+   "title": "北京工商大学食品与健康学院和《中国食品安全报》社联合发布“食安护老·智享健康”AI赋能老年营养健康行动计划",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE94MERva3I0VW0wRkVmYVRqSm40bDJRRkgzakZYdFdoMEZFdXlhbV9CWVJFTGJXNEQ0NzdlSGhlNEYxT3dQVVlyQnFIS1lBRi1yZHdHU3BZZ20yY0hMSWNYSw?oc=5",
+   "source": "ThePaper.cn",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "中国"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-28T16:52:43-07:00",
+   "keys": [
+    "51cc72255618cf48",
+    "e25c7c69da9312db"
+   ]
+  },
+  {
+   "id": "2026-12-27-2454ddaa61496943",
+   "date": "2026-12-27",
+   "title": "360起底“打金”攻击 发布金融行业专项AI安全防护方案",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBRMFgxLUc3Z2FQdjR1M25EdlZpejBMVXlucnZOdHY3c3N1RFZfVHRWejFOb3dsSHJyY1U3cFVKWXdKMnQ5VkVCR24yUVFjbUJ1MGRBZ0RkS0c5NHJqOUM5THVBZUM2UHllNlpzWWlB?oc=5",
+   "source": "人民网财经",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "安全事件",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-28T16:52:43-07:00",
+   "keys": [
+    "008aa79f7310cef3",
+    "2454ddaa61496943"
+   ]
+  },
+  {
+   "id": "2026-12-27-6b943d2a71a14e2f",
+   "date": "2026-12-27",
+   "title": "[正点财经]谷歌为两款模型新增安全防护 防范利用AI破解加密体系",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE91RDRfNTRjenBZOXdyWnhjcmd2S0hCRWo1LXIyN2IxdU5yYU9ZSzE2MGdMZE1YQTZXNnlKZFVaSHhhWFBULTlhcURVZG1POFl2OHVmeFM3azBqa2FmRHJFb3MzUHB1RE5jSnM2UU5pQkxvWDZWbVE?oc=5",
+   "source": "CCTV节目官网",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-28T16:52:43-07:00",
+   "keys": [
+    "2f9747302f685d51",
+    "6b943d2a71a14e2f"
    ]
   },
   {
@@ -349,6 +1164,57 @@
    ]
   },
   {
+   "id": "2026-12-25-26d621f6dd29f4fa",
+   "date": "2026-12-25",
+   "title": "Trump says he will sign bill curbing China's access to US AI chips",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQkdtNUUyYWh0bU1EZFVZSm1zZ05wTzMwU1M2bkNSNjd4UmVfajg5UzhPN2Q4MHJNS1Y0Mld2ZTRJRkpDTDVtdjRTTm5mN2RGT0RlX3pWRk51UnJxanhVYTVBSTloTFpVTUNMeUg5UzJqMk5JVTRBSXd0U2k1Q25aQVg0eHdzQjBwSjdGaWgteld3UTZMb2lwb3JOek1lUXlieVZZ?oc=5",
+   "source": "Euronews.com",
+   "tier": "a",
+   "also": [
+    {
+     "source": "The New York Times",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORzBnZDVRRnQzV1A2U2Q5V0NkcW14NUZLX2ktY1pyekxXclpYMk16dkxDOFJGMzY2RWdNaXBYMjNFdU52WExWMmdOeXAzY3dUNUJpSWJVN0tMbWRrWHNLdmNRNy1tZlFwVjFTUmhXZ3pfRklwYUg0TkFrbXFDZ1Y0OXUyS29FSWZDUm5YR2V6OFVZaElnVlMtTA?oc=5"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSlFhMU9LZGY1dDlXakFYaENiT1JYVzk2SHd6Y3h1ekt1ejFkVHB5R1V1NkNRRGNwTDFXbUV6M0pxRFBwWWYxeWpvbVRfM2NOX3dPWEJlMTRUMExPS2U4LU9iaUpnVlZXcms4dURKNjJ4RUpiVG40NzRGR2FvWTRIVk5ERWlidEVUcW53dGN0dmhzVTQ?oc=5"
+    },
+    {
+     "source": "BBC",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0zNmhKTWJjN3BlY2p4ekQ0MldEUFh4Mi1Ia2MxR0tsNkJJNnNmWGNYYUpyMTFlZEtTOUZSMTFsbm1FNVdNMGNNblZsRU0tTjB1?oc=5"
+    },
+    {
+     "source": "The Economist",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQkhueVNOVm9IR2k3SzdZTUFhWTdxejUzWHl3ZTRROFF1U3B3Vmp3aTgxb1h5OG1GMEZaN1Ita1lYakRYaUhUTVVxSjBBcmM3TGhMZUtSbEk5V2xyb2N0MGN4TjZVRGZOTjFIa3hwXzBYeFJlRGwyNVFrTVBwSndQWW0xSV8wSmlkeUdUUXVpbkthRFFzcE80?oc=5"
+    }
+   ],
+   "coverage": 5,
+   "category": "立法与监管",
+   "regions": [
+    "中国",
+    "美国"
+   ],
+   "importance": 3,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-26T11:58:15-07:00",
+   "keys": [
+    "15f941a60bab7c77",
+    "16f27ea5b4e40426",
+    "26d621f6dd29f4fa",
+    "2e5b8cb6385faf87",
+    "5ea389fc0ad1d608",
+    "60e12a954792a431",
+    "6a41e68b5f08b85b",
+    "76076f8eebcd63e5",
+    "8af34329aca4d009",
+    "969df0fec2bb442f",
+    "a4c087abbe1b471a",
+    "e2e5b34bfe525a72"
+   ]
+  },
+  {
    "id": "2026-12-25-61e9bc1e221d02f9",
    "date": "2026-12-25",
    "title": "AI Act Service Desk - Guidelines on the classification of high-risk AI systems: Summaries & Examples",
@@ -411,30 +1277,6 @@
     "5d2abd216a6c419e",
     "679b1a9ed21ccc2f",
     "ad7a766ddee5d78e"
-   ]
-  },
-  {
-   "id": "2026-12-25-26d621f6dd29f4fa",
-   "date": "2026-12-25",
-   "title": "Trump says he will sign bill curbing China's access to US AI chips",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQkdtNUUyYWh0bU1EZFVZSm1zZ05wTzMwU1M2bkNSNjd4UmVfajg5UzhPN2Q4MHJNS1Y0Mld2ZTRJRkpDTDVtdjRTTm5mN2RGT0RlX3pWRk51UnJxanhVYTVBSTloTFpVTUNMeUg5UzJqMk5JVTRBSXd0U2k1Q25aQVg0eHdzQjBwSjdGaWgteld3UTZMb2lwb3JOek1lUXlieVZZ?oc=5",
-   "source": "Euronews.com",
-   "tier": "a",
-   "also": [],
-   "coverage": 1,
-   "category": "立法与监管",
-   "regions": [
-    "中国",
-    "美国"
-   ],
-   "importance": 1,
-   "lang": "en",
-   "addedBy": "auto",
-   "createdAt": "2026-12-26T11:58:15-07:00",
-   "keys": [
-    "16f27ea5b4e40426",
-    "26d621f6dd29f4fa"
    ]
   },
   {
