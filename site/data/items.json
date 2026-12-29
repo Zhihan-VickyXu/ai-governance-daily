@@ -1,6 +1,121 @@
 {
- "updated": "2026-12-28T16:52:46-07:00",
+ "updated": "2026-12-28T19:07:33-07:00",
  "items": [
+  {
+   "id": "2026-12-28-55e518e54eac0ecb",
+   "date": "2026-12-28",
+   "title": "工行、浦发将加强AI治理，已有6家银行审议通过AI管理办法相关议案",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1aUUhsN011WkZPc1dFUlBCdW1BU2d1MGFwRzVYblpWWXlBdGVYZUlHd0JDQkM4TWtHb09GeEgwVm43T1I4c1FkLWtaaHMzRWw3TkRCOVJtd0lFZnFPX3gxSGVYcw?oc=5",
+   "source": "移动支付网",
+   "tier": "",
+   "also": [],
+   "coverage": 1,
+   "category": "政策与标准",
+   "regions": [
+    "其他"
+   ],
+   "importance": 2,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-28T19:07:30-07:00",
+   "keys": [
+    "55e518e54eac0ecb",
+    "b1a8bf91da7ffc9c"
+   ]
+  },
+  {
+   "id": "2026-12-28-77370eaa88e6d093",
+   "date": "2026-12-28",
+   "title": "研究员指AI巨头为赶推新品降低安全标准",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE43dkIwdFZvcU5lWkdJWkpIMkltelgta0JHcjBxSlBGQ3J3Q2lwaFpwMWhaazJrUnFWVjJWRHZrTDNuTGN0eFdkT21STVU4UVdFOWNLTlpuMnFQRk5qSnRUc25vcm5wVjg?oc=5",
+   "source": "联合早报",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "政策与标准",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-28T19:07:30-07:00",
+   "keys": [
+    "30fe41c1a816b24f",
+    "77370eaa88e6d093"
+   ]
+  },
+  {
+   "id": "2026-12-28-6950593b60a5b5c7",
+   "date": "2026-12-28",
+   "title": "[ 龙虎牛熊 龙虎榜解密：AI硬件局部修复网络安全持续活跃 如何应对地量年尾时期？",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5pX3FYMHdyUEtwZXpsclBheVJBSVd2VWwyLURkOHJVTmt4YUV0OWxFVUJHQ1JjSUxvbl9TaC1Gck9fSFJVc0E4X1VFSlFnTTV2b3lsSk1UMy0?oc=5",
+   "source": "第一财经",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-28T19:07:30-07:00",
+   "keys": [
+    "6950593b60a5b5c7",
+    "91c7ef31dc3a65bf"
+   ]
+  },
+  {
+   "id": "2026-12-28-212730875894d6e3",
+   "date": "2026-12-28",
+   "title": "AI早报 | 马斯克：Grok 1.8T在芯片设计方面已达到或超越所有公开前沿模型；谷歌将更新生成式AI禁止使用政策",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1LTlhnUmlEUlpsOGdfUm84ekZKTHpmN05fRjkyUjB2WXFIYzcxWWptMjV4eTVmZHFpem8wZFJ5T2hOaUcyVzJJSDlLekFCc2tiVzdJbE1xblA?oc=5",
+   "source": "Jiemian.com",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "政策与标准",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-28T19:07:30-07:00",
+   "keys": [
+    "212730875894d6e3",
+    "d3b0d43707ef3f4b"
+   ]
+  },
+  {
+   "id": "2026-12-28-b04ec5c8b6e6c992",
+   "date": "2026-12-28",
+   "title": "英国监管机构警告消费者：切勿与AI智能体分享银行账户信息",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5XUjVPQUd0RFI0Z0Y2ajhaRTRFcnRRZFVLRVdsbklkcmtwalpaZGwxdzhGYzFTd0t2dWZHc281cUJFc05Sd284OUFZbVo3ZVJBTGFHTmVUUGM?oc=5",
+   "source": "36Kr",
+   "tier": "b",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "欧洲"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-28T19:07:30-07:00",
+   "keys": [
+    "46255dc0d7124fb9",
+    "b04ec5c8b6e6c992"
+   ]
+  },
   {
    "id": "2026-12-28-c5e8fb24c8cf7ee2",
    "date": "2026-12-28",
@@ -101,8 +216,13 @@
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9PWEEwSFJlaHBRNG1jXzVxOTBWNy15Uzh1MXFoUDJ4dlZlU3BUOWdGMUZHT3ZTLTZGM2xKNkNNdHBSdmlfVmY5VTJNQUx1b3dRejVqLXh3TlBuZkt3VmRwaw?oc=5",
    "source": "ThePaper.cn",
    "tier": "a",
-   "also": [],
-   "coverage": 1,
+   "also": [
+    {
+     "source": "央视网",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE00dll1RWpQWGRyWW1SNk93TWhNY1JzOU5lZXBlLUd2RTB1TnkxSS1lTzRsb0gzal9FZllPY25DcC15dm5qc2UyRW1SOVpEeXQyazB4TVRUOXJEWHZUWVpneGlsVlNxOUVUd1Axd1FJMzJVckFIdXpXWg?oc=5"
+    }
+   ],
+   "coverage": 2,
    "category": "立法与监管",
    "regions": [
     "其他"
@@ -113,6 +233,8 @@
    "createdAt": "2026-12-28T16:52:43-07:00",
    "keys": [
     "7175e39e31af02db",
+    "a2d558cf5f855865",
+    "d7957a6b96d55c7b",
     "d81858ef12cc28cc"
    ]
   },
@@ -1786,6 +1908,29 @@
    "keys": [
     "5b620bd83679ea49",
     "dd01adf7abaaa1c1"
+   ]
+  },
+  {
+   "id": "2026-12-24-0c8e6d74127641b0",
+   "date": "2026-12-24",
+   "title": "Automating AI Incident Management: The ASPIRE Framework for Standardized Response in Critical Infrastructure",
+   "summary": "Artificial Intelligence (AI) is increasingly embedded in critical infrastructure and core organizational processes.",
+   "url": "https://arxiv.org/abs/2612.41834v1",
+   "source": "arXiv",
+   "tier": "b",
+   "also": [],
+   "coverage": 1,
+   "category": "安全研究",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-28T19:07:30-07:00",
+   "keys": [
+    "0c8e6d74127641b0",
+    "ea8b9f3185d32171"
    ]
   },
   {
