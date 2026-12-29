@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T14:19:41-07:00",
+ "updated": "2026-12-29T16:57:09-07:00",
  "items": [
   {
    "id": "2026-12-29-282d455e7a574cc0",
@@ -17,9 +17,13 @@
     {
      "source": "BGNES",
      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNjA4UFdwQ1RRY0UtZVY5MjlnR3lrNDhMUEpQZzdZUHdaeTNBa2hnaDl3SFRsOW9SNzlSMkJCbjV3V3BoQlVFaFI3czFOZzZUMkZVRGluOU1IM3JOQTN6RGdleS1NNEtQYWdNdlc0X05vTC1haV92LTBFUlo4TlI3MUZ3WDA0Q0FlMS1SUDQ2SlpQLWpZa0s0QnFiYU9UQnhKZlBtY0hXZEZ4UQ?oc=5"
+    },
+    {
+     "source": "South China Morning Post",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdlB4ZHhMTVVWcXk5TFJVcW1jVjV5aWZQWmd2QzdTVUpERU52VWxBdkxFbzh5SWVUT2NQZUR0Q3Q4ajRSdWU5dVV3cXo1czliWXZjb3JyT0NMaVRoWEJaZ0Nfb0xXWWtsd2FJNUJnQjVPUEZuNUZ6QXhRNTBrRHJtdXdBUDlUNWljMExxcUtGTHhXelBRQkI2SnJJeU16dE9zeXA4R3hCS3U3dEg5S2Nla0JzUUNKWHE4UDBRZG5ESjJjTl9VNnpRZ9IByAFBVV95cUxPb2p2ekNTTkZmUml0V0Q1NktrUmtOZDdZc1p3RVhmdUd4Q3JubkxXRmRQOHo4QzFHN09YTDJxZzdOQWNaTmRNX0pzZ2dkRzVKMjNQSnJWbjRlTWU3OG5ENVlPTVlGM3ZDSjBsX0dlWlJrUUl0ZGJsdFhxUHBxQl9Hd0cxN3RHSm5IeVFiTDhsY0FmVUQwMFJMbTdhMzk3cDNwZTVVN3R3UmpqM3k5YzdlMFBUY0xjak5WRWZZbHhSQnhJOEpBdjNTbQ?oc=5"
     }
    ],
-   "coverage": 3,
+   "coverage": 4,
    "category": "立法与监管",
    "regions": [
     "美国"
@@ -31,7 +35,9 @@
    "keys": [
     "224e0288134785ed",
     "282d455e7a574cc0",
+    "5f07c41eda41df7a",
     "929c8405e4fe38a3",
+    "b3415505d03e23f9",
     "cad701528a930f40",
     "d69bfd44dba3e00b",
     "e0dd1950e6954cfd"
@@ -65,6 +71,52 @@
     "6c1218e899a2cafe",
     "968285bb9bf87086",
     "c9e1e9c01bd448a5"
+   ]
+  },
+  {
+   "id": "2026-12-29-6df2c56a6c54deb3",
+   "date": "2026-12-29",
+   "title": "Anthropic’s New Data Policy for Opus Model Sparks Backlash",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONThXaVNlTFJjdFdwazBVREg5Z0J6c0ZIYUVMLTcwdVh1MzRFUlpTRkRsSmdqNldJUXI2YnJIdDJUb1dnRVdMQTcwRWhyTS1JejREeXNELVpmdWNxMzJJNE1qUGMzR043RUk2bmljdzJ1Y3JLekFlVERhc0xaWUtrUTA1Rk56dzRtMUdLVEdMTXpmazAzN3kzenRlTUVXbWVqSzhXLURNNVZCbVU?oc=5",
+   "source": "The Information",
+   "tier": "b",
+   "also": [],
+   "coverage": 1,
+   "category": "政策与标准",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-29T16:57:07-07:00",
+   "keys": [
+    "45f90f492048e38b",
+    "6df2c56a6c54deb3"
+   ]
+  },
+  {
+   "id": "2026-12-29-2d9c660293506d73",
+   "date": "2026-12-29",
+   "title": "Musk, Altman among AI bosses to face US Congress as Democrats seek regulation",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZHBxdHpndEVGcFhwUER5VVJvR2VHQk5wUmNHNVhVVTU1TVZiLS10WFYxU3NiOFptak5zMjBHQTVGOHh6LXo5QUJEa2tSSGNsMnAtOUI1dUxfVU9fZUlncm0yTTMxbnlhYnBBVmM4OHBjWUh3TDNhWm1HYXFqSWFIbmFvSXNSa0VxOUkyVXRobWFCWldITnZ5UGlOWWZjWG1EdW5ZbE80anVGUko4WkNZTkgydGZoT2ly?oc=5",
+   "source": "The Business Times",
+   "tier": "",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "美国"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-29T16:57:07-07:00",
+   "keys": [
+    "2d9c660293506d73",
+    "d964cc9160e53334"
    ]
   },
   {
@@ -503,6 +555,29 @@
    "keys": [
     "55e518e54eac0ecb",
     "b1a8bf91da7ffc9c"
+   ]
+  },
+  {
+   "id": "2026-12-28-f53114a0dd53d5de",
+   "date": "2026-12-28",
+   "title": "Ohio State’s Risky Bet on an ‘AI-First’ Education",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFByOG1LUjZxaG5jTHhKRXUtQmJqcGhFLW1UTGhZRlc5RlhCTXQxcjFyTUhrblhNODVXV3g2UGdCYzdFdUg3ZGRKVE56TFhlY2xXRExZOVVXWW9vd0p2WVdSVEp5Q2QxMXJrZHhhX0hHMldOWVJ6?oc=5",
+   "source": "WSJ",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-29T16:57:07-07:00",
+   "keys": [
+    "01414bf4735c0ae8",
+    "f53114a0dd53d5de"
    ]
   },
   {
