@@ -1,0 +1,24 @@
+{
+ "items": [
+  {
+   "id": "2026-09-01-seed-11",
+   "date": "2026-09-01",
+   "title": "中央网信办：AI 领域当前面临五方面安全风险挑战",
+   "summary": "在 2026 年国家网络安全宣传周发布会上，网信办官员列举了技术先天脆弱性、能力跃升可能导致极端失控、风险从内容生成向自主行动演进、误用滥用冲击社会秩序，以及全球治理鸿沟等五方面挑战。",
+   "url": "https://www.digitalchina.gov.cn/2026/xwzx/szkx/202609/t20260901_5366320.htm",
+   "source": "数字中国建设峰会 / 央视",
+   "also": [],
+   "category": "政策与标准",
+   "regions": [
+    "中国"
+   ],
+   "importance": 1,
+   "addedBy": "auto",
+   "createdAt": "2026-09-25T09:00:00+08:00",
+   "keys": [],
+   "lang": "zh",
+   "coverage": 1,
+   "tier": "official"
+  }
+ ]
+}
