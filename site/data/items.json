@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T16:39:23-07:00",
+ "updated": "2026-12-30T17:00:58-07:00",
  "items": [
   {
    "id": "2026-12-30-18b5c60984d12d74",
@@ -98,6 +98,52 @@
    "keys": [
     "aab46dc3c5d66701",
     "e62219e4d7b594cb"
+   ]
+  },
+  {
+   "id": "2026-12-30-0e440359fa1ce96e",
+   "date": "2026-12-30",
+   "title": "2027年AI将向何处去？微软人工智能CEO预测：有望推动生物学迎来突破、智能体或引发严重失控事件",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBvU1JWeEd6MnBZa2JsRmN4RDhWLVBlcVpiN3RJRDdkcFgwRWdfUGhUVllvY0RGbXZELTJRbkJacVdKYURSWUI0NmZpQkpOVVJLbGo4QnE4MW9pQ2c5cEE0cA?oc=5",
+   "source": "ThePaper.cn",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "安全事件",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2026-12-30T17:00:56-07:00",
+   "keys": [
+    "0e440359fa1ce96e",
+    "aeaf764a638240db"
+   ]
+  },
+  {
+   "id": "2026-12-30-ebf580964eb5f7f6",
+   "date": "2026-12-30",
+   "title": "Microsoft AI chief predicts major rogue AI incident, medical breakthroughs in 2027",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQMzVEX3hHTWwwSktBdkpTQy1lU2tZWHRVNXZGVUN3dE9hRmxQRmRzcjFoLTVWUWR0TUsyY1NrRkxOWkE5S3k2aEpZdWNwLS1SUk42d1AtQ0JLYzgwMGRtRVo1X0JPRXB6Z1Q1QzNlSkpJVjhORWh2cUVidzlER1ZXOTE1NVFMZF8yMk5KTml2ODB2Y09VN3lnSkhwbjRiazgzVk1FcDBLbTV5NW56M001NC1mVGk4THc5anhvN2o0OFJxREQ5cTRDcHdCcw?oc=5",
+   "source": "Reuters",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "安全事件",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2026-12-30T17:00:56-07:00",
+   "keys": [
+    "0815dabe899d2fbf",
+    "ebf580964eb5f7f6"
    ]
   },
   {
@@ -894,8 +940,13 @@
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPak94RURJMWtpakc2VlVJZS1aMWpXSjVxb0ZGWWVjaXEzWUtkN2RsUjkweC1sbVJpWC1VVXI3bzJ6OVZpeG02SWxyaTZpMFg2LU8ySFFNN0t2Tm9qRl9IdHdobDVGdHpYYmdaUzNmQVZNQWlMRmJrTk53ZVNFVEhELWxIQjlVbkt4VjMySXk1SEhDQkZkTjVqM3JOY1NjcXFkcS02UmxycUxnekpJbUpPbWt6TnlmTjhJN3FV?oc=5",
    "source": "AP News",
    "tier": "a",
-   "also": [],
-   "coverage": 1,
+   "also": [
+    {
+     "source": "Euronews.com",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORktIVWgwR25EcnRORXdFYWhQcFFRMUlBamJGM0ZkQWszMHlBczh2VDUwUURQNWFVTl80UFlsTEh4NlBlYUNRMTJOSWxqU2p5d2w2RWhQM0YtcTgzMzlyeE5UeEM1djBjaHJxbmRmVVVpQnpRWGw4UWZRcVRla2V3ZmlsYkVjN1lsOEUxVWxJZVpiX0NGZUNWQ3MyV3c3LWdMbERmQmJmel82OFBCamNGbWFQNVNLdi00?oc=5"
+    }
+   ],
+   "coverage": 2,
    "category": "立法与监管",
    "regions": [
     "美国"
@@ -906,6 +957,8 @@
    "createdAt": "2026-12-29T14:19:38-07:00",
    "keys": [
     "2efa2ffb580aeae8",
+    "569d57add8b11a95",
+    "8b21772f9a62b09d",
     "c84be1e6d73fe5c8"
    ]
   },
@@ -1861,8 +1914,10 @@
    "addedBy": "auto",
    "createdAt": "2026-12-28T16:52:43-07:00",
    "keys": [
+    "45e00d5d8bc8111d",
     "4e4e096366e66318",
     "6a62d373c235d9cd",
+    "8e68fc6ac3276236",
     "aeb9107edb962d23",
     "dc985deefb1627b5"
    ]
