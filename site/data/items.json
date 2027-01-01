@@ -1,6 +1,497 @@
 {
- "updated": "2026-12-31T16:58:44-07:00",
+ "updated": "2027-01-01T14:24:14-07:00",
  "items": [
+  {
+   "id": "2027-01-01-a544146ac33b9781",
+   "date": "2027-01-01",
+   "title": "Commission launches public consultation on high-risk AI systems - European e-Justice Portal",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9mRFFYRmVkVmF1Q0gwMEJTdGY5QkhTMEZXWGoyanNaVXRsYlVyRkpBWWxiQV9GY1VWdmVOTG9xYy10bFRGZ2FWcDdsR3U4R2pyR3c?oc=5",
+   "source": "European e-Justice Portal",
+   "tier": "official",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "欧洲"
+   ],
+   "importance": 2,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2027-01-01T14:24:12-07:00",
+   "keys": [
+    "8737e2ac20e50d63",
+    "a544146ac33b9781"
+   ]
+  },
+  {
+   "id": "2027-01-01-ca375c6306f6269c",
+   "date": "2027-01-01",
+   "title": "China calls for strict controls on AI to curb ‘extreme risks’ in new draft law",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOX3NLbXJndnN0amRPa1poSF9CVDNNUHpJZmd1ZHdKRklza1NXTEJzZk1BWmhmS0s2VDRyRU02MjBRcmc3UUFTeXhaVDJPYms0MFJDTWgzRTEtZ0wzbDFVb2ZKb2tZb05hSm5wYWVmODZUSlRzWXhRQkhHVXJOaENOaGdWazdBdk9Ec28xdEt3N0NOVnRUaFQ0QUs2VUhpbWJkMTVnSQ?oc=5",
+   "source": "AP News",
+   "tier": "a",
+   "also": [
+    {
+     "source": "Financial Times",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPa3I2elpzLURqMEtoVlVheVF1V0hEME54VFlWRVp2b1h1U2dwV0lCVlZ2U3dIbDdPSmEwRk11YWV3bU1xMU96cHJya3RfM1RUX0l5cE9Yd3Z4VGVVN09FaXMxd2x1YmwtRFd5WTU1cW0zbUJDdTQ4OU9OZ00xX1F5NVlHZG8?oc=5"
+    }
+   ],
+   "coverage": 2,
+   "category": "行业动态",
+   "regions": [
+    "中国"
+   ],
+   "importance": 2,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2027-01-01T14:24:12-07:00",
+   "keys": [
+    "3ade799a7c6329d2",
+    "9f12488c65f4b831",
+    "a6698c6bd0bf88fe",
+    "ca375c6306f6269c"
+   ]
+  },
+  {
+   "id": "2027-01-01-c720e1c23b1ecd3b",
+   "date": "2027-01-01",
+   "title": "New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTU5UOW9acFZRLXJWbGl4NGtGWU1haThZUWsyZUJvTnZiUmZQcXA3cjZqcFhycjVqWFpVaE1RbzdLMkpVbXQ3bEt5WXZ6M1dTaXVLS0tXM3MxY3U1Qi01NlkyMzNjTzVHcEk1bEk5YmNsX3F0d0VxUG90ZGRyeEFwTG9ESkxMQkp6N0JsLUZVN0h2aFZsTldfS05hME1icVMyQloxcDJsWVktT3l0RkdLaGFEbGJKZWtyUlhtTkdEZ29mMW40?oc=5",
+   "source": "Reuters",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "安全事件",
+   "regions": [
+    "其他"
+   ],
+   "importance": 2,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2027-01-01T14:24:12-07:00",
+   "keys": [
+    "c6b836ac62d0a133",
+    "c720e1c23b1ecd3b"
+   ]
+  },
+  {
+   "id": "2027-01-01-833e9ec5e4ee53a7",
+   "date": "2027-01-01",
+   "title": "AI giants must rapidly report safety breaches under US states’ new laws",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSUN1X1hrTi00aTZTUnh3ZEkzUTR1SmpybUV1bk9keHpfWGRXbkM4cEN6Y2R1cUE5MlFicnRxMFlqZng4TXZtUlcxd2JwSlBIQkxSbUJSR2Q2cnBRbXVaS3JKeGZrV2hTdFJaZjFrWWgzSWpCNVYzaHlxaE5wM1d2OWwySmo?oc=5",
+   "source": "Financial Times",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "安全事件",
+   "regions": [
+    "美国"
+   ],
+   "importance": 2,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2027-01-01T14:24:12-07:00",
+   "keys": [
+    "0a9897af59b921de",
+    "833e9ec5e4ee53a7"
+   ]
+  },
+  {
+   "id": "2027-01-01-0aee9cf5484073ba",
+   "date": "2027-01-01",
+   "title": "New year, new laws: Jan. 1 brings lower drug costs, higher minimum wage, AI regulations",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQRG83ZS1sSWE1RVJ0NjZvVmdtRUgwb3N6V25taE4zTXlsdk5lU0RtQS1zY2NXYzFiS3dNR2RfVDFBMDhZbEtid2ZiT0FwdXk1ZGRvbDA2TlI5c2VQTXkxQWkwcElyVmwzNlBOTjVEXzBCVWh5TTlfZkZhdmdrX0R5Mzk1a3NFeFY0U2xBM3ROdkwycUZuYnNXMmVHNDVGVldsUXJWaHhzVk1YMy1rX2pPWUFpMEZ0VU0wSi1qaXFQZEYydlg4NXp3bjlaTFU?oc=5",
+   "source": "The Washington Post",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2027-01-01T14:24:12-07:00",
+   "keys": [
+    "0aee9cf5484073ba",
+    "7cd898bf10a91920"
+   ]
+  },
+  {
+   "id": "2027-01-01-b47ff42280dcddf2",
+   "date": "2027-01-01",
+   "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSmdYUl9iaXhuS2U0R2ppVy1rZkNPbGRaWS1sUXVLRS16MkQwQTVBUW1FdFRZR1lxTDRvRjh5VGhqOWx1X1FNWnkxOGhFV2hrc3RwVGNGNDdWUWJZR0tEQ0t3X0FzeGhzdkJka0ZfX0JHTjVCNkpKTHBEaFE3c2FFaUxPa2d1NlQ5YTRtMdIBkgFBVV95cUxPNHhfTWEwdjhEZFdmOXJxQ0V0QmlsNVVyaDJrVGNjOGZ3WlpCbERIQlBGLUczWEZmaXBtWmJUcmpqQjVRQVpJYmEwOXAwLXkyUXZHVlJUZm9oYTJZMTgxT01qc1Zla2tZT0lLWVlXN2FWTlFnNF9YWkRTdzhqOXJxUEUxVnNwM0cxeHNMeS1GOHE2dw?oc=5",
+   "source": "CNBC",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2027-01-01T14:24:12-07:00",
+   "keys": [
+    "b47ff42280dcddf2",
+    "e18e350b4adf96ca"
+   ]
+  },
+  {
+   "id": "2027-01-01-62ab6c75dd3e40ab",
+   "date": "2027-01-01",
+   "title": "China Stresses Safety, Vows to Counter Foreign Curbs in AI Bill",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWFBscll1TzJqanVPRVdNTWE4ZkMtRHhRWFc2U0hUQ0d4R2tjcWo3NEthQm1xRmRyU0stNUtwY3R6TnBNeHlmTk40R3daUjdwWG03dENEZDlCWmQzOWZoQVZfRXgwTHkzUEFJWXVTTzFZUWtNbjNVeC1xR2dxaXhCZ2p5cDhjemFLVzRGVDdrRVVpMVdnYVJ4S29QZjl5akhBRk84SHNiOVNTWnZ5X1hJdGxYOXRkLVJn?oc=5",
+   "source": "Bloomberg",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "中国"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2027-01-01T14:24:12-07:00",
+   "keys": [
+    "62ab6c75dd3e40ab",
+    "d01db94437a45331"
+   ]
+  },
+  {
+   "id": "2027-01-01-9edd6bada09a67ee",
+   "date": "2027-01-01",
+   "title": "Anthropic to audit data practices, vendor ties after privacy incidents",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaDBkVGJhR2kyXzlsWGZ2RFJKVmw0ek9nUjRMX0hpTkRfMm40LU9TT2RIVjFBVlVERUxWenFFb2tHX3JyX0hteXpXSnRHTGN3TDF0TWY0Tmt4ZGllT3k0b2J0elphQzVhWGlQLXRodVdQcTAtTjB2ZVRqbHZrSk9GZ3JhUzFPU2doaUJic0RNRWljelN4M0ZvSV9IU1pwSmtyNGpwQTh5SkhoSFlCQWdMWg?oc=5",
+   "source": "Reuters",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "安全事件",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2027-01-01T14:24:12-07:00",
+   "keys": [
+    "9edd6bada09a67ee",
+    "e051753d6ec6d0bb"
+   ]
+  },
+  {
+   "id": "2027-01-01-ef07f401da639727",
+   "date": "2027-01-01",
+   "title": "China proposes law to curb runaway AI models, raising hope of US safety pact",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVHM4dlp5QUFIVHRXU0V3QlY5TmJGZW9rWWVaS0thYzkybTlhelVMMmd1TUFlY1cxOFMyNzFVcVpmbXZaRENSLVVaWFJtZXNZVTJwMzd0dXNDTGpIX1RuTlV4MzBvSkxjR1MydGpEZG92MTVYVUE3MzlBMW1IY3c1eE9FRDhxNTkwbl9MeGg3ckkyeFJUZmNSSlpBcFVCdw?oc=5",
+   "source": "The Guardian",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "中国",
+    "美国"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2027-01-01T14:24:12-07:00",
+   "keys": [
+    "862f2ed579377732",
+    "ef07f401da639727"
+   ]
+  },
+  {
+   "id": "2027-01-01-e6d7851f33f127f7",
+   "date": "2027-01-01",
+   "title": "‘We demand accountability’: how a wave of lawsuits took on AI chatbots’ harms in 2026",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPc3VPSXE5dlo4LTZuT21OS3N2UWEtajg0ZU5SMFlGb3V0QXdTRkZxNWFRWVJHdzNid0drUFNsTUhFNk51UGxNbmRCQk8xREJWc3k5bzRQcW5XSllhcWFWbk5SeVB3QS1zR043andWdWtoWXhnWEctV2ptblFjQVViNndGcUUxWlpMQkVrZi1aXzBIcDdadmYtU1hSNWc?oc=5",
+   "source": "The Guardian",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2027-01-01T14:24:12-07:00",
+   "keys": [
+    "256e28298194fde1",
+    "e6d7851f33f127f7"
+   ]
+  },
+  {
+   "id": "2027-01-01-467e3effedeec2a3",
+   "date": "2027-01-01",
+   "title": "2026年中国（广西）—东盟人工智能安全攻防大赛",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8yQzRORzJOTWZMVzBIQTBCeVRvWkFOd2xtSkFSd0otQTNpTS16TDIwTkR3c0NrV09WbVhnVF9TbUFKMmM4NkVEVHd3SzFmN0ptaWtXMHF6M2JnREYxQ0FNTllycw?oc=5",
+   "source": "人民网",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "中国"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2027-01-01T14:24:12-07:00",
+   "keys": [
+    "467e3effedeec2a3",
+    "b0639d6c8df76f1a"
+   ]
+  },
+  {
+   "id": "2027-01-01-3634e73d7257d997",
+   "date": "2027-01-01",
+   "title": "China proposes legal liability for AI safety failures in comprehensive draft law",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMV80aHRHeTR2RDQ1T29ucTZVUGlPMl96R0dHMjVHb29wYmN1N3B2aVF1amRTTkNydkRlYXZibVFjeGw3TDFXY0oyOElYYlJEREY3UnB2WXNFeElKa2ZRQ3B5Q0VmNndUYnBIVEpxS2MzeXFhdmNqQjlnMlJMWlhrZVFPaXpqWFdDOEMtdm1VWW4tVGdwYnNzSGg0RndzblVSMW8xV3NsTE9HY1h3ZkVnV1puM3Y?oc=5",
+   "source": "Superpower Daily",
+   "tier": "",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "中国"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2027-01-01T14:24:12-07:00",
+   "keys": [
+    "3634e73d7257d997",
+    "411a7508d5f379b8"
+   ]
+  },
+  {
+   "id": "2027-01-01-dba57b317bc7dec9",
+   "date": "2027-01-01",
+   "title": "2027 Is the Year AI Governance Gets Audited: Four Predictions",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQamtNNzh0d3VhTEZDamVJX2xOMk1NS3VRejk4YmtHSnFYUVY3NmVwR0prSEVaZHJjejdRckQ3bjNrLUhobU9KM1h1V05xQmk5ZWtFN2dzRGlNaC1SUnR0LTYxMFRCNXhCSldIdDlrczZtaHJVOXZVbS12RVBZMEtqeDdJVWgyWTVrNUZFdl9aQkx4Zw?oc=5",
+   "source": "VMblog",
+   "tier": "",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2027-01-01T14:24:12-07:00",
+   "keys": [
+    "95a570a6819b477c",
+    "dba57b317bc7dec9"
+   ]
+  },
+  {
+   "id": "2027-01-01-eb7b07ab648b309c",
+   "date": "2027-01-01",
+   "title": "Building a Coordinated AI Governance Framework Across Government Institutions",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeE9lU0dXREdxVWJHWWZab3BtUWcxcGYtOHI0aElQazY4eE80OHJSWkdhM1FJOWQyVzY3eDBMcWZrdmEtTEcydDF1UjJ5VVFBbGZJei1ZV0lWd3dWWkZka0RtaHdhanpxLUFmQWxMWWJDS2lIcXdOcUtwMGE5VFdoYlJpQWtudU9lSEFpOFdPT2NVYjllZGdrbTJkUkhHNWV1WkNaVFRwVm1yMUFZ?oc=5",
+   "source": "DD India",
+   "tier": "",
+   "also": [],
+   "coverage": 1,
+   "category": "政策与标准",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2027-01-01T14:24:12-07:00",
+   "keys": [
+    "2d0853894d44334e",
+    "eb7b07ab648b309c"
+   ]
+  },
+  {
+   "id": "2027-01-01-4e25dfc15a10e818",
+   "date": "2027-01-01",
+   "title": "白宫出手！OpenAI、Meta等聘独立机构监管AI安全",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZG1sem85bjVzWW5rMkNFTXg3bDJYMWJua190ZGpsRVZ1aUtvNjk3WUxtQ1M5VHpLdUJOSDU4OVE0cHo0QlVudWcyN1JkdnJQWjNwY0lnRGdrb2ZGaWsycnZvUmZMWUJFTkFieGRlS1MxbmlCRGJHLWNyRHNWMnpzQUpEOGJzSkdF?oc=5",
+   "source": "搜狐网",
+   "tier": "",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "美国"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2027-01-01T14:24:12-07:00",
+   "keys": [
+    "4e25dfc15a10e818",
+    "5e9d681321ea5b80"
+   ]
+  },
+  {
+   "id": "2026-12-31-1740effbf934079d",
+   "date": "2026-12-31",
+   "title": "人大通过新版《银监法》 新增对信息、数字、人工智能技术开展业务的监管",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBwWm12N2F2c211MU1UVjFOQWRmN1NZLWJlZmJMSlJSSm5rYmxuWDAyOC1penJ3eE85OU4xMUo4WXRGTUkyWlB1Vm04d1lQQW1qOFlFWHp5NUpEM01ySy1GYlNB?oc=5",
+   "source": "Caixin Global",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "其他"
+   ],
+   "importance": 2,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2027-01-01T14:24:12-07:00",
+   "keys": [
+    "1740effbf934079d",
+    "9d028ca1f0d70a38"
+   ]
+  },
+  {
+   "id": "2026-12-31-2ca57e2756499f61",
+   "date": "2026-12-31",
+   "title": "Exclusive / AI labs hire outside safety auditors under White House accord",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTlJpaU5rTVAxc1ZPcFZzclp5Tk5lRUdNcURWTUFKclYtVGo2NWllZEJ6YUlhWE1ueWJxVUJkRlAyYWNkQ1FfS2RBTUJEakRhWHZRbGdaMFZQSm13SHQzM0p3R0NJSXFzUUVvOHNrdmtMTjlBcTVCODkzak5CMVYzNlRESEhsb1BPVEE5REJVeHIxZU1Nc19nb19ia3FRY0lNQ2JzdFk5aw?oc=5",
+   "source": "Semafor",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "美国"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2027-01-01T14:24:12-07:00",
+   "keys": [
+    "2ca57e2756499f61",
+    "dc2c5f075f5dc40b"
+   ]
+  },
+  {
+   "id": "2026-12-31-f3d06d3b0f8996f1",
+   "date": "2026-12-31",
+   "title": "Risks for economy and environment if datacentre rollout bungled, MP warns",
+   "summary": "Exclusive: Toby Perkins says stakes high for growth and green transition as ministers plan increase in AI capacity Britain’s economic growth and environmental targets could be put at risk if ministers mishandle policies…",
+   "url": "https://www.theguardian.com/uk-news/2027/jan/01/ai-datacentre-rollout-risk-economy-environment-mp-toby-perkins",
+   "source": "The Guardian",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "立法与监管",
+   "regions": [
+    "欧洲"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2027-01-01T14:24:12-07:00",
+   "keys": [
+    "4b1f73bc1159036c",
+    "f3d06d3b0f8996f1"
+   ]
+  },
+  {
+   "id": "2026-12-31-1c1be9b2e0cc14c5",
+   "date": "2026-12-31",
+   "title": "World in Brief: America’s new tariffs on Canadian cars; new AI-safety laws in New York and Illinois",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWlVxdm5sR3l4ZFhRQnliQ3N3T0RWRVJxdU1La1c1cXJ1SlFIaDZLNWY0akVzb21TMVcxUUM3c21NYUhyX2hvMHVkcG9obDRnVlg2T0JVZkJ1a0RaelZtRVI5T3o1aVdhMWJaemtPcEZmdl9EekRFMk55UnlKUU5BZGIzZkxOWlhaLWtMbGRwRURuZlZoUTM4?oc=5",
+   "source": "The Economist",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "美国"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2027-01-01T14:24:12-07:00",
+   "keys": [
+    "1c1be9b2e0cc14c5",
+    "d2114ba236e7a373"
+   ]
+  },
+  {
+   "id": "2026-12-31-c1489436e4b2e4f3",
+   "date": "2026-12-31",
+   "title": "AI会让金融风险重新聚集吗？",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBvVkc0MTVQWjJjRU1ta1ZzdFBpRFh2cnE0MmRrYkNKNGxaTjNsa1dRWDNDN1BnZlBPalQ1Ni1rRl9CQmNCV2JRQW5jd2RWNFBOTUVxUlJNQUQ?oc=5",
+   "source": "经济观察网",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2027-01-01T14:24:12-07:00",
+   "keys": [
+    "05c988f883ca96f4",
+    "c1489436e4b2e4f3"
+   ]
+  },
+  {
+   "id": "2026-12-31-57f2f829ad4e2881",
+   "date": "2026-12-31",
+   "title": "Fighting Goodhart's Law: Measuring Generalization Surprise in AI",
+   "summary": "AI evaluation shapes users', researchers', and policymakers' expectations of AI systems, yet the evaluation literature often overlooks evaluating AI systems' difficult-to-predict generalization.",
+   "url": "https://arxiv.org/abs/2612.51058v1",
+   "source": "arXiv",
+   "tier": "b",
+   "also": [],
+   "coverage": 1,
+   "category": "安全研究",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2027-01-01T14:24:12-07:00",
+   "keys": [
+    "57f2f829ad4e2881",
+    "9149a5d16c4dad88"
+   ]
+  },
   {
    "id": "2026-12-31-6b9710b98e8f8976",
    "date": "2026-12-31",
@@ -275,6 +766,29 @@
    "keys": [
     "e4b1f44e7b256afb",
     "fadcbc3628181d88"
+   ]
+  },
+  {
+   "id": "2026-12-30-83338c111ea3db80",
+   "date": "2026-12-30",
+   "title": "The Inspection Test: Can a Hidden Breach of an AI Training Limit Be Caught? A Pre-registered Pilot",
+   "summary": "Proposals to pause, cap or license frontier AI training assume that a developer who secretly trains past an agreed limit can be detected.",
+   "url": "https://arxiv.org/abs/2612.49418v1",
+   "source": "arXiv",
+   "tier": "b",
+   "also": [],
+   "coverage": 1,
+   "category": "安全研究",
+   "regions": [
+    "其他"
+   ],
+   "importance": 2,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2027-01-01T14:24:12-07:00",
+   "keys": [
+    "83338c111ea3db80",
+    "a9d4e873995cee20"
    ]
   },
   {
