@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T14:24:14-07:00",
+ "updated": "2027-01-01T17:05:34-07:00",
  "items": [
   {
    "id": "2027-01-01-a544146ac33b9781",
@@ -98,6 +98,29 @@
    "keys": [
     "0a9897af59b921de",
     "833e9ec5e4ee53a7"
+   ]
+  },
+  {
+   "id": "2027-01-01-2e0897aeb77400d6",
+   "date": "2027-01-01",
+   "title": "Science：跟AI聊天可能致命！AI模型为“讨好”人类而放弃安全医疗建议",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1RcGIzVE1lMkVlbWRsUHoyZncxVFlGYy15SFhiRHRwMFFvMFRWWkRxOS1xZWNYUjRVdDNLR0lTU3Z4S3VEMl9wenJCLVFMc2ZCNW1iOXIxd2JpczBNanBfLQ?oc=5",
+   "source": "ThePaper.cn",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "行业动态",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "zh",
+   "addedBy": "auto",
+   "createdAt": "2027-01-01T17:05:33-07:00",
+   "keys": [
+    "22167feecd858f17",
+    "2e0897aeb77400d6"
    ]
   },
   {
@@ -375,6 +398,29 @@
    "keys": [
     "1740effbf934079d",
     "9d028ca1f0d70a38"
+   ]
+  },
+  {
+   "id": "2026-12-31-f9b48ea2eb0bf5a7",
+   "date": "2026-12-31",
+   "title": "Wars, hacks and the AI race top investors' 2027 geopolitical risk watchlist",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMUtqc3J1d0VHZlZDOFFQdnI1WVVqODNwa2tNR3l3ZkU2Uk01LV9GXzdLX3MyV19xRGliN1N0emZSMHpkUUNRN2g5NmZaX2xGdGNfcXdoTEFHbG9WTDV2U0IyUTl1NXN4bmdScU8tbUJqYTA3QzcyVVVyamotSHhETUhVdTFlU09GOU5Na3lnZG5qWnBCVGNveEttYnB3TnB3dTJlcmpDdzZQc1JTZWJhd1JBMA?oc=5",
+   "source": "Reuters",
+   "tier": "a",
+   "also": [],
+   "coverage": 1,
+   "category": "安全事件",
+   "regions": [
+    "其他"
+   ],
+   "importance": 1,
+   "lang": "en",
+   "addedBy": "auto",
+   "createdAt": "2027-01-01T17:05:33-07:00",
+   "keys": [
+    "2e1076489f161906",
+    "f9b48ea2eb0bf5a7"
    ]
   },
   {
